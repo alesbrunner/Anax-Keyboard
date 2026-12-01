@@ -200,8 +200,10 @@ msgid "Fixing a typo"
 msgstr "Rettelse af en tastefejl"
 
 #: index
-msgid "Predicts your next word like a dragonfly predicts its prey."
-msgstr "Forudser dit næste ord, som en guldsmed forudser sit bytte."
+msgid ""
+"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+msgstr ""
+"Forudser dine næste ord, som en guldsmed forudser, hvor dens bytte vil være."
 
 #: index
 msgid ""
@@ -246,8 +248,8 @@ msgid "Start and end"
 msgstr "Start og slut"
 
 #: index
-msgid "Rules the air. Now rules your text."
-msgstr "Hersker over luften. Nu også over din tekst."
+msgid "Agile in the air, agile in your text."
+msgstr "Adræt i luften, adræt i din tekst."
 
 #: index
 msgid ""
@@ -342,8 +344,10 @@ msgid "Scientific calculator"
 msgstr "Videnskabelig lommeregner"
 
 #: index
-msgid "Even sharp minds reach for a calculator."
-msgstr "Selv skarpe hoveder griber efter lommeregneren."
+msgid ""
+"It can calculate its prey’s trajectory without a calculator. You might need one."
+msgstr ""
+"Den kan beregne byttets bane uden lommeregner. Du får måske brug for en."
 
 #: index
 msgid ""
@@ -378,8 +382,8 @@ msgid "Hindi"
 msgstr "Hindi"
 
 #: index
-msgid "Born to rule – in 35 languages."
-msgstr "Født til at herske – på 35 sprog."
+msgid "Born in Czechia. Rules 35 languages."
+msgstr "Født i Tjekkiet. Hersker over 35 sprog."
 
 #: index
 msgid ""
@@ -389,9 +393,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<span style=\"color:var(--g)\">Green</span> languages are built in, the others can be <a href=\"languages.html\">downloaded as packs</a>."
+"<span style=\"color:var(--g)\">Green</span> languages are built in. The others can be <a href=\"languages.html\">downloaded as packs</a>."
 msgstr ""
-"<span style=\"color:var(--g)\">Grønne</span> sprog er indbygget, de øvrige kan <a href=\"languages.html\">downloades som pakker</a>."
+"<span style=\"color:var(--g)\">Grønne</span> sprog er indbygget. De øvrige kan <a href=\"languages.html\">downloades som pakker</a>."
 
 #: index
 msgid "Dictation"

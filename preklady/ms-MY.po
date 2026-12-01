@@ -200,8 +200,10 @@ msgid "Fixing a typo"
 msgstr "Membetulkan salah taip"
 
 #: index
-msgid "Predicts your next word like a dragonfly predicts its prey."
-msgstr "Meramal perkataan seterusnya seperti pepatung meramal mangsanya."
+msgid ""
+"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+msgstr ""
+"Meramal perkataan seterusnya, seperti pepatung meramal di mana mangsanya akan berada."
 
 #: index
 msgid ""
@@ -246,8 +248,8 @@ msgid "Start and end"
 msgstr "Permulaan dan penghujung"
 
 #: index
-msgid "Rules the air. Now rules your text."
-msgstr "Menguasai udara. Kini menguasai teks anda."
+msgid "Agile in the air, agile in your text."
+msgstr "Tangkas di udara, tangkas dalam teks anda."
 
 #: index
 msgid ""
@@ -342,8 +344,10 @@ msgid "Scientific calculator"
 msgstr "Kalkulator saintifik"
 
 #: index
-msgid "Even sharp minds reach for a calculator."
-msgstr "Minda yang tajam pun perlukan kalkulator."
+msgid ""
+"It can calculate its prey’s trajectory without a calculator. You might need one."
+msgstr ""
+"Ia boleh mengira trajektori mangsanya tanpa kalkulator. Anda mungkin perlukan satu."
 
 #: index
 msgid ""
@@ -378,8 +382,8 @@ msgid "Hindi"
 msgstr "Hindi"
 
 #: index
-msgid "Born to rule – in 35 languages."
-msgstr "Dilahirkan untuk berkuasa – dalam 35 bahasa."
+msgid "Born in Czechia. Rules 35 languages."
+msgstr "Lahir di Republik Czech. Menguasai 35 bahasa."
 
 #: index
 msgid ""
@@ -389,9 +393,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<span style=\"color:var(--g)\">Green</span> languages are built in, the others can be <a href=\"languages.html\">downloaded as packs</a>."
+"<span style=\"color:var(--g)\">Green</span> languages are built in. The others can be <a href=\"languages.html\">downloaded as packs</a>."
 msgstr ""
-"Bahasa bertanda <span style=\"color:var(--g)\">hijau</span> terbina dalam aplikasi, yang lain boleh <a href=\"languages.html\">dimuat turun sebagai pakej</a>."
+"Bahasa bertanda <span style=\"color:var(--g)\">hijau</span> terbina dalam aplikasi. Yang lain boleh <a href=\"languages.html\">dimuat turun sebagai pakej</a>."
 
 #: index
 msgid "Dictation"

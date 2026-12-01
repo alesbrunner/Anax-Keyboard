@@ -200,8 +200,9 @@ msgid "Fixing a typo"
 msgstr "Drukas kļūdas labošana"
 
 #: index
-msgid "Predicts your next word like a dragonfly predicts its prey."
-msgstr "Paredz tavu nākamo vārdu, kā spāre paredz medījuma lidojumu."
+msgid ""
+"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+msgstr "Paredz tavus nākamos vārdus, kā spāre paredz, kur būs tās medījums."
 
 #: index
 msgid ""
@@ -246,8 +247,8 @@ msgid "Start and end"
 msgstr "Sākums un beigas"
 
 #: index
-msgid "Rules the air. Now rules your text."
-msgstr "Valda gaisā. Tagad valda arī tavā tekstā."
+msgid "Agile in the air, agile in your text."
+msgstr "Veikla gaisā, veikla tavā tekstā."
 
 #: index
 msgid ""
@@ -342,8 +343,10 @@ msgid "Scientific calculator"
 msgstr "Zinātniskais kalkulators"
 
 #: index
-msgid "Even sharp minds reach for a calculator."
-msgstr "Pat asam prātam noder kalkulators."
+msgid ""
+"It can calculate its prey’s trajectory without a calculator. You might need one."
+msgstr ""
+"Medījuma trajektoriju tā aprēķina bez kalkulatora. Tev tas varētu noderēt."
 
 #: index
 msgid ""
@@ -378,8 +381,8 @@ msgid "Hindi"
 msgstr "Hindi"
 
 #: index
-msgid "Born to rule – in 35 languages."
-msgstr "Dzimusi valdīt – 35 valodās."
+msgid "Born in Czechia. Rules 35 languages."
+msgstr "Dzimusi Čehijā. Valda pār 35 valodām."
 
 #: index
 msgid ""
@@ -389,9 +392,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<span style=\"color:var(--g)\">Green</span> languages are built in, the others can be <a href=\"languages.html\">downloaded as packs</a>."
+"<span style=\"color:var(--g)\">Green</span> languages are built in. The others can be <a href=\"languages.html\">downloaded as packs</a>."
 msgstr ""
-"<span style=\"color:var(--g)\">Zaļās</span> valodas ir iebūvētas, pārējās var <a href=\"languages.html\">lejupielādēt kā pakotnes</a>."
+"<span style=\"color:var(--g)\">Zaļās</span> valodas ir iebūvētas. Pārējās var <a href=\"languages.html\">lejupielādēt kā pakotnes</a>."
 
 #: index
 msgid "Dictation"

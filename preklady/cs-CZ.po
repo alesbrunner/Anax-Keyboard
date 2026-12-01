@@ -200,8 +200,9 @@ msgid "Fixing a typo"
 msgstr "Oprava překlepu"
 
 #: index
-msgid "Predicts your next word like a dragonfly predicts its prey."
-msgstr "Předvídá tvé další slovo, jako šídlo předvídá let kořisti."
+msgid ""
+"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+msgstr "Předvídá tvá další slova, jako šídlo předvídá polohu své kořisti."
 
 #: index
 msgid ""
@@ -246,8 +247,8 @@ msgid "Start and end"
 msgstr "Začátek a konec"
 
 #: index
-msgid "Rules the air. Now rules your text."
-msgstr "Vládne vzduchu. Teď vládne i tvému textu."
+msgid "Agile in the air, agile in your text."
+msgstr "Obratná ve vzduchu, obratná i v tvém textu."
 
 #: index
 msgid ""
@@ -342,8 +343,10 @@ msgid "Scientific calculator"
 msgstr "Vědecká kalkulačka"
 
 #: index
-msgid "Even sharp minds reach for a calculator."
-msgstr "I bystré hlavě se kalkulačka hodí."
+msgid ""
+"It can calculate its prey’s trajectory without a calculator. You might need one."
+msgstr ""
+"Dokáže vypočítat trajektorii kořisti bez kalkulačky. Tobě se ale může hodit."
 
 #: index
 msgid ""
@@ -378,8 +381,8 @@ msgid "Hindi"
 msgstr "Hindština"
 
 #: index
-msgid "Born to rule – in 35 languages."
-msgstr "Zrozená vládnout – v 35 jazycích."
+msgid "Born in Czechia. Rules 35 languages."
+msgstr "Zrozená v Česku. Vládne 35 jazykům."
 
 #: index
 msgid ""
@@ -389,9 +392,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<span style=\"color:var(--g)\">Green</span> languages are built in, the others can be <a href=\"languages.html\">downloaded as packs</a>."
+"<span style=\"color:var(--g)\">Green</span> languages are built in. The others can be <a href=\"languages.html\">downloaded as packs</a>."
 msgstr ""
-"<span style=\"color:var(--g)\">Zeleně</span> jazyky přímo v aplikaci, ostatní si <a href=\"languages.html\">stáhneš jako balíček</a>."
+"<span style=\"color:var(--g)\">Zeleně</span> jazyky přímo v aplikaci. Ostatní si <a href=\"languages.html\">stáhneš jako balíček</a>."
 
 #: index
 msgid "Dictation"

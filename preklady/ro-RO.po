@@ -200,8 +200,10 @@ msgid "Fixing a typo"
 msgstr "Corectarea unei greșeli de tastare"
 
 #: index
-msgid "Predicts your next word like a dragonfly predicts its prey."
-msgstr "Îți prevede următorul cuvânt cum prevede libelula zborul prăzii."
+msgid ""
+"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+msgstr ""
+"Îți prevede următoarele cuvinte, cum prevede libelula unde va fi prada."
 
 #: index
 msgid ""
@@ -246,8 +248,8 @@ msgid "Start and end"
 msgstr "Început și sfârșit"
 
 #: index
-msgid "Rules the air. Now rules your text."
-msgstr "Stăpânește văzduhul. Acum îți stăpânește și textul."
+msgid "Agile in the air, agile in your text."
+msgstr "Agilă în aer, agilă în textul tău."
 
 #: index
 msgid ""
@@ -342,8 +344,10 @@ msgid "Scientific calculator"
 msgstr "Calculator științific"
 
 #: index
-msgid "Even sharp minds reach for a calculator."
-msgstr "Și mințile ascuțite apelează la un calculator."
+msgid ""
+"It can calculate its prey’s trajectory without a calculator. You might need one."
+msgstr ""
+"Calculează traiectoria prăzii fără calculator. Ție s-ar putea să-ți trebuiască unul."
 
 #: index
 msgid ""
@@ -378,8 +382,8 @@ msgid "Hindi"
 msgstr "Hindi"
 
 #: index
-msgid "Born to rule – in 35 languages."
-msgstr "Născută să domnească – în 35 de limbi."
+msgid "Born in Czechia. Rules 35 languages."
+msgstr "Născută în Cehia. Domnește peste 35 de limbi."
 
 #: index
 msgid ""
@@ -389,9 +393,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<span style=\"color:var(--g)\">Green</span> languages are built in, the others can be <a href=\"languages.html\">downloaded as packs</a>."
+"<span style=\"color:var(--g)\">Green</span> languages are built in. The others can be <a href=\"languages.html\">downloaded as packs</a>."
 msgstr ""
-"Limbile marcate cu <span style=\"color:var(--g)\">verde</span> sunt incluse, pe celelalte le poți <a href=\"languages.html\">descărca drept pachete</a>."
+"Limbile marcate cu <span style=\"color:var(--g)\">verde</span> sunt incluse. Pe celelalte le poți <a href=\"languages.html\">descărca drept pachete</a>."
 
 #: index
 msgid "Dictation"

@@ -200,8 +200,10 @@ msgid "Fixing a typo"
 msgstr "Poprawianie literówki"
 
 #: index
-msgid "Predicts your next word like a dragonfly predicts its prey."
-msgstr "Przewiduje twoje następne słowo, jak ważka przewiduje lot ofiary."
+msgid ""
+"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+msgstr ""
+"Przewiduje twoje kolejne słowa, tak jak ważka przewiduje, gdzie będzie jej ofiara."
 
 #: index
 msgid ""
@@ -246,8 +248,8 @@ msgid "Start and end"
 msgstr "Początek i koniec"
 
 #: index
-msgid "Rules the air. Now rules your text."
-msgstr "Króluje w powietrzu. Teraz króluje w twoim tekście."
+msgid "Agile in the air, agile in your text."
+msgstr "Zwinna w powietrzu, zwinna w twoim tekście."
 
 #: index
 msgid ""
@@ -342,8 +344,9 @@ msgid "Scientific calculator"
 msgstr "Kalkulator naukowy"
 
 #: index
-msgid "Even sharp minds reach for a calculator."
-msgstr "Nawet bystry umysł sięga po kalkulator."
+msgid ""
+"It can calculate its prey’s trajectory without a calculator. You might need one."
+msgstr "Oblicza tor lotu ofiary bez kalkulatora. Tobie może się przydać."
 
 #: index
 msgid ""
@@ -378,8 +381,8 @@ msgid "Hindi"
 msgstr "Hindi"
 
 #: index
-msgid "Born to rule – in 35 languages."
-msgstr "Stworzona, by królować – w 35 językach."
+msgid "Born in Czechia. Rules 35 languages."
+msgstr "Urodzona w Czechach. Rządzi 35 językami."
 
 #: index
 msgid ""
@@ -389,9 +392,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<span style=\"color:var(--g)\">Green</span> languages are built in, the others can be <a href=\"languages.html\">downloaded as packs</a>."
+"<span style=\"color:var(--g)\">Green</span> languages are built in. The others can be <a href=\"languages.html\">downloaded as packs</a>."
 msgstr ""
-"<span style=\"color:var(--g)\">Zielone</span> języki są wbudowane, pozostałe możesz <a href=\"languages.html\">pobrać jako pakiety</a>."
+"<span style=\"color:var(--g)\">Zielone</span> języki są wbudowane. Pozostałe możesz <a href=\"languages.html\">pobrać jako pakiety</a>."
 
 #: index
 msgid "Dictation"

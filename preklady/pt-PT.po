@@ -200,8 +200,10 @@ msgid "Fixing a typo"
 msgstr "Corrigir uma gralha"
 
 #: index
-msgid "Predicts your next word like a dragonfly predicts its prey."
-msgstr "Prevê a sua próxima palavra como a libélula prevê a presa."
+msgid ""
+"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+msgstr ""
+"Prevê as suas próximas palavras, como a libélula prevê onde estará a presa."
 
 #: index
 msgid ""
@@ -246,8 +248,8 @@ msgid "Start and end"
 msgstr "Início e fim"
 
 #: index
-msgid "Rules the air. Now rules your text."
-msgstr "Domina o ar. Agora domina o seu texto."
+msgid "Agile in the air, agile in your text."
+msgstr "Ágil no ar, ágil no seu texto."
 
 #: index
 msgid ""
@@ -342,8 +344,10 @@ msgid "Scientific calculator"
 msgstr "Calculadora científica"
 
 #: index
-msgid "Even sharp minds reach for a calculator."
-msgstr "Até as mentes mais afiadas recorrem à calculadora."
+msgid ""
+"It can calculate its prey’s trajectory without a calculator. You might need one."
+msgstr ""
+"Calcula a trajetória da presa sem calculadora. A si, talvez lhe dê jeito uma."
 
 #: index
 msgid ""
@@ -378,8 +382,8 @@ msgid "Hindi"
 msgstr "Hindi"
 
 #: index
-msgid "Born to rule – in 35 languages."
-msgstr "Nascido para reinar – em 35 idiomas."
+msgid "Born in Czechia. Rules 35 languages."
+msgstr "Nascido na Chéquia. Domina 35 idiomas."
 
 #: index
 msgid ""
@@ -389,9 +393,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<span style=\"color:var(--g)\">Green</span> languages are built in, the others can be <a href=\"languages.html\">downloaded as packs</a>."
+"<span style=\"color:var(--g)\">Green</span> languages are built in. The others can be <a href=\"languages.html\">downloaded as packs</a>."
 msgstr ""
-"Os idiomas <span style=\"color:var(--g)\">a verde</span> estão incluídos; os restantes podem ser <a href=\"languages.html\">transferidos como pacotes</a>."
+"Os idiomas <span style=\"color:var(--g)\">a verde</span> estão incluídos. Os restantes podem ser <a href=\"languages.html\">transferidos como pacotes</a>."
 
 #: index
 msgid "Dictation"

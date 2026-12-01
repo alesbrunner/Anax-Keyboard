@@ -201,9 +201,10 @@ msgid "Fixing a typo"
 msgstr "Akats tipografikoa zuzentzea"
 
 #: index
-msgid "Predicts your next word like a dragonfly predicts its prey."
+msgid ""
+"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
 msgstr ""
-"Zure hurrengo hitza iragartzen du, burruntziak bere harrapakina iragartzen duen bezala."
+"Zure hurrengo hitzak iragartzen ditu, burruntziak bere harrapakina non egongo den iragartzen duen bezala."
 
 #: index
 msgid ""
@@ -248,8 +249,8 @@ msgid "Start and end"
 msgstr "Hasiera eta amaiera"
 
 #: index
-msgid "Rules the air. Now rules your text."
-msgstr "Airea menderatzen du. Orain, zure testua ere bai."
+msgid "Agile in the air, agile in your text."
+msgstr "Arina airean, arina zure testuan."
 
 #: index
 msgid ""
@@ -344,8 +345,10 @@ msgid "Scientific calculator"
 msgstr "Kalkulagailu zientifikoa"
 
 #: index
-msgid "Even sharp minds reach for a calculator."
-msgstr "Buru argienek ere kalkulagailua hartzen dute."
+msgid ""
+"It can calculate its prey’s trajectory without a calculator. You might need one."
+msgstr ""
+"Harrapakinaren ibilbidea kalkulagailurik gabe kalkula dezake. Zuk agian bat beharko duzu."
 
 #: index
 msgid ""
@@ -380,8 +383,8 @@ msgid "Hindi"
 msgstr "Hindia"
 
 #: index
-msgid "Born to rule – in 35 languages."
-msgstr "Agintzeko jaioa – 35 hizkuntzatan."
+msgid "Born in Czechia. Rules 35 languages."
+msgstr "Txekian jaioa. 35 hizkuntzatan agintzen du."
 
 #: index
 msgid ""
@@ -391,9 +394,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<span style=\"color:var(--g)\">Green</span> languages are built in, the others can be <a href=\"languages.html\">downloaded as packs</a>."
+"<span style=\"color:var(--g)\">Green</span> languages are built in. The others can be <a href=\"languages.html\">downloaded as packs</a>."
 msgstr ""
-"<span style=\"color:var(--g)\">Berdez</span> nabarmendutako hizkuntzak integratuta daude; gainerakoak <a href=\"languages.html\">pakete gisa deskarga daitezke</a>."
+"<span style=\"color:var(--g)\">Berdez</span> nabarmendutako hizkuntzak integratuta daude. Gainerakoak <a href=\"languages.html\">pakete gisa deskarga daitezke</a>."
 
 #: index
 msgid "Dictation"

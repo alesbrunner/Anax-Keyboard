@@ -200,8 +200,10 @@ msgid "Fixing a typo"
 msgstr "Een typfout verbeteren"
 
 #: index
-msgid "Predicts your next word like a dragonfly predicts its prey."
-msgstr "Voorspelt je volgende woord zoals een libel de vlucht van zijn prooi."
+msgid ""
+"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+msgstr ""
+"Voorspelt je volgende woorden, zoals een libel voorspelt waar zijn prooi zal zijn."
 
 #: index
 msgid ""
@@ -246,8 +248,8 @@ msgid "Start and end"
 msgstr "Begin en einde"
 
 #: index
-msgid "Rules the air. Now rules your text."
-msgstr "Heerst in de lucht. Nu ook over je tekst."
+msgid "Agile in the air, agile in your text."
+msgstr "Wendbaar in de lucht, wendbaar in je tekst."
 
 #: index
 msgid ""
@@ -342,8 +344,10 @@ msgid "Scientific calculator"
 msgstr "Wetenschappelijke rekenmachine"
 
 #: index
-msgid "Even sharp minds reach for a calculator."
-msgstr "Ook een scherpe geest grijpt weleens naar de rekenmachine."
+msgid ""
+"It can calculate its prey’s trajectory without a calculator. You might need one."
+msgstr ""
+"Hij berekent de baan van zijn prooi zonder rekenmachine. Jij hebt er misschien wel een nodig."
 
 #: index
 msgid ""
@@ -378,8 +382,8 @@ msgid "Hindi"
 msgstr "Hindi"
 
 #: index
-msgid "Born to rule – in 35 languages."
-msgstr "Geboren om te heersen – in 35 talen."
+msgid "Born in Czechia. Rules 35 languages."
+msgstr "Geboren in Tsjechië. Heerst over 35 talen."
 
 #: index
 msgid ""
@@ -389,9 +393,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<span style=\"color:var(--g)\">Green</span> languages are built in, the others can be <a href=\"languages.html\">downloaded as packs</a>."
+"<span style=\"color:var(--g)\">Green</span> languages are built in. The others can be <a href=\"languages.html\">downloaded as packs</a>."
 msgstr ""
-"<span style=\"color:var(--g)\">Groene</span> talen zijn ingebouwd, de andere kun je <a href=\"languages.html\">als pakket downloaden</a>."
+"<span style=\"color:var(--g)\">Groene</span> talen zijn ingebouwd. De andere kun je <a href=\"languages.html\">als pakket downloaden</a>."
 
 #: index
 msgid "Dictation"

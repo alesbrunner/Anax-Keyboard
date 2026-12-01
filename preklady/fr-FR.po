@@ -201,8 +201,9 @@ msgid "Fixing a typo"
 msgstr "Corriger une faute de frappe"
 
 #: index
-msgid "Predicts your next word like a dragonfly predicts its prey."
-msgstr "Devine ton prochain mot comme la libellule devine le vol de sa proie."
+msgid ""
+"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+msgstr "Devine tes prochains mots, comme la libellule devine où sera sa proie."
 
 #: index
 msgid ""
@@ -247,8 +248,8 @@ msgid "Start and end"
 msgstr "Début et fin"
 
 #: index
-msgid "Rules the air. Now rules your text."
-msgstr "Elle règne sur les airs. Désormais, sur ton texte aussi."
+msgid "Agile in the air, agile in your text."
+msgstr "Agile dans les airs, agile dans ton texte."
 
 #: index
 msgid ""
@@ -343,8 +344,10 @@ msgid "Scientific calculator"
 msgstr "Calculatrice scientifique"
 
 #: index
-msgid "Even sharp minds reach for a calculator."
-msgstr "Même les esprits vifs ont besoin d'une calculatrice."
+msgid ""
+"It can calculate its prey’s trajectory without a calculator. You might need one."
+msgstr ""
+"Elle calcule la trajectoire de sa proie sans calculatrice. Toi, il t'en faudra peut-être une."
 
 #: index
 msgid ""
@@ -379,8 +382,8 @@ msgid "Hindi"
 msgstr "Hindi"
 
 #: index
-msgid "Born to rule – in 35 languages."
-msgstr "Né pour régner – en 35 langues."
+msgid "Born in Czechia. Rules 35 languages."
+msgstr "Né en Tchéquie. Règne sur 35 langues."
 
 #: index
 msgid ""
@@ -390,9 +393,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<span style=\"color:var(--g)\">Green</span> languages are built in, the others can be <a href=\"languages.html\">downloaded as packs</a>."
+"<span style=\"color:var(--g)\">Green</span> languages are built in. The others can be <a href=\"languages.html\">downloaded as packs</a>."
 msgstr ""
-"Les langues <span style=\"color:var(--g)\">en vert</span> sont intégrées, les autres peuvent être <a href=\"languages.html\">téléchargées sous forme de paquets</a>."
+"Les langues <span style=\"color:var(--g)\">en vert</span> sont intégrées. Les autres peuvent être <a href=\"languages.html\">téléchargées sous forme de paquets</a>."
 
 #: index
 msgid "Dictation"

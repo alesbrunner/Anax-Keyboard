@@ -193,7 +193,7 @@ header{backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14p
 .l .nm small{white-space:nowrap}
 .lang{grid-template-columns:repeat(auto-fill,minmax(var(--lw,300px),1fr))}
 /* kategorie Jazyky: balíčky jako tlačítka s bílým okrajem → karta na stránce jazyků */
-a.chip{color:var(--tx);border-color:var(--tx)}
+a.chip{color:var(--tx);border-color:var(--mut)}
 a.chip:hover{background:var(--panel2);border-color:var(--g);color:var(--g);text-decoration:none}
 .note a{color:var(--tx);text-decoration:underline;text-underline-offset:3px}
 .l:target{border-color:var(--g);box-shadow:0 0 0 2px var(--g)}

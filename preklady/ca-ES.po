@@ -200,9 +200,10 @@ msgid "Fixing a typo"
 msgstr "Correcció d'un error tipogràfic"
 
 #: index
-msgid "Predicts your next word like a dragonfly predicts its prey."
+msgid ""
+"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
 msgstr ""
-"Preveu la teva paraula següent com una libèl·lula preveu el vol de la seva presa."
+"Preveu les teves paraules següents, com una libèl·lula preveu on serà la seva presa."
 
 #: index
 msgid ""
@@ -247,8 +248,8 @@ msgid "Start and end"
 msgstr "Inici i final"
 
 #: index
-msgid "Rules the air. Now rules your text."
-msgstr "Domina l'aire. Ara domina també el teu text."
+msgid "Agile in the air, agile in your text."
+msgstr "Àgil a l'aire, àgil en el teu text."
 
 #: index
 msgid ""
@@ -343,8 +344,10 @@ msgid "Scientific calculator"
 msgstr "Calculadora científica"
 
 #: index
-msgid "Even sharp minds reach for a calculator."
-msgstr "Fins i tot els caps més desperts fan servir la calculadora."
+msgid ""
+"It can calculate its prey’s trajectory without a calculator. You might need one."
+msgstr ""
+"Calcula la trajectòria de la presa sense calculadora. Tu potser en necessitaràs una."
 
 #: index
 msgid ""
@@ -379,8 +382,8 @@ msgid "Hindi"
 msgstr "Hindi"
 
 #: index
-msgid "Born to rule – in 35 languages."
-msgstr "Nascut per regnar – en 35 idiomes."
+msgid "Born in Czechia. Rules 35 languages."
+msgstr "Nascut a Txèquia. Domina 35 idiomes."
 
 #: index
 msgid ""
@@ -390,9 +393,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<span style=\"color:var(--g)\">Green</span> languages are built in, the others can be <a href=\"languages.html\">downloaded as packs</a>."
+"<span style=\"color:var(--g)\">Green</span> languages are built in. The others can be <a href=\"languages.html\">downloaded as packs</a>."
 msgstr ""
-"Els idiomes <span style=\"color:var(--g)\">en verd</span> són integrats; els altres es poden <a href=\"languages.html\">baixar com a paquets</a>."
+"Els idiomes <span style=\"color:var(--g)\">en verd</span> són integrats. Els altres es poden <a href=\"languages.html\">baixar com a paquets</a>."
 
 #: index
 msgid "Dictation"

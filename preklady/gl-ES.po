@@ -201,9 +201,10 @@ msgid "Fixing a typo"
 msgstr "Corrixir unha gralla"
 
 #: index
-msgid "Predicts your next word like a dragonfly predicts its prey."
+msgid ""
+"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
 msgstr ""
-"Anticipa a túa seguinte palabra coma a libélula anticipa o voo da súa presa."
+"Predí as túas próximas palabras, coma a libélula predí onde estará a súa presa."
 
 #: index
 msgid ""
@@ -248,8 +249,8 @@ msgid "Start and end"
 msgstr "Inicio e final"
 
 #: index
-msgid "Rules the air. Now rules your text."
-msgstr "Domina o aire. Agora domina tamén o teu texto."
+msgid "Agile in the air, agile in your text."
+msgstr "Áxil no aire, áxil no teu texto."
 
 #: index
 msgid ""
@@ -344,8 +345,10 @@ msgid "Scientific calculator"
 msgstr "Calculadora científica"
 
 #: index
-msgid "Even sharp minds reach for a calculator."
-msgstr "Ata as mentes máis áxiles botan man da calculadora."
+msgid ""
+"It can calculate its prey’s trajectory without a calculator. You might need one."
+msgstr ""
+"Calcula a traxectoria da súa presa sen calculadora. Ti quizais necesites unha."
 
 #: index
 msgid ""
@@ -380,8 +383,8 @@ msgid "Hindi"
 msgstr "Hindi"
 
 #: index
-msgid "Born to rule – in 35 languages."
-msgstr "Nado para reinar – en 35 idiomas."
+msgid "Born in Czechia. Rules 35 languages."
+msgstr "Nado en Chequia. Domina 35 idiomas."
 
 #: index
 msgid ""
@@ -391,9 +394,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<span style=\"color:var(--g)\">Green</span> languages are built in, the others can be <a href=\"languages.html\">downloaded as packs</a>."
+"<span style=\"color:var(--g)\">Green</span> languages are built in. The others can be <a href=\"languages.html\">downloaded as packs</a>."
 msgstr ""
-"Os idiomas <span style=\"color:var(--g)\">en verde</span> veñen incluídos; os demais pódense <a href=\"languages.html\">descargar como paquetes</a>."
+"Os idiomas <span style=\"color:var(--g)\">en verde</span> veñen incluídos. Os demais pódense <a href=\"languages.html\">descargar como paquetes</a>."
 
 #: index
 msgid "Dictation"
