@@ -62,8 +62,8 @@ msgstr ""
 "<strong class=\"story\">Diilhamkan oleh Swype. Lahir sebagai Swajp.</strong> Papan kekunci Android yang membolehkan anda menaip dengan leretan jari. Ia meneka perkataan berdasarkan konteks, mempelajari gaya anda, dan semua data anda kekal dalam telefon anda."
 
 #: index
-msgid "Get it on Google Play"
-msgstr "Dapatkannya di Google Play"
+msgid "Open Google Play"
+msgstr "Buka Google Play"
 
 #: index languages
 msgid "Language packs"

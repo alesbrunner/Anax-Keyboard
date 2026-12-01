@@ -62,8 +62,8 @@ msgstr ""
 "<strong class=\"story\">Inspirowany Swype’em. Narodzony jako Swajp.</strong> Klawiatura dla Androida, na której piszesz, przesuwając palcem po klawiszach. Odgaduje słowa z kontekstu, uczy się twojego stylu, a wszystkie dane zostają tylko w telefonie."
 
 #: index
-msgid "Get it on Google Play"
-msgstr "Pobierz z Google Play"
+msgid "Open Google Play"
+msgstr "Otwórz Google Play"
 
 #: index languages
 msgid "Language packs"

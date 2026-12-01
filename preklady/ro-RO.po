@@ -62,8 +62,8 @@ msgstr ""
 "<strong class=\"story\">Inspirată de Swype. Născută ca Swajp.</strong> O tastatură pentru Android pe care scrii glisând degetul. Ghicește cuvintele din context, învață stilul tău, iar toate datele tale rămân în telefon."
 
 #: index
-msgid "Get it on Google Play"
-msgstr "Disponibil pe Google Play"
+msgid "Open Google Play"
+msgstr "Deschide Google Play"
 
 #: index languages
 msgid "Language packs"

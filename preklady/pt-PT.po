@@ -62,8 +62,8 @@ msgstr ""
 "<strong class=\"story\">Inspirado no Swype. Nascido como Swajp.</strong> Um teclado Android em que escreve deslizando o dedo. Adivinha as palavras pelo contexto, aprende o seu estilo e todos os seus dados ficam no seu telefone."
 
 #: index
-msgid "Get it on Google Play"
-msgstr "Disponível no Google Play"
+msgid "Open Google Play"
+msgstr "Abrir o Google Play"
 
 #: index languages
 msgid "Language packs"

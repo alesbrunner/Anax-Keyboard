@@ -63,8 +63,8 @@ msgstr ""
 "<strong class=\"story\">Swype-n inspiratua. Swajp gisa jaioa.</strong> Hatza irristatuz idazteko Android teklatua. Hitzak testuinguruaren arabera asmatzen ditu, zure estiloa ikasten du, eta zure datu guztiak telefonoan geratzen dira."
 
 #: index
-msgid "Get it on Google Play"
-msgstr "Eskuratu Google Play-n"
+msgid "Open Google Play"
+msgstr "Ireki Google Play"
 
 #: index languages
 msgid "Language packs"

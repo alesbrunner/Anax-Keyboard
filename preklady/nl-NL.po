@@ -62,8 +62,8 @@ msgstr ""
 "<strong class=\"story\">Geïnspireerd door Swype. Geboren als Swajp.</strong> Een Android-toetsenbord waarop je typt door met je vinger over de toetsen te glijden. Het raadt woorden uit de context, leert jouw stijl en al je gegevens blijven op je telefoon."
 
 #: index
-msgid "Get it on Google Play"
-msgstr "Ontdek het op Google Play"
+msgid "Open Google Play"
+msgstr "Google Play openen"
 
 #: index languages
 msgid "Language packs"

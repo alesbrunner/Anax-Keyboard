@@ -62,8 +62,8 @@ msgstr ""
 "<strong class=\"story\">Swype'ist inspireeritud. Sündinud Swajpina.</strong> Androidi klaviatuur, millel kirjutad sõrme libistades. See arvab sõnu konteksti järgi, õpib sinu stiili ja kõik sinu andmed jäävad telefoni."
 
 #: index
-msgid "Get it on Google Play"
-msgstr "Hangi see Google Playst"
+msgid "Open Google Play"
+msgstr "Ava Google Play"
 
 #: index languages
 msgid "Language packs"

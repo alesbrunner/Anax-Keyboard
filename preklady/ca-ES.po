@@ -62,8 +62,8 @@ msgstr ""
 "<strong class=\"story\">Inspirat en Swype. Nascut com a Swajp.</strong> Un teclat per a Android on escrius lliscant el dit. Endevina les paraules pel context, aprèn el teu estil i totes les teves dades es queden al telèfon."
 
 #: index
-msgid "Get it on Google Play"
-msgstr "Disponible a Google Play"
+msgid "Open Google Play"
+msgstr "Obre Google Play"
 
 #: index languages
 msgid "Language packs"

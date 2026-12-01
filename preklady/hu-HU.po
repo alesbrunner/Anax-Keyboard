@@ -63,8 +63,8 @@ msgstr ""
 "<strong class=\"story\">A Swype ihlette. Swajpként született.</strong> Androidos billentyűzet, amelyen az ujjad egyetlen suhintásával írsz. A szavakat a szövegkörnyezetből találja ki, megtanulja a stílusodat, és minden adatod a telefonodon marad."
 
 #: index
-msgid "Get it on Google Play"
-msgstr "Szerezd meg: Google Play"
+msgid "Open Google Play"
+msgstr "Google Play megnyitása"
 
 #: index languages
 msgid "Language packs"

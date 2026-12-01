@@ -53,7 +53,7 @@ h3{margin:0 0 6px;font-size:17px}
 .l a.dl svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .note{color:var(--mut);font-size:14px}
 .box{background:linear-gradient(135deg,#9ccc6518,#9ccc6505);border:1px solid #9ccc6540;border-radius:16px;padding:20px 22px}
-pre{white-space:pre-wrap;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;font-size:13px;line-height:1.5}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%;overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;font-size:13px;line-height:1.5}
 footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}footer .bar{justify-content:space-between}
 .doc h2{font-size:19px;margin:30px 0 8px}.doc h1{font-size:30px}
 .en{border-top:1px solid var(--line);margin-top:44px;padding-top:12px}
@@ -198,3 +198,9 @@ a.chip:hover{background:var(--panel2);border-color:var(--g);color:var(--g);text-
 .note a{color:var(--tx);text-decoration:underline;text-underline-offset:3px}
 .l:target{border-color:var(--g);box-shadow:0 0 0 2px var(--g)}
 .l{scroll-margin-top:90px}
+
+/* Google Play: šipka = přesměrování */
+.btn.play svg{width:18px;height:18px}
+@media(max-width:600px){.row:has(.play){flex-wrap:nowrap;gap:8px}.row:has(.play) .btn{padding-left:12px;padding-right:12px;white-space:nowrap;font-size:14.5px;gap:6px}}
+.btn.play svg{fill:none!important;stroke:currentColor;stroke-width:2.2;margin-left:2px}
+@media(max-width:600px){.row:has(.play) .btn{font-size:13.5px;padding-left:10px;padding-right:10px}.row:has(.play) .btn svg{width:16px;height:16px}}

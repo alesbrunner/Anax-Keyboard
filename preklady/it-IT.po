@@ -63,8 +63,8 @@ msgstr ""
 "<strong class=\"story\">Ispirata a Swype. Nata come Swajp.</strong> Una tastiera Android su cui scrivi facendo scivolare il dito. Indovina le parole dal contesto, impara il tuo stile e tutti i tuoi dati restano sul telefono."
 
 #: index
-msgid "Get it on Google Play"
-msgstr "Disponibile su Google Play"
+msgid "Open Google Play"
+msgstr "Apri Google Play"
 
 #: index languages
 msgid "Language packs"

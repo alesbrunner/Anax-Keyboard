@@ -62,8 +62,8 @@ msgstr ""
 "<strong class=\"story\">Swype से प्रेरित। Swajp के रूप में जन्मा।</strong> Android के लिए एक कीबोर्ड, जिस पर आप उंगली फिसलाकर लिखते हैं। यह संदर्भ से शब्दों का अनुमान लगाता है, आपका अंदाज़ सीखता है, और आपका सारा डेटा आपके फ़ोन में ही रहता है।"
 
 #: index
-msgid "Get it on Google Play"
-msgstr "इसे Google Play पर पाएं"
+msgid "Open Google Play"
+msgstr "Google Play खोलें"
 
 #: index languages
 msgid "Language packs"

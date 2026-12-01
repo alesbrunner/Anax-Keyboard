@@ -62,8 +62,8 @@ msgstr ""
 "<strong class=\"story\">Nadahnuta Swypeom. Rođena kao Swajp.</strong> Tastatura za Android na kojoj kucaš klizanjem prsta. Reči pogađa iz konteksta, uči tvoj stil, a svi tvoji podaci ostaju na telefonu."
 
 #: index
-msgid "Get it on Google Play"
-msgstr "Nabavite na Google Play"
+msgid "Open Google Play"
+msgstr "Otvori Google Play"
 
 #: index languages
 msgid "Language packs"

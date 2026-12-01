@@ -62,8 +62,8 @@ msgstr ""
 "<strong class=\"story\">Frymëzuar nga Swype. Lindur si Swajp.</strong> Tastierë për Android ku shkruan duke rrëshqitur gishtin. I gjen fjalët sipas kontekstit, mëson stilin tënd dhe të gjitha të dhënat e tua mbeten në telefon."
 
 #: index
-msgid "Get it on Google Play"
-msgstr "Merre në Google Play"
+msgid "Open Google Play"
+msgstr "Hap Google Play"
 
 #: index languages
 msgid "Language packs"

@@ -63,8 +63,8 @@ msgstr ""
 "<strong class=\"story\">Navdihnil jo je Swype. Rodila se je kot Swajp.</strong> Tipkovnica za Android, na kateri pišeš s potegom prsta. Besede ugiba iz sobesedila, uči se tvojega sloga, vsi tvoji podatki pa ostanejo v telefonu."
 
 #: index
-msgid "Get it on Google Play"
-msgstr "Prenesi z Google Play"
+msgid "Open Google Play"
+msgstr "Odpri Google Play"
 
 #: index languages
 msgid "Language packs"

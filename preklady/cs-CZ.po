@@ -62,8 +62,8 @@ msgstr ""
 "<strong class=\"story\">Inspirován Swypem. Zrozen jako Swajp.</strong> Klávesnice pro Android, na které píšeš tahem prstu. Slova hádá podle kontextu, učí se z tvého stylu a všechna data zůstávají jen v telefonu."
 
 #: index
-msgid "Get it on Google Play"
-msgstr "Stáhnout z Google Play"
+msgid "Open Google Play"
+msgstr "Otevřít Google Play"
 
 #: index languages
 msgid "Language packs"

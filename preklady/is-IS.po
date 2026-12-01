@@ -63,8 +63,8 @@ msgstr ""
 "<strong class=\"story\">Innblásið af Swype. Fætt sem Swajp.</strong> Android-lyklaborð sem þú skrifar á með því að renna fingrinum. Það giskar á orð út frá samhengi, lærir þinn stíl og öll gögnin þín haldast í símanum."
 
 #: index
-msgid "Get it on Google Play"
-msgstr "Fáðu það á Google Play"
+msgid "Open Google Play"
+msgstr "Opna Google Play"
 
 #: index languages
 msgid "Language packs"

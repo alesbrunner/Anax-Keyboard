@@ -62,8 +62,8 @@ msgstr ""
 "<strong class=\"story\">Terinspirasi Swype. Lahir sebagai Swajp.</strong> Keyboard Android yang bisa kamu pakai mengetik cukup dengan menggeser jari. Ia menebak kata dari konteks, mempelajari gayamu, dan semua datamu tetap di ponsel."
 
 #: index
-msgid "Get it on Google Play"
-msgstr "Temukan di Google Play"
+msgid "Open Google Play"
+msgstr "Buka Google Play"
 
 #: index languages
 msgid "Language packs"

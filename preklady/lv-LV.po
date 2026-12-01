@@ -62,8 +62,8 @@ msgstr ""
 "<strong class=\"story\">Swype iedvesmota. Dzimusi kā Swajp.</strong> Android tastatūra, kurā raksti, vienkārši velkot pirkstu. Tā min vārdus pēc konteksta, mācās tavu stilu, un visi tavi dati paliek tālrunī."
 
 #: index
-msgid "Get it on Google Play"
-msgstr "Iegūt Google Play"
+msgid "Open Google Play"
+msgstr "Atvērt Google Play"
 
 #: index languages
 msgid "Language packs"

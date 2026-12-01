@@ -62,8 +62,8 @@ msgstr ""
 "<strong class=\"story\">Swypen innoittama. Syntynyt Swajpina.</strong> Android-näppäimistö, jolla kirjoitat sormen liu’utuksella. Se arvaa sanat asiayhteydestä, oppii tyylisi, ja kaikki tietosi pysyvät puhelimessasi."
 
 #: index
-msgid "Get it on Google Play"
-msgstr "Saatavana Google Playsta"
+msgid "Open Google Play"
+msgstr "Avaa Google Play"
 
 #: index languages
 msgid "Language packs"

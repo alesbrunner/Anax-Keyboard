@@ -63,8 +63,8 @@ msgstr ""
 "<strong class=\"story\">Įkvėpta Swype. Gimusi kaip Swajp.</strong> Android klaviatūra, kuria rašote tiesiog braukdami pirštu. Žodžius spėja pagal kontekstą, mokosi jūsų stiliaus, o visi jūsų duomenys lieka telefone."
 
 #: index
-msgid "Get it on Google Play"
-msgstr "Gaukite „Google Play“"
+msgid "Open Google Play"
+msgstr "Atidaryti Google Play"
 
 #: index languages
 msgid "Language packs"
