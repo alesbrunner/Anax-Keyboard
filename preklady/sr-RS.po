@@ -201,7 +201,7 @@ msgstr "Ispravka slovne greške"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Predviđa tvoje sledeće reči kao što vilin konjic predviđa gde će mu biti plen."
 
@@ -345,8 +345,9 @@ msgstr "Naučni kalkulator"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
-msgstr "Putanju plena izračuna bez kalkulatora. Tebi bi mogao zatrebati."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
+msgstr ""
+"Vilin konjic izračuna putanju plena bez kalkulatora. Tebi bi mogao zatrebati."
 
 #: index
 msgid ""

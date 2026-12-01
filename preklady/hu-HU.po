@@ -202,7 +202,7 @@ msgstr "Elírás javítása"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Megjósolja a következő szavaidat, ahogy a szitakötő is megjósolja, hol lesz a zsákmánya."
 
@@ -346,9 +346,9 @@ msgstr "Tudományos számológép"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
-"Számológép nélkül kiszámolja zsákmánya röppályáját. Neked talán kell egy."
+"A szitakötő számológép nélkül kiszámolja zsákmánya röppályáját. Neked talán kell egy."
 
 #: index
 msgid ""

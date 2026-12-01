@@ -201,7 +201,7 @@ msgstr "Corectarea unei greșeli de tastare"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Îți prevede următoarele cuvinte, cum prevede libelula unde va fi prada."
 
@@ -345,9 +345,9 @@ msgstr "Calculator științific"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
-"Calculează traiectoria prăzii fără calculator. Ție s-ar putea să-ți trebuiască unul."
+"Libelula calculează traiectoria prăzii fără calculator. Ție s-ar putea să-ți trebuiască unul."
 
 #: index
 msgid ""

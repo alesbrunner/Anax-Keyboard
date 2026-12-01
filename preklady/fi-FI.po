@@ -201,7 +201,7 @@ msgstr "Kirjoitusvirheen korjaus"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Ennakoi seuraavat sanasi kuin sudenkorento ennakoi, missä sen saalis on."
 
@@ -345,9 +345,9 @@ msgstr "Tieteellinen laskin"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
-"Se laskee saaliinsa lentoradan ilman laskinta. Sinä saatat tarvita sellaisen."
+"Sudenkorento laskee saaliinsa lentoradan ilman laskinta. Sinä saatat tarvita sellaisen."
 
 #: index
 msgid ""

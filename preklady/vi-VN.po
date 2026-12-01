@@ -202,7 +202,7 @@ msgstr "Sửa lỗi gõ sai"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Đoán trước những từ tiếp theo của bạn, như chuồn chuồn đoán trước con mồi sẽ ở đâu."
 
@@ -346,9 +346,9 @@ msgstr "Máy tính khoa học"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
-"Nó tính được quỹ đạo của con mồi mà không cần máy tính. Có lẽ bạn sẽ cần một cái."
+"Chuồn chuồn tính được quỹ đạo của con mồi mà không cần máy tính. Có lẽ bạn sẽ cần một cái."
 
 #: index
 msgid ""

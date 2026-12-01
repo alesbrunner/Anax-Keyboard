@@ -201,7 +201,7 @@ msgstr "Correcció d'un error tipogràfic"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Preveu les teves paraules següents, com una libèl·lula preveu on serà la seva presa."
 
@@ -345,9 +345,9 @@ msgstr "Calculadora científica"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
-"Calcula la trajectòria de la presa sense calculadora. Tu potser en necessitaràs una."
+"La libèl·lula calcula la trajectòria de la presa sense calculadora. Tu potser en necessitaràs una."
 
 #: index
 msgid ""

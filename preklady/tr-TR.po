@@ -201,7 +201,7 @@ msgstr "Yazım hatasını düzeltme"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Sonraki kelimelerini, yusufçuğun avının nerede olacağını sezdiği gibi sezer."
 
@@ -345,9 +345,9 @@ msgstr "Bilimsel hesap makinesi"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
-"Avının rotasını hesap makinesi olmadan hesaplar. Sana bir tane lazım olabilir."
+"Yusufçuk avının rotasını hesap makinesi olmadan hesaplar. Sana bir tane lazım olabilir."
 
 #: index
 msgid ""

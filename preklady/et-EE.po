@@ -201,7 +201,7 @@ msgstr "Trükivea parandamine"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Ennustab sinu järgmisi sõnu, nagu kiil ennustab, kus tema saakloom järgmisel hetkel on."
 
@@ -345,7 +345,7 @@ msgstr "Teaduslik kalkulaator"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
 "Kiil arvutab saagi trajektoori ilma kalkulaatorita. Sinul võib seda vaja minna."
 

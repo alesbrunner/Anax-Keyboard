@@ -202,7 +202,7 @@ msgstr "Rašybos klaidos taisymas"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Nuspėja kitus jūsų žodžius, kaip laumžirgis nuspėja, kur bus jo grobis."
 
@@ -346,9 +346,9 @@ msgstr "Mokslinis skaičiuotuvas"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
-"Grobio trajektoriją apskaičiuoja be skaičiuotuvo. Jums jo gali prireikti."
+"Laumžirgis grobio trajektoriją apskaičiuoja be skaičiuotuvo. Jums jo gali prireikti."
 
 #: index
 msgid ""

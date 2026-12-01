@@ -201,7 +201,7 @@ msgstr "Oprava překlepu"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr "Předvídá tvá další slova, jako šídlo předvídá polohu své kořisti."
 
 #: index
@@ -344,9 +344,9 @@ msgstr "Vědecká kalkulačka"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
-"Dokáže vypočítat trajektorii kořisti bez kalkulačky. Tobě se ale může hodit."
+"Šídlo sice dokáže vypočítat trajektorii kořisti bez kalkulačky. Tobě se ale může hodit."
 
 #: index
 msgid ""

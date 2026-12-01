@@ -202,7 +202,7 @@ msgstr "Corriger une faute de frappe"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr "Devine tes prochains mots, comme la libellule devine où sera sa proie."
 
 #: index
@@ -345,9 +345,9 @@ msgstr "Calculatrice scientifique"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
-"Elle calcule la trajectoire de sa proie sans calculatrice. Toi, il t'en faudra peut-être une."
+"La libellule calcule la trajectoire de sa proie sans calculatrice. Toi, il t'en faudra peut-être une."
 
 #: index
 msgid ""

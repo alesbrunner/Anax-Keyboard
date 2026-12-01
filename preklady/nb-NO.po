@@ -202,7 +202,7 @@ msgstr "Rette en skrivefeil"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Forutser dine neste ord, slik en øyenstikker forutser hvor byttet vil være."
 
@@ -346,8 +346,9 @@ msgstr "Vitenskapelig kalkulator"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
-msgstr "Den beregner byttets bane uten kalkulator. Du trenger kanskje en."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
+msgstr ""
+"Øyenstikkeren beregner byttets bane uten kalkulator. Du trenger kanskje en."
 
 #: index
 msgid ""

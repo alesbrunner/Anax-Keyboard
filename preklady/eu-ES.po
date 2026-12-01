@@ -202,7 +202,7 @@ msgstr "Akats tipografikoa zuzentzea"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Zure hurrengo hitzak iragartzen ditu, burruntziak bere harrapakina non egongo den iragartzen duen bezala."
 
@@ -346,9 +346,9 @@ msgstr "Kalkulagailu zientifikoa"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
-"Harrapakinaren ibilbidea kalkulagailurik gabe kalkula dezake. Zuk agian bat beharko duzu."
+"Burruntziak harrapakinaren ibilbidea kalkulagailurik gabe kalkula dezake. Zuk agian bat beharko duzu."
 
 #: index
 msgid ""

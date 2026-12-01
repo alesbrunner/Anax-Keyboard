@@ -201,7 +201,7 @@ msgstr "Poprawianie literówki"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Przewiduje twoje kolejne słowa, tak jak ważka przewiduje, gdzie będzie jej ofiara."
 
@@ -345,8 +345,8 @@ msgstr "Kalkulator naukowy"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
-msgstr "Oblicza tor lotu ofiary bez kalkulatora. Tobie może się przydać."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
+msgstr "Ważka oblicza tor lotu ofiary bez kalkulatora. Tobie może się przydać."
 
 #: index
 msgid ""

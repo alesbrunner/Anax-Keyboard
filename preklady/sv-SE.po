@@ -202,7 +202,7 @@ msgstr "Rätta ett stavfel"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Förutser dina nästa ord, som en trollslända förutser var bytet kommer att vara."
 
@@ -346,8 +346,9 @@ msgstr "Vetenskaplig miniräknare"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
-msgstr "Den räknar ut bytets bana utan miniräknare. Du kanske behöver en."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
+msgstr ""
+"Trollsländan räknar ut bytets bana utan miniräknare. Du kanske behöver en."
 
 #: index
 msgid ""

@@ -201,7 +201,7 @@ msgstr "Een typfout verbeteren"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Voorspelt je volgende woorden, zoals een libel voorspelt waar zijn prooi zal zijn."
 
@@ -345,9 +345,9 @@ msgstr "Wetenschappelijke rekenmachine"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
-"Hij berekent de baan van zijn prooi zonder rekenmachine. Jij hebt er misschien wel een nodig."
+"Een libel berekent de baan van zijn prooi zonder rekenmachine. Jij hebt er misschien wel een nodig."
 
 #: index
 msgid ""

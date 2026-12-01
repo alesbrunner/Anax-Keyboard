@@ -201,7 +201,7 @@ msgstr "Drukas kļūdas labošana"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr "Paredz tavus nākamos vārdus, kā spāre paredz, kur būs tās medījums."
 
 #: index
@@ -344,9 +344,9 @@ msgstr "Zinātniskais kalkulators"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
-"Medījuma trajektoriju tā aprēķina bez kalkulatora. Tev tas varētu noderēt."
+"Spāre medījuma trajektoriju aprēķina bez kalkulatora. Tev tas varētu noderēt."
 
 #: index
 msgid ""

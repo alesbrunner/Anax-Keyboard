@@ -201,7 +201,7 @@ msgstr "Rettelse af en tastefejl"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Forudser dine næste ord, som en guldsmed forudser, hvor dens bytte vil være."
 
@@ -345,9 +345,9 @@ msgstr "Videnskabelig lommeregner"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
-"Den kan beregne byttets bane uden lommeregner. Du får måske brug for en."
+"Guldsmeden kan beregne byttets bane uden lommeregner. Du får måske brug for en."
 
 #: index
 msgid ""

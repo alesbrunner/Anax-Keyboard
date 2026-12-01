@@ -201,7 +201,7 @@ msgstr "Memperbaiki salah ketik"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Menebak kata-kata berikutnya, seperti capung menebak di mana mangsanya akan berada."
 
@@ -345,9 +345,9 @@ msgstr "Kalkulator ilmiah"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
-"Ia bisa menghitung lintasan mangsanya tanpa kalkulator. Kamu mungkin butuh satu."
+"Capung bisa menghitung lintasan mangsanya tanpa kalkulator. Kamu mungkin butuh satu."
 
 #: index
 msgid ""

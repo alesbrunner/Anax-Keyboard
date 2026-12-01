@@ -202,7 +202,7 @@ msgstr "Correggere un refuso"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Prevede le tue prossime parole, come una libellula prevede dove sarà la sua preda."
 
@@ -346,9 +346,9 @@ msgstr "Calcolatrice scientifica"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
-"Calcola la traiettoria della preda senza calcolatrice. A te forse servirà."
+"La libellula calcola la traiettoria della preda senza calcolatrice. A te forse servirà."
 
 #: index
 msgid ""

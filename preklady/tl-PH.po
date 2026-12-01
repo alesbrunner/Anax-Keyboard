@@ -202,7 +202,7 @@ msgstr "Pagwawasto ng typo"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Nahuhulaan ang mga susunod mong salita, gaya ng tutubing nahuhulaan kung saan mapupunta ang biktima nito."
 
@@ -346,9 +346,9 @@ msgstr "Scientific calculator"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
-"Kaya nitong kalkulahin ang daan ng biktima nang walang calculator. Ikaw, baka kailangan mo ng isa."
+"Kaya ng tutubi na kalkulahin ang daan ng biktima nang walang calculator. Ikaw, baka kailangan mo ng isa."
 
 #: index
 msgid ""

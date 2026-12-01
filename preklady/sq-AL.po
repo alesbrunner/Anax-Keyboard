@@ -201,7 +201,7 @@ msgstr "Korrigjimi i një gabimi shtypi"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Parashikon fjalët e tua të radhës, ashtu si pilivesa parashikon ku do të jetë preja."
 
@@ -345,9 +345,9 @@ msgstr "Makinë llogaritëse shkencore"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
-"E llogarit trajektoren e presë pa makinë llogaritëse. Ty mund të të duhet një."
+"Pilivesa e llogarit trajektoren e presë pa makinë llogaritëse. Ty mund të të duhet një."
 
 #: index
 msgid ""

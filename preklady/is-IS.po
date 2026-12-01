@@ -202,7 +202,7 @@ msgstr "Leiðrétting á innsláttarvillu"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Sér næstu orð þín fyrir eins og drekafluga sér fyrir hvar bráðin verður."
 
@@ -346,8 +346,9 @@ msgstr "Vísindareiknivél"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
-msgstr "Hún reiknar braut bráðarinnar án reiknivélar. Þú gætir þurft eina."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
+msgstr ""
+"Drekaflugan reiknar braut bráðarinnar án reiknivélar. Þú gætir þurft eina."
 
 #: index
 msgid ""

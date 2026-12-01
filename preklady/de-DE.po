@@ -201,7 +201,7 @@ msgstr "Tippfehler korrigieren"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "Sagt deine nächsten Wörter voraus, wie eine Libelle vorhersagt, wo ihre Beute sein wird."
 
@@ -345,9 +345,9 @@ msgstr "Wissenschaftlicher Rechner"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
-"Sie berechnet die Flugbahn ihrer Beute ohne Taschenrechner. Du brauchst vielleicht einen."
+"Die Libelle berechnet die Flugbahn ihrer Beute ohne Taschenrechner. Du brauchst vielleicht einen."
 
 #: index
 msgid ""

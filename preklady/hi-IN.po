@@ -201,7 +201,7 @@ msgstr "टाइपिंग की गलती सुधारना"
 
 #: index
 msgid ""
-"Predicts your next words, like a hawker dragonfly predicts where its prey will be."
+"Predicts your next words, like a dragonfly predicts where its prey will be."
 msgstr ""
 "आपके अगले शब्द वैसे ही भाँप लेता है, जैसे ड्रैगनफ़्लाई भाँप लेती है कि उसका शिकार कहाँ होगा।"
 
@@ -345,7 +345,7 @@ msgstr "वैज्ञानिक कैलकुलेटर"
 
 #: index
 msgid ""
-"It can calculate its prey’s trajectory without a calculator. You might need one."
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
 "ड्रैगनफ़्लाई बिना कैलकुलेटर के अपने शिकार का रास्ता निकाल लेती है। आपको शायद कैलकुलेटर की ज़रूरत पड़े।"
 
