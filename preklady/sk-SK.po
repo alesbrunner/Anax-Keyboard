@@ -62,6 +62,12 @@ msgstr ""
 "<strong class=\"story\">Inšpirovaný Swypom. Zrodený ako Swajp.</strong> Klávesnica pre Android, na ktorej píšeš ťahom prsta. Slová háda podľa kontextu, učí sa tvoj štýl a všetky údaje zostávajú len v telefóne."
 
 #: index
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+"Zrodená z túžby po dokonalosti – ako Anax imperator, cisár hmyzej ríše."
+
+#: index
 msgid "Open Google Play"
 msgstr "Otvoriť Google Play"
 

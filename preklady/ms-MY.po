@@ -62,6 +62,12 @@ msgstr ""
 "<strong class=\"story\">Diilhamkan oleh Swype. Lahir sebagai Swajp.</strong> Papan kekunci Android yang membolehkan anda menaip dengan leretan jari. Ia meneka perkataan berdasarkan konteks, mempelajari gaya anda, dan semua data anda kekal dalam telefon anda."
 
 #: index
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+"Lahir daripada keinginan untuk kesempurnaan – seperti Anax imperator, maharaja empayar serangga."
+
+#: index
 msgid "Open Google Play"
 msgstr "Buka Google Play"
 

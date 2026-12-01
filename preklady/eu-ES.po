@@ -63,6 +63,12 @@ msgstr ""
 "<strong class=\"story\">Swype-n inspiratua. Swajp gisa jaioa.</strong> Hatza irristatuz idazteko Android teklatua. Hitzak testuinguruaren arabera asmatzen ditu, zure estiloa ikasten du, eta zure datu guztiak telefonoan geratzen dira."
 
 #: index
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+"Perfekziorako grinatik jaioa – Anax imperator bezala, intsektuen inperioko enperadorea."
+
+#: index
 msgid "Open Google Play"
 msgstr "Ireki Google Play"
 

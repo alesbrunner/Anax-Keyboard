@@ -62,6 +62,12 @@ msgstr ""
 "<strong class=\"story\">Swype iedvesmota. Dzimusi kā Swajp.</strong> Android tastatūra, kurā raksti, vienkārši velkot pirkstu. Tā min vārdus pēc konteksta, mācās tavu stilu, un visi tavi dati paliek tālrunī."
 
 #: index
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+"Dzimusi no tieksmes pēc pilnības – kā Anax imperator, kukaiņu impērijas imperators."
+
+#: index
 msgid "Open Google Play"
 msgstr "Atvērt Google Play"
 

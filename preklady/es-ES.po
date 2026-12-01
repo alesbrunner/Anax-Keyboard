@@ -62,6 +62,12 @@ msgstr ""
 "<strong class=\"story\">Inspirado en Swype. Nacido como Swajp.</strong> Un teclado para Android en el que escribes deslizando el dedo. Adivina las palabras por el contexto, aprende tu estilo y todos tus datos se quedan en tu teléfono."
 
 #: index
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+"Nacido del afán de perfección – como Anax imperator, emperador del imperio de los insectos."
+
+#: index
 msgid "Open Google Play"
 msgstr "Abrir Google Play"
 

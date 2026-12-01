@@ -62,6 +62,12 @@ msgstr ""
 "<strong class=\"story\">Inspirată de Swype. Născută ca Swajp.</strong> O tastatură pentru Android pe care scrii glisând degetul. Ghicește cuvintele din context, învață stilul tău, iar toate datele tale rămân în telefon."
 
 #: index
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+"Născută din nevoia de perfecțiune – precum Anax imperator, împăratul imperiului insectelor."
+
+#: index
 msgid "Open Google Play"
 msgstr "Deschide Google Play"
 

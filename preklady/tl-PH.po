@@ -63,6 +63,12 @@ msgstr ""
 "<strong class=\"story\">Hango sa Swype. Isinilang bilang Swajp.</strong> Isang Android keyboard kung saan isang dausdos lang ng daliri ang kailangan para mag-type. Hinuhulaan nito ang mga salita mula sa konteksto, natututo sa istilo mo, at nananatili sa telepono mo ang lahat ng iyong data."
 
 #: index
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+"Isinilang mula sa paghahangad ng kasakdalan – gaya ng Anax imperator, emperador ng imperyo ng mga insekto."
+
+#: index
 msgid "Open Google Play"
 msgstr "Buksan ang Google Play"
 

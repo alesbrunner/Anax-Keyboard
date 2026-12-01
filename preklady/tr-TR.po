@@ -62,6 +62,12 @@ msgstr ""
 "<strong class=\"story\">Swype'tan ilham aldı. Swajp olarak doğdu.</strong> Parmağını kaydırarak yazdığın bir Android klavyesi. Kelimeleri bağlamdan tahmin eder, tarzını öğrenir ve tüm verilerin telefonunda kalır."
 
 #: index
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+"Mükemmellik arzusundan doğdu – tıpkı Anax imperator gibi, böcek imparatorluğunun imparatoru."
+
+#: index
 msgid "Open Google Play"
 msgstr "Google Play'i aç"
 

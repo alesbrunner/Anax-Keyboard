@@ -62,6 +62,12 @@ msgstr ""
 "<strong class=\"story\">Frymëzuar nga Swype. Lindur si Swajp.</strong> Tastierë për Android ku shkruan duke rrëshqitur gishtin. I gjen fjalët sipas kontekstit, mëson stilin tënd dhe të gjitha të dhënat e tua mbeten në telefon."
 
 #: index
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+"E lindur nga dëshira për përsosmëri – si Anax imperator, perandori i perandorisë së insekteve."
+
+#: index
 msgid "Open Google Play"
 msgstr "Hap Google Play"
 

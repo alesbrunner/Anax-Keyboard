@@ -62,6 +62,12 @@ msgstr ""
 "<strong class=\"story\">Inspirat en Swype. Nascut com a Swajp.</strong> Un teclat per a Android on escrius lliscant el dit. Endevina les paraules pel context, aprèn el teu estil i totes les teves dades es queden al telèfon."
 
 #: index
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+"Nascut del desig de perfecció – com l'Anax imperator, emperador de l'imperi dels insectes."
+
+#: index
 msgid "Open Google Play"
 msgstr "Obre Google Play"
 

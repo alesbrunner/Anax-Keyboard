@@ -63,6 +63,12 @@ msgstr ""
 "<strong class=\"story\">Innblásið af Swype. Fætt sem Swajp.</strong> Android-lyklaborð sem þú skrifar á með því að renna fingrinum. Það giskar á orð út frá samhengi, lærir þinn stíl og öll gögnin þín haldast í símanum."
 
 #: index
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+"Fætt af þörfinni fyrir fullkomnun – eins og Anax imperator, keisari skordýraveldisins."
+
+#: index
 msgid "Open Google Play"
 msgstr "Opna Google Play"
 

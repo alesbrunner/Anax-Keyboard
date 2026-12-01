@@ -62,6 +62,12 @@ msgstr ""
 "<strong class=\"story\">Terinspirasi Swype. Lahir sebagai Swajp.</strong> Keyboard Android yang bisa kamu pakai mengetik cukup dengan menggeser jari. Ia menebak kata dari konteks, mempelajari gayamu, dan semua datamu tetap di ponsel."
 
 #: index
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+"Lahir dari hasrat akan kesempurnaan – seperti Anax imperator, kaisar kekaisaran serangga."
+
+#: index
 msgid "Open Google Play"
 msgstr "Buka Google Play"
 

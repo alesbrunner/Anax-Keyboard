@@ -62,6 +62,12 @@ msgstr ""
 "<strong class=\"story\">Swype'ist inspireeritud. Sündinud Swajpina.</strong> Androidi klaviatuur, millel kirjutad sõrme libistades. See arvab sõnu konteksti järgi, õpib sinu stiili ja kõik sinu andmed jäävad telefoni."
 
 #: index
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+"Sündinud täiuslikkuse ihast – nagu Anax imperator, putukate impeeriumi keiser."
+
+#: index
 msgid "Open Google Play"
 msgstr "Ava Google Play"
 

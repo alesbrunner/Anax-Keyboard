@@ -62,6 +62,12 @@ msgstr ""
 "<strong class=\"story\">Geïnspireerd door Swype. Geboren als Swajp.</strong> Een Android-toetsenbord waarop je typt door met je vinger over de toetsen te glijden. Het raadt woorden uit de context, leert jouw stijl en al je gegevens blijven op je telefoon."
 
 #: index
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+"Geboren uit de drang naar perfectie – zoals Anax imperator, keizer van het insectenrijk."
+
+#: index
 msgid "Open Google Play"
 msgstr "Google Play openen"
 

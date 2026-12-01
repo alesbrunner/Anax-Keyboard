@@ -63,6 +63,12 @@ msgstr ""
 "<strong class=\"story\">Navdihnil jo je Swype. Rodila se je kot Swajp.</strong> Tipkovnica za Android, na kateri pišeš s potegom prsta. Besede ugiba iz sobesedila, uči se tvojega sloga, vsi tvoji podatki pa ostanejo v telefonu."
 
 #: index
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+"Rojena iz želje po popolnosti – kot Anax imperator, cesar žuželčjega cesarstva."
+
+#: index
 msgid "Open Google Play"
 msgstr "Odpri Google Play"
 

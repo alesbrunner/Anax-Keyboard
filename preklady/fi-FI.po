@@ -62,6 +62,12 @@ msgstr ""
 "<strong class=\"story\">Swypen innoittama. Syntynyt Swajpina.</strong> Android-näppäimistö, jolla kirjoitat sormen liu’utuksella. Se arvaa sanat asiayhteydestä, oppii tyylisi, ja kaikki tietosi pysyvät puhelimessasi."
 
 #: index
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+"Syntynyt täydellisyyden kaipuusta – kuin Anax imperator, hyönteisimperiumin keisari."
+
+#: index
 msgid "Open Google Play"
 msgstr "Avaa Google Play"
 

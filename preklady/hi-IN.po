@@ -62,6 +62,12 @@ msgstr ""
 "<strong class=\"story\">Swype से प्रेरित। Swajp के रूप में जन्मा।</strong> Android के लिए एक कीबोर्ड, जिस पर आप उंगली फिसलाकर लिखते हैं। यह संदर्भ से शब्दों का अनुमान लगाता है, आपका अंदाज़ सीखता है, और आपका सारा डेटा आपके फ़ोन में ही रहता है।"
 
 #: index
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+"पूर्णता की चाह से जन्मा – Anax imperator की तरह, कीट साम्राज्य का सम्राट।"
+
+#: index
 msgid "Open Google Play"
 msgstr "Google Play खोलें"
 

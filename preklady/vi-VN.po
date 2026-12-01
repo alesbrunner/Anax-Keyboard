@@ -63,6 +63,12 @@ msgstr ""
 "<strong class=\"story\">Cảm hứng từ Swype. Ra đời với tên Swajp.</strong> Bàn phím Android cho phép bạn gõ chỉ bằng một nét lướt ngón tay. Swajp đoán từ theo ngữ cảnh, học phong cách của bạn, và mọi dữ liệu của bạn đều nằm trong điện thoại."
 
 #: index
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+"Ra đời từ khát khao hoàn hảo – như Anax imperator, hoàng đế của đế chế côn trùng."
+
+#: index
 msgid "Open Google Play"
 msgstr "Mở Google Play"
 

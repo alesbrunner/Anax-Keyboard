@@ -63,6 +63,12 @@ msgstr ""
 "<strong class=\"story\">A Swype ihlette. Swajpként született.</strong> Androidos billentyűzet, amelyen az ujjad egyetlen suhintásával írsz. A szavakat a szövegkörnyezetből találja ki, megtanulja a stílusodat, és minden adatod a telefonodon marad."
 
 #: index
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+"A tökéletesség iránti vágyból született – mint az Anax imperator, a rovarbirodalom császára."
+
+#: index
 msgid "Open Google Play"
 msgstr "Google Play megnyitása"
 
