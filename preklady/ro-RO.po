@@ -57,9 +57,9 @@ msgstr "Iute ca Anax – libelula-împărat.<br>Precisă ca vânătoarea ei."
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Inspirată de Swype. Născută ca Swajp.</strong> O tastatură pentru Android pe care scrii glisând degetul. Ghicește cuvintele din context, învață stilul tău, iar toate datele tale rămân în telefon."
+"<strong class=\"story\">Inspirată de Swype. Născută ca Swajp.</strong> O tastatură pentru Android pe care atingi rapid tastele sau scrii glisând degetul. Ghicește cuvintele din context, învață stilul tău, iar toate datele tale rămân în telefon."
 
 #: index
 msgid ""

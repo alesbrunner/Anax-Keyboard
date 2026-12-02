@@ -57,9 +57,9 @@ msgstr "Veloz como o Anax, a libélula-imperador.<br>Preciso como a sua caça."
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Inspirado no Swype. Nascido como Swajp.</strong> Um teclado Android em que escreve deslizando o dedo. Adivinha as palavras pelo contexto, aprende o seu estilo e todos os seus dados ficam no seu telefone."
+"<strong class=\"story\">Inspirado no Swype. Nascido como Swajp.</strong> Um teclado Android em que toca rapidamente ou escreve deslizando o dedo. Adivinha as palavras pelo contexto, aprende o seu estilo e todos os seus dados ficam no seu telefone."
 
 #: index
 msgid ""

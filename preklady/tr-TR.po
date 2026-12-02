@@ -57,9 +57,9 @@ msgstr "Anax kadar hızlı – imparator yusufçuk.<br>Avı kadar isabetli."
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Swype'tan ilham aldı. Swajp olarak doğdu.</strong> Parmağını kaydırarak yazdığın bir Android klavyesi. Kelimeleri bağlamdan tahmin eder, tarzını öğrenir ve tüm verilerin telefonunda kalır."
+"<strong class=\"story\">Swype'tan ilham aldı. Swajp olarak doğdu.</strong> Hızlıca dokunarak ya da parmağını kaydırarak yazdığın bir Android klavyesi. Kelimeleri bağlamdan tahmin eder, tarzını öğrenir ve tüm verilerin telefonunda kalır."
 
 #: index
 msgid ""

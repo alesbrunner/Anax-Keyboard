@@ -57,9 +57,9 @@ msgstr "Secepat Anax – sang capung kaisar.<br>Setepat caranya berburu."
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Terinspirasi Swype. Lahir sebagai Swajp.</strong> Keyboard Android yang bisa kamu pakai mengetik cukup dengan menggeser jari. Ia menebak kata dari konteks, mempelajari gayamu, dan semua datamu tetap di ponsel."
+"<strong class=\"story\">Terinspirasi Swype. Lahir sebagai Swajp.</strong> Keyboard Android tempat kamu mengetuk dengan cepat atau mengetik cukup dengan menggeser jari. Ia menebak kata dari konteks, mempelajari gayamu, dan semua datamu tetap di ponsel."
 
 #: index
 msgid ""

@@ -58,9 +58,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Inspirerad av Swype. Född som Swajp.</strong> Ett tangentbord för Android som du skriver på genom att dra med fingret. Det gissar ord utifrån sammanhanget, lär sig din stil och all din data stannar i telefonen."
+"<strong class=\"story\">Inspirerad av Swype. Född som Swajp.</strong> Ett tangentbord för Android som du snabbt trycker på eller skriver på genom att dra med fingret. Det gissar ord utifrån sammanhanget, lär sig din stil och all din data stannar i telefonen."
 
 #: index
 msgid ""

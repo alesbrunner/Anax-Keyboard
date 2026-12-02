@@ -57,9 +57,9 @@ msgstr "Snel als Anax – de grote keizerlibel.<br>Trefzeker als zijn jacht."
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Geïnspireerd door Swype. Geboren als Swajp.</strong> Een Android-toetsenbord waarop je typt door met je vinger over de toetsen te glijden. Het raadt woorden uit de context, leert jouw stijl en al je gegevens blijven op je telefoon."
+"<strong class=\"story\">Geïnspireerd door Swype. Geboren als Swajp.</strong> Een Android-toetsenbord waarop je snel tikt of typt door met je vinger over de toetsen te glijden. Het raadt woorden uit de context, leert jouw stijl en al je gegevens blijven op je telefoon."
 
 #: index
 msgid ""

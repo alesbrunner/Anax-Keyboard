@@ -57,9 +57,9 @@ msgstr "Rychlá jako Anax – šídlo královské.<br>Přesná jako jeho lov."
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Inspirován Swypem. Zrozen jako Swajp.</strong> Klávesnice pro Android, na které píšeš tahem prstu. Slova hádá podle kontextu, učí se z tvého stylu a všechna data zůstávají jen v telefonu."
+"<strong class=\"story\">Inspirován Swypem. Zrozen jako Swajp.</strong> Klávesnice pro Android, na které rychle ťukáš nebo píšeš tahem prstu. Slova hádá podle kontextu, učí se z tvého stylu a všechna data zůstávají jen v telefonu."
 
 #: index
 msgid ""

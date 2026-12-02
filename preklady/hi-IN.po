@@ -57,9 +57,9 @@ msgstr "Anax जितना तेज़ – सम्राट ड्रैग
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Swype से प्रेरित। Swajp के रूप में जन्मा।</strong> Android के लिए एक कीबोर्ड, जिस पर आप उंगली फिसलाकर लिखते हैं। यह संदर्भ से शब्दों का अनुमान लगाता है, आपका अंदाज़ सीखता है, और आपका सारा डेटा आपके फ़ोन में ही रहता है।"
+"<strong class=\"story\">Swype से प्रेरित। Swajp के रूप में जन्मा।</strong> Android के लिए एक कीबोर्ड, जिस पर आप तेज़ी से टैप करते हैं या उंगली फिसलाकर लिखते हैं। यह संदर्भ से शब्दों का अनुमान लगाता है, आपका अंदाज़ सीखता है, और आपका सारा डेटा आपके फ़ोन में ही रहता है।"
 
 #: index
 msgid ""

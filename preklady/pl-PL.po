@@ -57,9 +57,9 @@ msgstr "Szybka jak Anax – ważka husarz władca.<br>Precyzyjna jak jego łowy.
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Inspirowany Swype’em. Narodzony jako Swajp.</strong> Klawiatura dla Androida, na której piszesz, przesuwając palcem po klawiszach. Odgaduje słowa z kontekstu, uczy się twojego stylu, a wszystkie dane zostają tylko w telefonie."
+"<strong class=\"story\">Inspirowany Swype’em. Narodzony jako Swajp.</strong> Klawiatura dla Androida, na której szybko stukasz albo piszesz, przesuwając palcem po klawiszach. Odgaduje słowa z kontekstu, uczy się twojego stylu, a wszystkie dane zostają tylko w telefonie."
 
 #: index
 msgid ""

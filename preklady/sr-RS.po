@@ -57,9 +57,9 @@ msgstr "Brza kao Anax – carski vilin konjic.<br>Precizna kao njegov lov."
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Nadahnuta Swypeom. Rođena kao Swajp.</strong> Tastatura za Android na kojoj kucaš klizanjem prsta. Reči pogađa iz konteksta, uči tvoj stil, a svi tvoji podaci ostaju na telefonu."
+"<strong class=\"story\">Nadahnuta Swypeom. Rođena kao Swajp.</strong> Tastatura za Android na kojoj brzo kucaš ili pišeš klizanjem prsta. Reči pogađa iz konteksta, uči tvoj stil, a svi tvoji podaci ostaju na telefonu."
 
 #: index
 msgid ""
