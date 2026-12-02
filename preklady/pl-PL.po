@@ -458,6 +458,10 @@ msgid ""
 msgstr ""
 "<span class=\"o1\">Mówi się, że gdy usiądzie na tobie ważka, w twoje życie wkracza zmiana.</span>Pozwól tej usiąść na opuszkach swoich palców."
 
+#: index (lišta klávesnice – slova oddělená mezerou / keyboard suggestion words, space-separated)
+msgid "is fast smart private and yours"
+msgstr "jest szybki mądry prywatny i twój"
+
 #: languages
 msgid "Swajp – language packs"
 msgstr "Swajp – pakiety językowe"

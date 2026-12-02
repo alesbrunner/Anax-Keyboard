@@ -459,6 +459,10 @@ msgid ""
 msgstr ""
 "<span class=\"o1\">Diz-se que, quando uma libélula pousa em nós, a nossa vida está prestes a mudar.</span>Deixe esta pousar na ponta dos seus dedos."
 
+#: index (lišta klávesnice – slova oddělená mezerou / keyboard suggestion words, space-separated)
+msgid "is fast smart private and yours"
+msgstr "é rápido esperto privado e seu"
+
 #: languages
 msgid "Swajp – language packs"
 msgstr "Swajp – pacotes de idioma"

@@ -458,6 +458,10 @@ msgid ""
 msgstr ""
 "<span class=\"o1\">Saka, ka tad, ja uz tevis nosēžas spāre, tavā dzīvē gaidāmas pārmaiņas.</span>Ļauj šai nosēsties tev uz pirkstgaliem."
 
+#: index (lišta klávesnice – slova oddělená mezerou / keyboard suggestion words, space-separated)
+msgid "is fast smart private and yours"
+msgstr "ir ātra gudra privāta un tava"
+
 #: languages
 msgid "Swajp – language packs"
 msgstr "Swajp – valodu pakotnes"

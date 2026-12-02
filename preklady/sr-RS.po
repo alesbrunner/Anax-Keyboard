@@ -459,6 +459,10 @@ msgid ""
 msgstr ""
 "<span class=\"o1\">Kažu da kad na tebe sleti vilin konjic, u tvoj život stiže promena.</span>Neka ovaj sleti na vrhove tvojih prstiju."
 
+#: index (lišta klávesnice – slova oddělená mezerou / keyboard suggestion words, space-separated)
+msgid "is fast smart private and yours"
+msgstr "je brz pametan privatan i tvoj"
+
 #: languages
 msgid "Swajp – language packs"
 msgstr "Swajp – jezički paketi"

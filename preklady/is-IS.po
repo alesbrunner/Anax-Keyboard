@@ -460,6 +460,10 @@ msgid ""
 msgstr ""
 "<span class=\"o1\">Sagt er að þegar drekafluga sest á þig sé breyting á leiðinni inn í líf þitt.</span>Leyfðu þessari að setjast á fingurgómana þína."
 
+#: index (lišta klávesnice – slova oddělená mezerou / keyboard suggestion words, space-separated)
+msgid "is fast smart private and yours"
+msgstr "er hraður snjall einkamál og þitt"
+
 #: languages
 msgid "Swajp – language packs"
 msgstr "Swajp – tungumálapakkar"

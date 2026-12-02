@@ -460,6 +460,10 @@ msgid ""
 msgstr ""
 "<span class=\"o1\">Sakoma, kad kai ant jūsų nutupia laumžirgis, į jūsų gyvenimą ateina permainos.</span>Leiskite šiam nutūpti ant jūsų pirštų galiukų."
 
+#: index (lišta klávesnice – slova oddělená mezerou / keyboard suggestion words, space-separated)
+msgid "is fast smart private and yours"
+msgstr "yra greita protinga privati ir tavo"
+
 #: languages
 msgid "Swajp – language packs"
 msgstr "Swajp – kalbų paketai"

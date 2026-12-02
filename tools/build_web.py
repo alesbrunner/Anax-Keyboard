@@ -36,6 +36,22 @@ TOK = re.compile(r'<(/?)([a-zA-Z][a-zA-Z0-9]*)\b[^>]*?(/?)>|<![^>]*>|[^<]+|<', r
 ATTR = re.compile(r'\b(title|aria-label|alt|placeholder)="([^"]*)"')
 META = re.compile(r'(<meta\s+name="description"\s+content=")([^"]*)(")')
 # texty, které se nepřekládají (názvy jazyků, e-mail, rok…) – jsou v preklady/neprekladat.txt
+KBBAR = re.compile(r'<g data-kbbar="([^"]*)">(.*?)</g>', re.S)
+KBLANG = re.compile(r'(<text [^>]*data-kblang="1">)([^<]*)(</text>)')
+def kbbar(html, d, lang):
+    """Lišta návrhů v obrázku klávesnice: přeložená slova rozdělí rovnoměrně mezi x 72–507, dlouhá zmenší."""
+    def rep(m):
+        words = d.get(m.group(1), m.group(1)).split()
+        if not words: return m.group(0)
+        x0, x1 = 72, 507; cw = (x1 - x0) / len(words); out = ''
+        for i, w in enumerate(words):
+            fs = min(17.0, (cw - 6) / (0.52 * max(1, len(w))))
+            out += (f'<text x="{x0 + (i + .5) * cw:.0f}" y="38" text-anchor="middle" font-size="{fs:.1f}" font-weight="400" fill="#d8d9dc">'
+                    f'{w}</text><line x1="{x0 + i * cw:.0f}" y1="20" x2="{x0 + i * cw:.0f}" y2="46" stroke="#3a3c42" stroke-width="1.5"/>')
+        return f'<g data-kbbar="{m.group(1)}">{out}</g>'
+    html = KBBAR.sub(rep, html)
+    if lang != 'en-US' and lang in NAMES: html = KBLANG.sub(lambda m: m.group(1) + NAMES[lang][1] + m.group(3), html)
+    return html
 def keep_set():
     f = os.path.join(PO_DIR, 'neprekladat.txt')
     return {l.rstrip('\n') for l in open(f, encoding='utf-8') if l.strip() and not l.startswith('#')} if os.path.exists(f) else set()
@@ -220,6 +236,12 @@ def template():
                 if where not in seen[t]['where']: seen[t]['where'].append(where)
                 continue
             seen[t] = {'id': t, 'where': [where]}; items.append(seen[t])
+        # slova v liště obrázku klávesnice (obrázek SVG se jinak nepřekládá)
+        for m in KBBAR.finditer(html):
+            t = m.group(1)
+            if t not in seen:
+                seen[t] = {'id': t, 'where': [p.replace('.html', '') + ' (lišta klávesnice – slova oddělená mezerou / keyboard suggestion words, space-separated)']}
+                items.append(seen[t])
     return items
 def write_po(path, lang, items, entries, name):
     s = INTRO.format(name=name, lang=lang)
@@ -304,6 +326,7 @@ def build(out):
         for page in PAGES:
             html = open(f'{SITE}/en-US/{page}', encoding='utf-8').read()
             html = translate(html, d, keep)
+            html = kbbar(html, d, lang)
             html = re.sub(r'<html lang="[^"]*"', f'<html lang="{lang}"', html, count=1)
             alt = ''.join(f'<link rel="alternate" hreflang="{c}" href="../{c}/{page}">' for c in ls)
             html = HREFLANG.sub(alt + '\n', html, count=1) if HREFLANG.search(html) else html.replace('</title>', '</title>' + alt, 1)

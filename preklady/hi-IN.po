@@ -459,6 +459,10 @@ msgid ""
 msgstr ""
 "<span class=\"o1\">कहते हैं, जब कोई ड्रैगनफ़्लाई आप पर आ बैठे, तो ज़िंदगी में बदलाव आने वाला होता है।</span>इसे अपनी उंगलियों के पोरों पर बैठने दीजिए।"
 
+#: index (lišta klávesnice – slova oddělená mezerou / keyboard suggestion words, space-separated)
+msgid "is fast smart private and yours"
+msgstr "तेज़ स्मार्ट निजी और आपका"
+
 #: languages
 msgid "Swajp – language packs"
 msgstr "Swajp – भाषा पैक"

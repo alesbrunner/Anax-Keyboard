@@ -460,6 +460,10 @@ msgid ""
 msgstr ""
 "<span class=\"o1\">Sabi nila, kapag dinapuan ka ng tutubi, may pagbabagong darating sa buhay mo.</span>Hayaang dumapo ang isang ito sa dulo ng iyong mga daliri."
 
+#: index (lišta klávesnice – slova oddělená mezerou / keyboard suggestion words, space-separated)
+msgid "is fast smart private and yours"
+msgstr "ay mabilis matalino pribado at iyo"
+
 #: languages
 msgid "Swajp – language packs"
 msgstr "Swajp – mga pack ng wika"

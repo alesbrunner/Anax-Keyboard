@@ -459,6 +459,10 @@ msgid ""
 msgstr ""
 "<span class=\"o1\">Konon, jika capung hinggap padamu, perubahan akan datang dalam hidupmu.</span>Biarkan yang satu ini hinggap di ujung jarimu."
 
+#: index (lišta klávesnice – slova oddělená mezerou / keyboard suggestion words, space-separated)
+msgid "is fast smart private and yours"
+msgstr "cepat pintar pribadi dan milikmu"
+
 #: languages
 msgid "Swajp – language packs"
 msgstr "Swajp – paket bahasa"

@@ -458,6 +458,10 @@ msgid ""
 msgstr ""
 "<span class=\"o1\">Hovorí sa, že keď na teba sadne vážka, prichádza ti do života zmena.</span>Nechaj túto sadnúť na končeky svojich prstov."
 
+#: index (lišta klávesnice – slova oddělená mezerou / keyboard suggestion words, space-separated)
+msgid "is fast smart private and yours"
+msgstr "je rýchly múdry súkromný a tvoj"
+
 #: languages
 msgid "Swajp – language packs"
 msgstr "Swajp – jazykové balíčky"

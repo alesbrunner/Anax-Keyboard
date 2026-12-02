@@ -459,6 +459,10 @@ msgid ""
 msgstr ""
 "<span class=\"o1\">Man siger, at når en guldsmed lander på dig, er der forandring på vej i dit liv.</span>Lad denne lande på dine fingerspidser."
 
+#: index (lišta klávesnice – slova oddělená mezerou / keyboard suggestion words, space-separated)
+msgid "is fast smart private and yours"
+msgstr "er hurtig smart privat og din"
+
 #: languages
 msgid "Swajp – language packs"
 msgstr "Swajp – sprogpakker"

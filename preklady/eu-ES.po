@@ -460,6 +460,10 @@ msgid ""
 msgstr ""
 "<span class=\"o1\">Diotenez, burruntzi bat zure gainean pausatzen denean, aldaketa bat dator zure bizitzara.</span>Utzi honi zure hatz-puntetan pausatzen."
 
+#: index (lišta klávesnice – slova oddělená mezerou / keyboard suggestion words, space-separated)
+msgid "is fast smart private and yours"
+msgstr "azkarra argia pribatua eta zurea"
+
 #: languages
 msgid "Swajp – language packs"
 msgstr "Swajp – hizkuntza-paketeak"
