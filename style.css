@@ -208,3 +208,5 @@ a.chip:hover{background:var(--panel2);border-color:var(--g);color:var(--g);text-
 .btn.play svg{margin-left:0;margin-right:2px}
 .hero .quote{margin:-4px 0 22px;padding-left:14px;border-left:3px solid var(--g);color:var(--mut);font-style:italic;font-size:16px;line-height:1.5}
 .btn.ghost.play{border:1.5px solid #c9ccd1;color:#fff}.btn.ghost.play:hover{border-color:var(--g)}[data-theme=light] .btn.ghost.play{border-color:#5a5d63;color:var(--tx)}
+.logo .nm{white-space:nowrap}.logo .ax{color:var(--g)}.hgap{height:12px}
+@media(max-width:600px){.logo{font-size:15px;gap:6px;letter-spacing:0}}@media(max-width:420px){.logo{font-size:13px}.logo svg{width:28px;height:28px}}

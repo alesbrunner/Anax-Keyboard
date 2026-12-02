@@ -13,10 +13,6 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: index
-msgid "Swajp – Anax Keyboard for Android"
-msgstr "Swajp – Anax tastatūra Android ierīcēm"
-
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid ""
 "Swajp – swipe keyboard for Android, no internet access, offline dictation."
@@ -42,10 +38,6 @@ msgstr "Privātums"
 #: index languages privacy licenses
 msgid "Licenses"
 msgstr "Licences"
-
-#: index
-msgid "Swajp – Anax Keyboard"
-msgstr "Swajp – Anax tastatūra"
 
 #: index
 msgid "A keyboard<br><em>fit for an emperor.</em>"
@@ -609,10 +601,6 @@ msgid ""
 "Voice input: the Parakeet model supports most European languages, Omnilingual supports every language listed here, including Latin."
 msgstr ""
 "Balss ievade: modelis Parakeet atbalsta lielāko daļu Eiropas valodu, Omnilingual atbalsta visas šeit minētās valodas, ieskaitot latīņu."
-
-#: languages privacy licenses
-msgid "Swajp – keyboard for Android"
-msgstr "Swajp – tastatūra Android ierīcēm"
 
 #: privacy
 msgid "Swajp – Privacy Policy"
