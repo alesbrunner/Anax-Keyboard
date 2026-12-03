@@ -1,4 +1,4 @@
-# Překlad webu Swajp – Íslenska.  Translation of the Swajp website – Íslenska.
+# Překlad webu Anax Keyboard – Íslenska.  Translation of the Anax website – Íslenska.
 #
 # msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
 # msgid = English original (a whole paragraph / heading / button), msgstr = translation.
@@ -15,9 +15,9 @@ msgstr ""
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid ""
-"Swajp – swipe keyboard for Android, no internet access, offline dictation."
+"Anax Keyboard – swipe keyboard for Android, no internet access, offline dictation."
 msgstr ""
-"Swajp – strokinnsláttarlyklaborð fyrir Android, enginn netaðgangur, raddinnsláttur án nettengingar."
+"Anax Keyboard – strokinnsláttarlyklaborð fyrir Android, enginn netaðgangur, raddinnsláttur án nettengingar."
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid "Light / dark mode"
@@ -50,9 +50,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Anax and carrying its spirit.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Innblásið af Swype. Fætt sem Swajp.</strong> Android-lyklaborð sem þú pikkar hratt á eða skrifar á með því að renna fingrinum. Það giskar á orð út frá samhengi, lærir þinn stíl og öll gögnin þín haldast í símanum."
+"<strong class=\"story\">Innblásið af Swype. Fætt sem Anax og ber anda þess áfram.</strong> Android-lyklaborð sem þú pikkar hratt á eða skrifar á með því að renna fingrinum. Það giskar á orð út frá samhengi, lærir þinn stíl og öll gögnin þín haldast í símanum."
 
 #: index
 msgid ""
@@ -186,9 +186,9 @@ msgstr "Svífðu yfir lyklana eins og drekafluga."
 
 #: index
 msgid ""
-"No need to tap letter by letter – one stroke across the letters of a word is enough. Swajp recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
+"No need to tap letter by letter – one stroke across the letters of a word is enough. Anax recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
 msgstr ""
-"Þú þarft ekki að pikka staf fyrir staf – eitt strok yfir stafi orðsins nægir. Swajp þekkir strokið þótt það sé ekki fullkomið og lærir á stílinn þinn, svo það verður sífellt nákvæmara. Orð með svipuðu stroki bíða í tillögustikunni – eitt pikk skiptir þeim út. Fyrir hástaf rennirðu frá fyrsta stafnum upp fyrir lyklaborðið og beint áfram á þann næsta. Strok frá staf að bilslánni skrifar táknið í horni stafsins, til dæmis ? eða !"
+"Þú þarft ekki að pikka staf fyrir staf – eitt strok yfir stafi orðsins nægir. Anax þekkir strokið þótt það sé ekki fullkomið og lærir á stílinn þinn, svo það verður sífellt nákvæmara. Orð með svipuðu stroki bíða í tillögustikunni – eitt pikk skiptir þeim út. Fyrir hástaf rennirðu frá fyrsta stafnum upp fyrir lyklaborðið og beint áfram á þann næsta. Strok frá staf að bilslánni skrifar táknið í horni stafsins, til dæmis ? eða !"
 
 #: index
 msgid "Next word suggestion"
@@ -252,9 +252,9 @@ msgstr "Lipur í lofti, lipur í textanum þínum."
 
 #: index
 msgid ""
-"It flies backwards and forwards too – Enter → space undoes, Swajp → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Swajp key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
+"It flies backwards and forwards too – Enter → space undoes, Anax → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Anax key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
 msgstr ""
-"Það flýgur líka aftur á bak og áfram – Enter → bilslá afturkallar, Swajp → bilslá endurgerir, allt að 60 skref. Afritaðu, límdu, klipptu eða veldu allt með stroki frá Swajp-lyklinum á C, V, X eða A, og breyttu há- og lágstöfum með einni hreyfingu. Renndu til vinstri frá ⌫ til að eyða heilum orðum, eða upp fyrir heilar línur. Pikkaðu tvisvar á bilslána og renndu til að færa bendilinn jafn nákvæmlega og drekafluga lendir á sefstrái. Lykillinn [I] opnar breytingar með örvum, vali, Upphafi og Enda."
+"Það flýgur líka aftur á bak og áfram – Enter → bilslá afturkallar, Anax → bilslá endurgerir, allt að 60 skref. Afritaðu, límdu, klipptu eða veldu allt með stroki frá Anax-lyklinum á C, V, X eða A, og breyttu há- og lágstöfum með einni hreyfingu. Renndu til vinstri frá ⌫ til að eyða heilum orðum, eða upp fyrir heilar línur. Pikkaðu tvisvar á bilslána og renndu til að færa bendilinn jafn nákvæmlega og drekafluga lendir á sefstrái. Lykillinn [I] opnar breytingar með örvum, vali, Upphafi og Enda."
 
 #: index
 msgid ""
@@ -322,9 +322,9 @@ msgstr "Breiddu út vængina, eða brjóttu þá saman svo þeir þvælist ekki 
 
 #: index
 msgid ""
-"Hold the Swajp key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
+"Hold the Anax key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
 msgstr ""
-"Haltu Swajp-lyklinum inni og veldu Stærð: dragðu handföngin til að breyta hæð, breidd og staðsetningu. Gerðu það hærra, eða minna og lyft frá neðri brúninni, skiptu því í tvo helminga fyrir báða þumla (Spjaldtölva), færðu það út að brún fyrir aðra höndina eða láttu það fljóta frjálst yfir forritum. Á þverveginn er lyklaborðið lægra og skipt."
+"Haltu Anax-lyklinum inni og veldu Stærð: dragðu handföngin til að breyta hæð, breidd og staðsetningu. Gerðu það hærra, eða minna og lyft frá neðri brúninni, skiptu því í tvo helminga fyrir báða þumla (Spjaldtölva), færðu það út að brún fyrir aðra höndina eða láttu það fljóta frjálst yfir forritum. Á þverveginn er lyklaborðið lægra og skipt."
 
 #: index
 msgid "Number pad"
@@ -364,9 +364,9 @@ msgstr "Gríptu tilfinninguna á flugi."
 
 #: index
 msgid ""
-"Swipe or type a word – like “heart”, “beer” or “sad” – and Swajp offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
+"Swipe or type a word – like “heart”, “beer” or “sad” – and Anax offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
 msgstr ""
-"Strjúktu eða pikkaðu orð – eins og „heart“, „beer“ eða „sad“ – og Swajp býður upp á tjáknið í tillögustikunni. Styttingin :) virkar líka, eða veldu bara eitt af listanum."
+"Strjúktu eða pikkaðu orð – eins og „heart“, „beer“ eða „sad“ – og Anax býður upp á tjáknið í tillögustikunni. Styttingin :) virkar líka, eða veldu bara eitt af listanum."
 
 #: index
 msgid "Two languages at once"
@@ -406,9 +406,9 @@ msgstr "Heyrir í þér. Segir engum frá."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
+"Hold the Anax key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
 msgstr ""
-"Haltu Swajp-lyklinum inni og veldu hljóðnemann – textinn birtist um leið og þú talar. Tali er breytt í texta beint í símanum (líkönin Parakeet og Omnilingual), án nets. Ef þú vilt geturðu notað talgreiningu Google í staðinn. Greind orð eru borin saman við orðabókina."
+"Haltu Anax-lyklinum inni og veldu hljóðnemann – textinn birtist um leið og þú talar. Tali er breytt í texta beint í símanum (líkönin Parakeet og Omnilingual), án nets. Ef þú vilt geturðu notað talgreiningu Google í staðinn. Greind orð eru borin saman við orðabókina."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -428,9 +428,9 @@ msgstr ""
 
 #: index
 msgid ""
-"Settings, your own words and everything Swajp has learned from your typing go into a single file – load it on your new phone and Swajp types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
+"Settings, your own words and everything Anax has learned from your typing go into a single file – load it on your new phone and Anax types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
 msgstr ""
-"Stillingar, þín eigin orð og allt sem Swajp hefur lært af skrifum þínum fara í eina skrá – hladdu henni inn í nýja símanum og Swajp skrifar strax eins og þitt. Skráin er hjá þér: ekkert fer um netið eða í skýið."
+"Stillingar, þín eigin orð og allt sem Anax hefur lært af skrifum þínum fara í eina skrá – hladdu henni inn í nýja símanum og Anax skrifar strax eins og þitt. Skráin er hjá þér: ekkert fer um netið eða í skýið."
 
 #: index
 msgid "You’re the hunter, never the prey."
@@ -438,9 +438,9 @@ msgstr "Þú ert veiðimaðurinn, aldrei bráðin."
 
 #: index
 msgid ""
-"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Swajp has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
+"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Anax has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
 msgstr ""
-"<strong class=\"story\">Engin rakning, hámarks persónuvernd. </strong>Swajp hefur enga netheimild. Ekkert af því sem þú skrifar eða talar inn án nettengingar getur farið úr símanum. Engar auglýsingar, engar greiningar. Ekkert lærist né er vistað í lykilorðareitum."
+"<strong class=\"story\">Engin rakning, hámarks persónuvernd. </strong>Anax hefur enga netheimild. Ekkert af því sem þú skrifar eða talar inn án nettengingar getur farið úr símanum. Engar auglýsingar, engar greiningar. Ekkert lærist né er vistað í lykilorðareitum."
 
 #: index
 msgid "Privacy policy →"
@@ -457,8 +457,8 @@ msgid "is fast smart private and yours"
 msgstr "er hraður snjall einkamál og þitt"
 
 #: languages
-msgid "Swajp – language packs"
-msgstr "Swajp – tungumálapakkar"
+msgid "Anax Keyboard – language packs"
+msgstr "Anax Keyboard – tungumálapakkar"
 
 #: languages
 msgid ""
@@ -477,9 +477,8 @@ msgstr ""
 "Sæktu zip-skrá tungumálsins sem þú vilt. Hún vistast í möppunni Niðurhal."
 
 #: languages
-msgid "Open <b>Swajp → Settings → Languages → More languages (packs)</b>."
-msgstr ""
-"Opnaðu <b>Swajp → Stillingar → Tungumál → Fleiri tungumál (pakkar)</b>."
+msgid "Open <b>Anax → Settings → Languages → More languages (packs)</b>."
+msgstr "Opnaðu <b>Anax → Stillingar → Tungumál → Fleiri tungumál (pakkar)</b>."
 
 #: languages
 msgid ""
@@ -606,8 +605,8 @@ msgstr ""
 "Raddinnsláttur: líkanið Parakeet styður flest evrópsk tungumál, Omnilingual styður öll tungumálin sem talin eru upp hér, þar á meðal latínu."
 
 #: privacy
-msgid "Swajp – Privacy Policy"
-msgstr "Swajp – persónuverndarstefna"
+msgid "Anax Keyboard – Privacy Policy"
+msgstr "Anax Keyboard – persónuverndarstefna"
 
 #: privacy
 msgid "Effective 21 November 2026"
@@ -615,9 +614,9 @@ msgstr "Gildir frá 21. nóvember 2026"
 
 #: privacy
 msgid ""
-"Swajp is an Android keyboard designed so that no data leaves your phone."
+"Anax is an Android keyboard designed so that no data leaves your phone."
 msgstr ""
-"Swajp er Android-lyklaborð sem er hannað þannig að engin gögn fari úr símanum þínum."
+"Anax er Android-lyklaborð sem er hannað þannig að engin gögn fari úr símanum þínum."
 
 #: privacy
 msgid "Internet access"
@@ -671,9 +670,9 @@ msgstr ""
 
 #: privacy
 msgid ""
-"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp itself sends nothing."
+"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax itself sends nothing."
 msgstr ""
-"<b>Talgreining Google</b> (ef þú velur hana) notar talgreiningarþjónustu Android-kerfisins; Google vinnur úr hljóðinu samkvæmt eigin stefnu: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp sjálft sendir ekkert."
+"<b>Talgreining Google</b> (ef þú velur hana) notar talgreiningarþjónustu Android-kerfisins; Google vinnur úr hljóðinu samkvæmt eigin stefnu: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax sjálft sendir ekkert."
 
 #: privacy
 msgid ""
@@ -696,8 +695,8 @@ msgid "Sharing"
 msgstr "Deiling"
 
 #: privacy
-msgid "Swajp does not sell, share or transfer any data to third parties."
-msgstr "Swajp hvorki selur, deilir né flytur nein gögn til þriðju aðila."
+msgid "Anax does not sell, share or transfer any data to third parties."
+msgstr "Anax hvorki selur, deilir né flytur nein gögn til þriðju aðila."
 
 #: privacy
 msgid "Deleting data"
@@ -723,24 +722,24 @@ msgstr "Breytingar og samband"
 
 #: privacy
 msgid ""
-"Changes will be published on this page. Questions: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Changes will be published on this page. Questions: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 msgstr ""
-"Breytingar verða birtar á þessari síðu. Spurningar: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Breytingar verða birtar á þessari síðu. Spurningar: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 
 #: privacy
 msgid "Developer: Aleš Brunner, Czech Republic"
 msgstr "Forritari: Aleš Brunner, Tékklandi"
 
 #: licenses
-msgid "Swajp – licenses and credits"
-msgstr "Swajp – leyfi og þakkir"
+msgid "Anax Keyboard – licenses and credits"
+msgstr "Anax Keyboard – leyfi og þakkir"
 
 #: licenses
 msgid "Licenses and credits"
 msgstr "Leyfi og þakkir"
 
 #: licenses
-msgid "Swajp uses the following data and libraries. Thanks to their authors."
+msgid "Anax uses the following data and libraries. Thanks to their authors."
 msgstr ""
-"Swajp notar eftirfarandi gögn og forritasöfn. Þakkir til höfunda þeirra."
+"Anax notar eftirfarandi gögn og forritasöfn. Þakkir til höfunda þeirra."
 

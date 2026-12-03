@@ -1,4 +1,4 @@
-# Překlad webu Swajp – Tagalog.  Translation of the Swajp website – Tagalog.
+# Překlad webu Anax Keyboard – Tagalog.  Translation of the Anax website – Tagalog.
 #
 # msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
 # msgid = English original (a whole paragraph / heading / button), msgstr = translation.
@@ -15,9 +15,9 @@ msgstr ""
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid ""
-"Swajp – swipe keyboard for Android, no internet access, offline dictation."
+"Anax Keyboard – swipe keyboard for Android, no internet access, offline dictation."
 msgstr ""
-"Swajp – swipe keyboard para sa Android, walang access sa internet, offline na pagdidikta."
+"Anax Keyboard – swipe keyboard para sa Android, walang access sa internet, offline na pagdidikta."
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid "Light / dark mode"
@@ -50,9 +50,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Anax and carrying its spirit.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Hango sa Swype. Isinilang bilang Swajp.</strong> Isang Android keyboard kung saan puwede kang mag-tap nang mabilis o mag-type sa isang dausdos lang ng daliri. Hinuhulaan nito ang mga salita mula sa konteksto, natututo sa istilo mo, at nananatili sa telepono mo ang lahat ng iyong data."
+"<strong class=\"story\">Hango sa Swype. Isinilang bilang Anax, dala ang diwa nito.</strong> Isang Android keyboard kung saan puwede kang mag-tap nang mabilis o mag-type sa isang dausdos lang ng daliri. Hinuhulaan nito ang mga salita mula sa konteksto, natututo sa istilo mo, at nananatili sa telepono mo ang lahat ng iyong data."
 
 #: index
 msgid ""
@@ -186,9 +186,9 @@ msgstr "Dumausdos sa mga key na parang tutubi."
 
 #: index
 msgid ""
-"No need to tap letter by letter – one stroke across the letters of a word is enough. Swajp recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
+"No need to tap letter by letter – one stroke across the letters of a word is enough. Anax recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
 msgstr ""
-"Hindi mo kailangang mag-tap nang isa-isang titik – sapat na ang isang guhit sa mga titik ng salita. Nakikilala ng Swajp ang swipe kahit hindi ito perpekto, at natututunan nito ang istilo mo kaya lalo itong tumutumpak. Naghihintay sa bar ng mungkahi ang mga salitang may kahawig na swipe – isang tap lang para palitan. Para sa malaking titik, mag-slide mula sa unang titik pataas sa ibabaw ng keyboard at diretso sa susunod na titik. Ang swipe mula sa isang titik papunta sa space bar ay nagta-type ng character na nasa sulok nito, gaya ng ? o !"
+"Hindi mo kailangang mag-tap nang isa-isang titik – sapat na ang isang guhit sa mga titik ng salita. Nakikilala ng Anax ang swipe kahit hindi ito perpekto, at natututunan nito ang istilo mo kaya lalo itong tumutumpak. Naghihintay sa bar ng mungkahi ang mga salitang may kahawig na swipe – isang tap lang para palitan. Para sa malaking titik, mag-slide mula sa unang titik pataas sa ibabaw ng keyboard at diretso sa susunod na titik. Ang swipe mula sa isang titik papunta sa space bar ay nagta-type ng character na nasa sulok nito, gaya ng ? o !"
 
 #: index
 msgid "Next word suggestion"
@@ -252,9 +252,9 @@ msgstr "Maliksi sa himpapawid, maliksi sa iyong teksto."
 
 #: index
 msgid ""
-"It flies backwards and forwards too – Enter → space undoes, Swajp → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Swajp key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
+"It flies backwards and forwards too – Enter → space undoes, Anax → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Anax key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
 msgstr ""
-"Lumilipad din ito paatras at pasulong – Enter → space para mag-undo, Swajp → space para mag-redo, hanggang 60 hakbang. Kopyahin, i-paste, i-cut o piliin lahat sa isang swipe mula sa Swajp key papunta sa C, V, X o A, at palitan ang laki ng titik sa iisang galaw. Mag-slide pakaliwa mula sa ⌫ para magbura ng buong salita, o pataas para sa buong linya. I-double tap ang space bar at mag-slide para igalaw ang cursor nang kasintumpak ng tutubing dumadapo sa tambo. Binubuksan ng [I] key ang pag-edit na may mga arrow, pagpili, Simula at Dulo."
+"Lumilipad din ito paatras at pasulong – Enter → space para mag-undo, Anax → space para mag-redo, hanggang 60 hakbang. Kopyahin, i-paste, i-cut o piliin lahat sa isang swipe mula sa Anax key papunta sa C, V, X o A, at palitan ang laki ng titik sa iisang galaw. Mag-slide pakaliwa mula sa ⌫ para magbura ng buong salita, o pataas para sa buong linya. I-double tap ang space bar at mag-slide para igalaw ang cursor nang kasintumpak ng tutubing dumadapo sa tambo. Binubuksan ng [I] key ang pag-edit na may mga arrow, pagpili, Simula at Dulo."
 
 #: index
 msgid ""
@@ -322,9 +322,9 @@ msgstr "Ibuka ang iyong mga pakpak, o itiklop para hindi makasagabal."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
+"Hold the Anax key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
 msgstr ""
-"Pindutin nang matagal ang Swajp key at piliin ang Laki: i-drag ang mga hawakan para baguhin ang taas, lapad at posisyon. Gawin itong mas mataas, o mas maliit at nakaangat mula sa ibabang gilid, hatiin sa dalawa para sa dalawang hinlalaki (Tablet), ilipat sa gilid para sa isang kamay, o hayaang lumutang nang malaya sa ibabaw ng mga app. Kapag naka-landscape, mas mababa at hati ang keyboard."
+"Pindutin nang matagal ang Anax key at piliin ang Laki: i-drag ang mga hawakan para baguhin ang taas, lapad at posisyon. Gawin itong mas mataas, o mas maliit at nakaangat mula sa ibabang gilid, hatiin sa dalawa para sa dalawang hinlalaki (Tablet), ilipat sa gilid para sa isang kamay, o hayaang lumutang nang malaya sa ibabaw ng mga app. Kapag naka-landscape, mas mababa at hati ang keyboard."
 
 #: index
 msgid "Number pad"
@@ -364,9 +364,9 @@ msgstr "Saluhin sa ere ang iyong emosyon."
 
 #: index
 msgid ""
-"Swipe or type a word – like “heart”, “beer” or “sad” – and Swajp offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
+"Swipe or type a word – like “heart”, “beer” or “sad” – and Anax offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
 msgstr ""
-"Mag-swipe o mag-type ng salita – gaya ng “heart”, “beer” o “sad” – at iaalok ng Swajp ang emoji sa bar ng mungkahi. Gumagana rin ang shortcut na :), o pumili lang mula sa listahan."
+"Mag-swipe o mag-type ng salita – gaya ng “heart”, “beer” o “sad” – at iaalok ng Anax ang emoji sa bar ng mungkahi. Gumagana rin ang shortcut na :), o pumili lang mula sa listahan."
 
 #: index
 msgid "Two languages at once"
@@ -406,9 +406,9 @@ msgstr "Nakikinig sa iyo. Walang pagsasabihan."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
+"Hold the Anax key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
 msgstr ""
-"Pindutin nang matagal ang Swajp key at piliin ang mikropono – lumilitaw ang teksto habang nagsasalita ka. Nagiging teksto ang pananalita mismo sa telepono mo (mga model na Parakeet at Omnilingual), nang walang internet. Kung gusto mo, puwede mong gamitin ang pagkilala ng Google. Sinusuri sa diksiyonaryo ang mga nakilalang salita."
+"Pindutin nang matagal ang Anax key at piliin ang mikropono – lumilitaw ang teksto habang nagsasalita ka. Nagiging teksto ang pananalita mismo sa telepono mo (mga model na Parakeet at Omnilingual), nang walang internet. Kung gusto mo, puwede mong gamitin ang pagkilala ng Google. Sinusuri sa diksiyonaryo ang mga nakilalang salita."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -428,9 +428,9 @@ msgstr ""
 
 #: index
 msgid ""
-"Settings, your own words and everything Swajp has learned from your typing go into a single file – load it on your new phone and Swajp types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
+"Settings, your own words and everything Anax has learned from your typing go into a single file – load it on your new phone and Anax types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
 msgstr ""
-"Mapupunta sa iisang file ang mga setting, ang sarili mong mga salita at lahat ng natutunan ng Swajp sa pag-type mo – i-load ito sa bago mong telepono at agad kang makikilala ng Swajp. Nasa iyo ang file: walang dumadaan sa internet o sa cloud."
+"Mapupunta sa iisang file ang mga setting, ang sarili mong mga salita at lahat ng natutunan ng Anax sa pag-type mo – i-load ito sa bago mong telepono at agad kang makikilala ng Anax. Nasa iyo ang file: walang dumadaan sa internet o sa cloud."
 
 #: index
 msgid "You’re the hunter, never the prey."
@@ -438,9 +438,9 @@ msgstr "Ikaw ang mangangaso, hindi kailanman ang biktima."
 
 #: index
 msgid ""
-"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Swajp has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
+"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Anax has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
 msgstr ""
-"<strong class=\"story\">Walang pagsubaybay, sukdulang privacy. </strong>Walang pahintulot sa internet ang Swajp. Walang anumang tina-type o idinidikta mo offline ang makalalabas sa telepono mo. Walang ads, walang analytics. Walang natututunan o itinatago sa mga field ng password."
+"<strong class=\"story\">Walang pagsubaybay, sukdulang privacy. </strong>Walang pahintulot sa internet ang Anax. Walang anumang tina-type o idinidikta mo offline ang makalalabas sa telepono mo. Walang ads, walang analytics. Walang natututunan o itinatago sa mga field ng password."
 
 #: index
 msgid "Privacy policy →"
@@ -457,8 +457,8 @@ msgid "is fast smart private and yours"
 msgstr "ay mabilis matalino pribado at iyo"
 
 #: languages
-msgid "Swajp – language packs"
-msgstr "Swajp – mga pack ng wika"
+msgid "Anax Keyboard – language packs"
+msgstr "Anax Keyboard – mga pack ng wika"
 
 #: languages
 msgid ""
@@ -477,9 +477,9 @@ msgstr ""
 "I-download ang zip ng wikang gusto mo. Mase-save ito sa folder na Downloads."
 
 #: languages
-msgid "Open <b>Swajp → Settings → Languages → More languages (packs)</b>."
+msgid "Open <b>Anax → Settings → Languages → More languages (packs)</b>."
 msgstr ""
-"Buksan ang <b>Swajp → Mga Setting → Mga Wika → Higit pang wika (mga pack)</b>."
+"Buksan ang <b>Anax → Mga Setting → Mga Wika → Higit pang wika (mga pack)</b>."
 
 #: languages
 msgid ""
@@ -606,8 +606,8 @@ msgstr ""
 "Pag-type gamit ang boses: sinusuportahan ng model na Parakeet ang karamihan ng wikang European, at sinusuportahan ng Omnilingual ang bawat wikang nakalista rito, kasama ang Latin."
 
 #: privacy
-msgid "Swajp – Privacy Policy"
-msgstr "Swajp – Patakaran sa Privacy"
+msgid "Anax Keyboard – Privacy Policy"
+msgstr "Anax Keyboard – Patakaran sa Privacy"
 
 #: privacy
 msgid "Effective 21 November 2026"
@@ -615,9 +615,9 @@ msgstr "Epektibo simula 21 Nobyembre 2026"
 
 #: privacy
 msgid ""
-"Swajp is an Android keyboard designed so that no data leaves your phone."
+"Anax is an Android keyboard designed so that no data leaves your phone."
 msgstr ""
-"Ang Swajp ay Android keyboard na idinisenyo para walang data na lumabas sa telepono mo."
+"Ang Anax ay Android keyboard na idinisenyo para walang data na lumabas sa telepono mo."
 
 #: privacy
 msgid "Internet access"
@@ -672,9 +672,9 @@ msgstr ""
 
 #: privacy
 msgid ""
-"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp itself sends nothing."
+"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax itself sends nothing."
 msgstr ""
-"Ang <b>pagkilala ng Google</b> (kung pipiliin mo) ay gumagamit ng serbisyo ng pagkilala sa pananalita ng Android system; pinoproseso ng Google ang audio ayon sa sarili nitong patakaran: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Walang ipinapadala ang Swajp mismo."
+"Ang <b>pagkilala ng Google</b> (kung pipiliin mo) ay gumagamit ng serbisyo ng pagkilala sa pananalita ng Android system; pinoproseso ng Google ang audio ayon sa sarili nitong patakaran: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Walang ipinapadala ang Anax mismo."
 
 #: privacy
 msgid ""
@@ -697,9 +697,9 @@ msgid "Sharing"
 msgstr "Pagbabahagi"
 
 #: privacy
-msgid "Swajp does not sell, share or transfer any data to third parties."
+msgid "Anax does not sell, share or transfer any data to third parties."
 msgstr ""
-"Hindi nagbebenta, nagbabahagi o naglilipat ang Swajp ng anumang data sa mga third party."
+"Hindi nagbebenta, nagbabahagi o naglilipat ang Anax ng anumang data sa mga third party."
 
 #: privacy
 msgid "Deleting data"
@@ -726,24 +726,24 @@ msgstr "Mga pagbabago at pakikipag-ugnayan"
 
 #: privacy
 msgid ""
-"Changes will be published on this page. Questions: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Changes will be published on this page. Questions: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 msgstr ""
-"Ipa-publish sa page na ito ang mga pagbabago. Mga tanong: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Ipa-publish sa page na ito ang mga pagbabago. Mga tanong: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 
 #: privacy
 msgid "Developer: Aleš Brunner, Czech Republic"
 msgstr "Developer: Aleš Brunner, Czech Republic"
 
 #: licenses
-msgid "Swajp – licenses and credits"
-msgstr "Swajp – mga lisensya at pagkilala"
+msgid "Anax Keyboard – licenses and credits"
+msgstr "Anax Keyboard – mga lisensya at pagkilala"
 
 #: licenses
 msgid "Licenses and credits"
 msgstr "Mga lisensya at pagkilala"
 
 #: licenses
-msgid "Swajp uses the following data and libraries. Thanks to their authors."
+msgid "Anax uses the following data and libraries. Thanks to their authors."
 msgstr ""
-"Ginagamit ng Swajp ang sumusunod na data at library. Salamat sa kanilang mga may-akda."
+"Ginagamit ng Anax ang sumusunod na data at library. Salamat sa kanilang mga may-akda."
 

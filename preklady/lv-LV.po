@@ -1,4 +1,4 @@
-# Překlad webu Swajp – Latviešu.  Translation of the Swajp website – Latviešu.
+# Překlad webu Anax Keyboard – Latviešu.  Translation of the Anax website – Latviešu.
 #
 # msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
 # msgid = English original (a whole paragraph / heading / button), msgstr = translation.
@@ -15,9 +15,9 @@ msgstr ""
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid ""
-"Swajp – swipe keyboard for Android, no internet access, offline dictation."
+"Anax Keyboard – swipe keyboard for Android, no internet access, offline dictation."
 msgstr ""
-"Swajp – vilkšanas tastatūra Android ierīcēm, bez piekļuves internetam, diktēšana bezsaistē."
+"Anax Keyboard – vilkšanas tastatūra Android ierīcēm, bez piekļuves internetam, diktēšana bezsaistē."
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid "Light / dark mode"
@@ -49,9 +49,9 @@ msgstr "Ātra kā Anax – karaliskā dižspāre.<br>Precīza kā tās medības.
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Anax and carrying its spirit.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Swype iedvesmota. Dzimusi kā Swajp.</strong> Android tastatūra, kurā ātri pieskaries vai raksti, vienkārši velkot pirkstu. Tā min vārdus pēc konteksta, mācās tavu stilu, un visi tavi dati paliek tālrunī."
+"<strong class=\"story\">Swype iedvesmota. Dzimusi kā Anax, turpinot tā garu.</strong> Android tastatūra, kurā ātri pieskaries vai raksti, vienkārši velkot pirkstu. Tā min vārdus pēc konteksta, mācās tavu stilu, un visi tavi dati paliek tālrunī."
 
 #: index
 msgid ""
@@ -185,9 +185,9 @@ msgstr "Slīdi pār taustiņiem kā spāre."
 
 #: index
 msgid ""
-"No need to tap letter by letter – one stroke across the letters of a word is enough. Swajp recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
+"No need to tap letter by letter – one stroke across the letters of a word is enough. Anax recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
 msgstr ""
-"Nav jāpieskaras burtam pēc burta – pietiek ar vienu vilkumu pāri vārda burtiem. Swajp atpazīst vilkumu arī tad, ja tas nav perfekts, un mācās tavu stilu, tāpēc precizitāte arvien uzlabojas. Vārdi ar līdzīgu vilkumu gaida ieteikumu joslā – viens pieskāriens tos samaina. Lai uzrakstītu lielo burtu, velc no pirmā burta uz augšu virs tastatūras un tad uzreiz uz nākamo. Vilkums no burta uz atstarpes taustiņu ieraksta rakstzīmi no burta stūra, piemēram, ? vai !"
+"Nav jāpieskaras burtam pēc burta – pietiek ar vienu vilkumu pāri vārda burtiem. Anax atpazīst vilkumu arī tad, ja tas nav perfekts, un mācās tavu stilu, tāpēc precizitāte arvien uzlabojas. Vārdi ar līdzīgu vilkumu gaida ieteikumu joslā – viens pieskāriens tos samaina. Lai uzrakstītu lielo burtu, velc no pirmā burta uz augšu virs tastatūras un tad uzreiz uz nākamo. Vilkums no burta uz atstarpes taustiņu ieraksta rakstzīmi no burta stūra, piemēram, ? vai !"
 
 #: index
 msgid "Next word suggestion"
@@ -250,9 +250,9 @@ msgstr "Veikla gaisā, veikla tavā tekstā."
 
 #: index
 msgid ""
-"It flies backwards and forwards too – Enter → space undoes, Swajp → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Swajp key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
+"It flies backwards and forwards too – Enter → space undoes, Anax → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Anax key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
 msgstr ""
-"Tā lido arī atpakaļ un uz priekšu – Enter → atstarpe atsauc, Swajp → atstarpe atkārto, līdz 60 soļiem. Kopē, ielīmē, izgriez vai atlasi visu ar vilkumu no Swajp taustiņa uz C, V, X vai A, un maini burtu reģistru ar vienu žestu. Velc no ⌫ pa kreisi, lai dzēstu veselus vārdus, vai uz augšu – veselas rindas. Divreiz pieskaries atstarpes taustiņam un velc – kursors pārvietosies tik precīzi kā spāre, kas nolaižas uz niedres. Taustiņš [I] atver rediģēšanu ar bultiņām, atlasi, Sākumu un Beigām."
+"Tā lido arī atpakaļ un uz priekšu – Enter → atstarpe atsauc, Anax → atstarpe atkārto, līdz 60 soļiem. Kopē, ielīmē, izgriez vai atlasi visu ar vilkumu no Anax taustiņa uz C, V, X vai A, un maini burtu reģistru ar vienu žestu. Velc no ⌫ pa kreisi, lai dzēstu veselus vārdus, vai uz augšu – veselas rindas. Divreiz pieskaries atstarpes taustiņam un velc – kursors pārvietosies tik precīzi kā spāre, kas nolaižas uz niedres. Taustiņš [I] atver rediģēšanu ar bultiņām, atlasi, Sākumu un Beigām."
 
 #: index
 msgid ""
@@ -320,9 +320,9 @@ msgstr "Izplet spārnus vai saloki tos, lai netraucē."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
+"Hold the Anax key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
 msgstr ""
-"Turi nospiestu Swajp taustiņu un izvēlies Izmērs: velkot aiz rokturiem, maini augstumu, platumu un novietojumu. Padari to augstāku vai mazāku un paceltu no apakšējās malas, sadali to divās pusēs abiem īkšķiem (Planšete), pārvieto pie malas vienai rokai vai ļauj tai brīvi peldēt virs lietotnēm. Horizontāli tastatūra ir zemāka un sadalīta."
+"Turi nospiestu Anax taustiņu un izvēlies Izmērs: velkot aiz rokturiem, maini augstumu, platumu un novietojumu. Padari to augstāku vai mazāku un paceltu no apakšējās malas, sadali to divās pusēs abiem īkšķiem (Planšete), pārvieto pie malas vienai rokai vai ļauj tai brīvi peldēt virs lietotnēm. Horizontāli tastatūra ir zemāka un sadalīta."
 
 #: index
 msgid "Number pad"
@@ -362,9 +362,9 @@ msgstr "Noķer emociju lidojumā."
 
 #: index
 msgid ""
-"Swipe or type a word – like “heart”, “beer” or “sad” – and Swajp offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
+"Swipe or type a word – like “heart”, “beer” or “sad” – and Anax offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
 msgstr ""
-"Uzraksti ar vilkšanu vai pieskārieniem vārdu – piemēram, „sirds“, „alus“ vai „skumjš“ –, un Swajp ieteikumu joslā piedāvās emocijzīmi. Darbojas arī saīsne :), vai vienkārši izvēlies to no saraksta."
+"Uzraksti ar vilkšanu vai pieskārieniem vārdu – piemēram, „sirds“, „alus“ vai „skumjš“ –, un Anax ieteikumu joslā piedāvās emocijzīmi. Darbojas arī saīsne :), vai vienkārši izvēlies to no saraksta."
 
 #: index
 msgid "Two languages at once"
@@ -404,9 +404,9 @@ msgstr "Dzird tevi. Nevienam nepastāsta."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
+"Hold the Anax key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
 msgstr ""
-"Turi nospiestu Swajp taustiņu un izvēlies mikrofonu – teksts parādās, kamēr tu runā. Runa tiek pārvērsta tekstā tieši tavā tālrunī (modeļi Parakeet un Omnilingual), bez interneta. Ja vēlies, tās vietā vari izmantot Google atpazīšanu. Atpazītie vārdi tiek pārbaudīti pēc vārdnīcas."
+"Turi nospiestu Anax taustiņu un izvēlies mikrofonu – teksts parādās, kamēr tu runā. Runa tiek pārvērsta tekstā tieši tavā tālrunī (modeļi Parakeet un Omnilingual), bez interneta. Ja vēlies, tās vietā vari izmantot Google atpazīšanu. Atpazītie vārdi tiek pārbaudīti pēc vārdnīcas."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -426,9 +426,9 @@ msgstr ""
 
 #: index
 msgid ""
-"Settings, your own words and everything Swajp has learned from your typing go into a single file – load it on your new phone and Swajp types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
+"Settings, your own words and everything Anax has learned from your typing go into a single file – load it on your new phone and Anax types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
 msgstr ""
-"Iestatījumi, paša vārdi un viss, ko Swajp iemācījies no tavas rakstīšanas, tiek saglabāti vienā failā – ielādē to jaunajā tālrunī, un Swajp tur uzreiz raksta tāpat kā tavējais. Fails paliek pie tevis: nekas neceļo pa internetu vai uz mākoni."
+"Iestatījumi, paša vārdi un viss, ko Anax iemācījies no tavas rakstīšanas, tiek saglabāti vienā failā – ielādē to jaunajā tālrunī, un Anax tur uzreiz raksta tāpat kā tavējais. Fails paliek pie tevis: nekas neceļo pa internetu vai uz mākoni."
 
 #: index
 msgid "You’re the hunter, never the prey."
@@ -436,9 +436,9 @@ msgstr "Tu esi mednieks, nevis medījums."
 
 #: index
 msgid ""
-"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Swajp has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
+"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Anax has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
 msgstr ""
-"<strong class=\"story\">Nekādas izsekošanas, maksimāls privātums. </strong>Swajp nav atļaujas piekļūt internetam. Nekas no tā, ko raksti vai diktē bezsaistē, nevar pamest tavu tālruni. Nav reklāmu, nav analītikas. Paroļu laukos nekas netiek iemācīts vai saglabāts."
+"<strong class=\"story\">Nekādas izsekošanas, maksimāls privātums. </strong>Anax nav atļaujas piekļūt internetam. Nekas no tā, ko raksti vai diktē bezsaistē, nevar pamest tavu tālruni. Nav reklāmu, nav analītikas. Paroļu laukos nekas netiek iemācīts vai saglabāts."
 
 #: index
 msgid "Privacy policy →"
@@ -455,8 +455,8 @@ msgid "is fast smart private and yours"
 msgstr "ir ātra gudra privāta un tava"
 
 #: languages
-msgid "Swajp – language packs"
-msgstr "Swajp – valodu pakotnes"
+msgid "Anax Keyboard – language packs"
+msgstr "Anax Keyboard – valodu pakotnes"
 
 #: languages
 msgid ""
@@ -475,8 +475,8 @@ msgstr ""
 "Lejupielādē vajadzīgās valodas zip failu. Tas tiek saglabāts mapē Lejupielādes."
 
 #: languages
-msgid "Open <b>Swajp → Settings → Languages → More languages (packs)</b>."
-msgstr "Atver <b>Swajp → Iestatījumi → Valodas → Citas valodas (pakotnes)</b>."
+msgid "Open <b>Anax → Settings → Languages → More languages (packs)</b>."
+msgstr "Atver <b>Anax → Iestatījumi → Valodas → Citas valodas (pakotnes)</b>."
 
 #: languages
 msgid ""
@@ -603,8 +603,8 @@ msgstr ""
 "Balss ievade: modelis Parakeet atbalsta lielāko daļu Eiropas valodu, Omnilingual atbalsta visas šeit minētās valodas, ieskaitot latīņu."
 
 #: privacy
-msgid "Swajp – Privacy Policy"
-msgstr "Swajp – privātuma politika"
+msgid "Anax Keyboard – Privacy Policy"
+msgstr "Anax Keyboard – privātuma politika"
 
 #: privacy
 msgid "Effective 21 November 2026"
@@ -612,9 +612,9 @@ msgstr "Spēkā no 2026. gada 21. novembra"
 
 #: privacy
 msgid ""
-"Swajp is an Android keyboard designed so that no data leaves your phone."
+"Anax is an Android keyboard designed so that no data leaves your phone."
 msgstr ""
-"Swajp ir Android tastatūra, kas izstrādāta tā, lai nekādi dati nepamestu tavu tālruni."
+"Anax ir Android tastatūra, kas izstrādāta tā, lai nekādi dati nepamestu tavu tālruni."
 
 #: privacy
 msgid "Internet access"
@@ -668,9 +668,9 @@ msgstr ""
 
 #: privacy
 msgid ""
-"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp itself sends nothing."
+"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax itself sends nothing."
 msgstr ""
-"<b>Google atpazīšana</b> (ja to izvēlies) izmanto Android sistēmas runas atpazīšanas pakalpojumu; Google apstrādā ierakstu saskaņā ar savu politiku: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp pats neko nesūta."
+"<b>Google atpazīšana</b> (ja to izvēlies) izmanto Android sistēmas runas atpazīšanas pakalpojumu; Google apstrādā ierakstu saskaņā ar savu politiku: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax pats neko nesūta."
 
 #: privacy
 msgid ""
@@ -693,8 +693,8 @@ msgid "Sharing"
 msgstr "Datu kopīgošana"
 
 #: privacy
-msgid "Swajp does not sell, share or transfer any data to third parties."
-msgstr "Swajp nepārdod, nekopīgo un nenodod nekādus datus trešajām personām."
+msgid "Anax does not sell, share or transfer any data to third parties."
+msgstr "Anax nepārdod, nekopīgo un nenodod nekādus datus trešajām personām."
 
 #: privacy
 msgid "Deleting data"
@@ -720,23 +720,23 @@ msgstr "Izmaiņas un kontakti"
 
 #: privacy
 msgid ""
-"Changes will be published on this page. Questions: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Changes will be published on this page. Questions: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 msgstr ""
-"Izmaiņas tiks publicētas šajā lapā. Jautājumi: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Izmaiņas tiks publicētas šajā lapā. Jautājumi: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 
 #: privacy
 msgid "Developer: Aleš Brunner, Czech Republic"
 msgstr "Izstrādātājs: Aleš Brunner, Čehija"
 
 #: licenses
-msgid "Swajp – licenses and credits"
-msgstr "Swajp – licences un autori"
+msgid "Anax Keyboard – licenses and credits"
+msgstr "Anax Keyboard – licences un autori"
 
 #: licenses
 msgid "Licenses and credits"
 msgstr "Licences un autori"
 
 #: licenses
-msgid "Swajp uses the following data and libraries. Thanks to their authors."
-msgstr "Swajp izmanto šādus datus un bibliotēkas. Paldies to autoriem."
+msgid "Anax uses the following data and libraries. Thanks to their authors."
+msgstr "Anax izmanto šādus datus un bibliotēkas. Paldies to autoriem."
 

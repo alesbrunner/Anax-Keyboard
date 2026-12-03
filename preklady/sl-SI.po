@@ -1,4 +1,4 @@
-# Překlad webu Swajp – Slovenščina.  Translation of the Swajp website – Slovenščina.
+# Překlad webu Anax Keyboard – Slovenščina.  Translation of the Anax website – Slovenščina.
 #
 # msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
 # msgid = English original (a whole paragraph / heading / button), msgstr = translation.
@@ -15,9 +15,9 @@ msgstr ""
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid ""
-"Swajp – swipe keyboard for Android, no internet access, offline dictation."
+"Anax Keyboard – swipe keyboard for Android, no internet access, offline dictation."
 msgstr ""
-"Swajp – tipkovnica s potegi za Android, brez dostopa do interneta, narekovanje brez povezave."
+"Anax Keyboard – tipkovnica s potegi za Android, brez dostopa do interneta, narekovanje brez povezave."
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid "Light / dark mode"
@@ -50,9 +50,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Anax and carrying its spirit.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Navdihnil jo je Swype. Rodila se je kot Swajp.</strong> Tipkovnica za Android, na kateri hitro tipkaš ali pišeš s potegom prsta. Besede ugiba iz sobesedila, uči se tvojega sloga, vsi tvoji podatki pa ostanejo v telefonu."
+"<strong class=\"story\">Navdihnil jo je Swype. Rodila se je kot Anax in nosi njegov duh.</strong> Tipkovnica za Android, na kateri hitro tipkaš ali pišeš s potegom prsta. Besede ugiba iz sobesedila, uči se tvojega sloga, vsi tvoji podatki pa ostanejo v telefonu."
 
 #: index
 msgid ""
@@ -186,9 +186,9 @@ msgstr "Drsi po tipkah kot kačji pastir."
 
 #: index
 msgid ""
-"No need to tap letter by letter – one stroke across the letters of a word is enough. Swajp recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
+"No need to tap letter by letter – one stroke across the letters of a word is enough. Anax recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
 msgstr ""
-"Ni ti treba tipkati črke za črko – dovolj je en poteg čez črke besede. Swajp prepozna poteg, tudi ko ni popoln, in se uči tvojega sloga, zato je vse natančnejši. Besede s podobnim potegom čakajo v vrstici predlogov – z enim dotikom jih zamenjaš. Za veliko začetnico s prve črke zapelji navzgor nad tipkovnico in od tam naravnost na naslednjo. Poteg s črke na preslednico napiše znak iz njenega kota, na primer ? ali !"
+"Ni ti treba tipkati črke za črko – dovolj je en poteg čez črke besede. Anax prepozna poteg, tudi ko ni popoln, in se uči tvojega sloga, zato je vse natančnejši. Besede s podobnim potegom čakajo v vrstici predlogov – z enim dotikom jih zamenjaš. Za veliko začetnico s prve črke zapelji navzgor nad tipkovnico in od tam naravnost na naslednjo. Poteg s črke na preslednico napiše znak iz njenega kota, na primer ? ali !"
 
 #: index
 msgid "Next word suggestion"
@@ -252,9 +252,9 @@ msgstr "Spretna v zraku, spretna v tvojem besedilu."
 
 #: index
 msgid ""
-"It flies backwards and forwards too – Enter → space undoes, Swajp → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Swajp key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
+"It flies backwards and forwards too – Enter → space undoes, Anax → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Anax key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
 msgstr ""
-"Leti tudi nazaj in spet naprej – Enter → preslednica razveljavi, Swajp → preslednica uveljavi znova, do 60 korakov. Kopiraj, prilepi, izreži ali označi vse s potegom s tipke Swajp na C, V, X ali A, velikost črk pa spremeniš z eno samo kretnjo. S potegom s ⌫ v levo brišeš cele besede, navzgor cele vrstice. Dvakrat se dotakni preslednice in povleci – kazalec premakneš natančno kot kačji pastir, ko pristane na bilki trsta. Tipka [I] odpre urejanje s puščicami, označevanjem, Začetkom in Koncem."
+"Leti tudi nazaj in spet naprej – Enter → preslednica razveljavi, Anax → preslednica uveljavi znova, do 60 korakov. Kopiraj, prilepi, izreži ali označi vse s potegom s tipke Anax na C, V, X ali A, velikost črk pa spremeniš z eno samo kretnjo. S potegom s ⌫ v levo brišeš cele besede, navzgor cele vrstice. Dvakrat se dotakni preslednice in povleci – kazalec premakneš natančno kot kačji pastir, ko pristane na bilki trsta. Tipka [I] odpre urejanje s puščicami, označevanjem, Začetkom in Koncem."
 
 #: index
 msgid ""
@@ -322,9 +322,9 @@ msgstr "Razširi krila ali jih zloži, da ne bodo v napoto."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
+"Hold the Anax key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
 msgstr ""
-"Pridrži tipko Swajp in izberi Velikost: z vlečenjem ročic spremeniš višino, širino in položaj. Naredi jo višjo ali manjšo in dvignjeno od spodnjega roba, razdeli jo na dve polovici za oba palca (Tablica), premakni jo k robu za eno roko ali pa naj prosto plava nad aplikacijami. V ležečem položaju je tipkovnica nižja in razdeljena."
+"Pridrži tipko Anax in izberi Velikost: z vlečenjem ročic spremeniš višino, širino in položaj. Naredi jo višjo ali manjšo in dvignjeno od spodnjega roba, razdeli jo na dve polovici za oba palca (Tablica), premakni jo k robu za eno roko ali pa naj prosto plava nad aplikacijami. V ležečem položaju je tipkovnica nižja in razdeljena."
 
 #: index
 msgid "Number pad"
@@ -364,9 +364,9 @@ msgstr "Ujemi čustvo v letu."
 
 #: index
 msgid ""
-"Swipe or type a word – like “heart”, “beer” or “sad” – and Swajp offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
+"Swipe or type a word – like “heart”, “beer” or “sad” – and Anax offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
 msgstr ""
-"S potegom ali tapkanjem napiši besedo – na primer „srce“, „pivo“ ali „žalosten“ – in Swajp ti v vrstici predlogov ponudi emodži. Deluje tudi okrajšava :), lahko pa ga preprosto izbereš s seznama."
+"S potegom ali tapkanjem napiši besedo – na primer „srce“, „pivo“ ali „žalosten“ – in Anax ti v vrstici predlogov ponudi emodži. Deluje tudi okrajšava :), lahko pa ga preprosto izbereš s seznama."
 
 #: index
 msgid "Two languages at once"
@@ -406,9 +406,9 @@ msgstr "Sliši te. Nikomur ne pove."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
+"Hold the Anax key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
 msgstr ""
-"Pridrži tipko Swajp in izberi mikrofon – besedilo se izpisuje, medtem ko govoriš. Govor se v besedilo pretvori kar v telefonu (modela Parakeet in Omnilingual), brez interneta. Če želiš, lahko namesto tega uporabiš prepoznavanje govora Google. Prepoznane besede se preverijo s slovarjem."
+"Pridrži tipko Anax in izberi mikrofon – besedilo se izpisuje, medtem ko govoriš. Govor se v besedilo pretvori kar v telefonu (modela Parakeet in Omnilingual), brez interneta. Če želiš, lahko namesto tega uporabiš prepoznavanje govora Google. Prepoznane besede se preverijo s slovarjem."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -428,9 +428,9 @@ msgstr ""
 
 #: index
 msgid ""
-"Settings, your own words and everything Swajp has learned from your typing go into a single file – load it on your new phone and Swajp types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
+"Settings, your own words and everything Anax has learned from your typing go into a single file – load it on your new phone and Anax types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
 msgstr ""
-"Nastavitve, lastne besede in vse, kar se je Swajp naučil iz tvojega pisanja, shraniš v eno datoteko – naloži jo v novem telefonu in Swajp tam takoj piše kot tvoj. Datoteka ostane pri tebi: nič ne gre prek interneta ali v oblak."
+"Nastavitve, lastne besede in vse, kar se je Anax naučil iz tvojega pisanja, shraniš v eno datoteko – naloži jo v novem telefonu in Anax tam takoj piše kot tvoj. Datoteka ostane pri tebi: nič ne gre prek interneta ali v oblak."
 
 #: index
 msgid "You’re the hunter, never the prey."
@@ -438,9 +438,9 @@ msgstr "Ti si lovec, nikoli plen."
 
 #: index
 msgid ""
-"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Swajp has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
+"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Anax has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
 msgstr ""
-"<strong class=\"story\">Nič sledenja, največ zasebnosti. </strong>Swajp nima dovoljenja za dostop do interneta. Nič, kar napišeš ali nareknaš brez povezave, ne more zapustiti telefona. Brez oglasov, brez analitike. V poljih za gesla se nič ne uči in nič ne shrani."
+"<strong class=\"story\">Nič sledenja, največ zasebnosti. </strong>Anax nima dovoljenja za dostop do interneta. Nič, kar napišeš ali nareknaš brez povezave, ne more zapustiti telefona. Brez oglasov, brez analitike. V poljih za gesla se nič ne uči in nič ne shrani."
 
 #: index
 msgid "Privacy policy →"
@@ -457,8 +457,8 @@ msgid "is fast smart private and yours"
 msgstr "je hiter pameten zaseben in tvoj"
 
 #: languages
-msgid "Swajp – language packs"
-msgstr "Swajp – jezikovni paketi"
+msgid "Anax Keyboard – language packs"
+msgstr "Anax Keyboard – jezikovni paketi"
 
 #: languages
 msgid ""
@@ -476,8 +476,8 @@ msgid ""
 msgstr "Prenesi zip želenega jezika. Shrani se v mapo Prenosi."
 
 #: languages
-msgid "Open <b>Swajp → Settings → Languages → More languages (packs)</b>."
-msgstr "Odpri <b>Swajp → Nastavitve → Jeziki → Dodatni jeziki (paketi)</b>."
+msgid "Open <b>Anax → Settings → Languages → More languages (packs)</b>."
+msgstr "Odpri <b>Anax → Nastavitve → Jeziki → Dodatni jeziki (paketi)</b>."
 
 #: languages
 msgid ""
@@ -604,8 +604,8 @@ msgstr ""
 "Glasovni vnos: model Parakeet podpira večino evropskih jezikov, Omnilingual pa vse tukaj navedene jezike, vključno z latinščino."
 
 #: privacy
-msgid "Swajp – Privacy Policy"
-msgstr "Swajp – Pravilnik o zasebnosti"
+msgid "Anax Keyboard – Privacy Policy"
+msgstr "Anax Keyboard – Pravilnik o zasebnosti"
 
 #: privacy
 msgid "Effective 21 November 2026"
@@ -613,9 +613,9 @@ msgstr "Velja od 21. novembra 2026"
 
 #: privacy
 msgid ""
-"Swajp is an Android keyboard designed so that no data leaves your phone."
+"Anax is an Android keyboard designed so that no data leaves your phone."
 msgstr ""
-"Swajp je tipkovnica za Android, zasnovana tako, da noben podatek ne zapusti tvojega telefona."
+"Anax je tipkovnica za Android, zasnovana tako, da noben podatek ne zapusti tvojega telefona."
 
 #: privacy
 msgid "Internet access"
@@ -669,9 +669,9 @@ msgstr ""
 
 #: privacy
 msgid ""
-"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp itself sends nothing."
+"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax itself sends nothing."
 msgstr ""
-"<b>Googlovo prepoznavanje</b> (če ga izbereš) uporablja sistemsko storitev za prepoznavanje govora v Androidu; Google posnetek obdela po svojem pravilniku: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp sam ne pošilja ničesar."
+"<b>Googlovo prepoznavanje</b> (če ga izbereš) uporablja sistemsko storitev za prepoznavanje govora v Androidu; Google posnetek obdela po svojem pravilniku: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax sam ne pošilja ničesar."
 
 #: privacy
 msgid ""
@@ -694,9 +694,9 @@ msgid "Sharing"
 msgstr "Deljenje"
 
 #: privacy
-msgid "Swajp does not sell, share or transfer any data to third parties."
+msgid "Anax does not sell, share or transfer any data to third parties."
 msgstr ""
-"Swajp ne prodaja, ne deli in ne posreduje nobenih podatkov tretjim osebam."
+"Anax ne prodaja, ne deli in ne posreduje nobenih podatkov tretjim osebam."
 
 #: privacy
 msgid "Deleting data"
@@ -722,24 +722,24 @@ msgstr "Spremembe in stik"
 
 #: privacy
 msgid ""
-"Changes will be published on this page. Questions: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Changes will be published on this page. Questions: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 msgstr ""
-"Spremembe bodo objavljene na tej strani. Vprašanja: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Spremembe bodo objavljene na tej strani. Vprašanja: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 
 #: privacy
 msgid "Developer: Aleš Brunner, Czech Republic"
 msgstr "Razvijalec: Aleš Brunner, Češka"
 
 #: licenses
-msgid "Swajp – licenses and credits"
-msgstr "Swajp – licence in zasluge"
+msgid "Anax Keyboard – licenses and credits"
+msgstr "Anax Keyboard – licence in zasluge"
 
 #: licenses
 msgid "Licenses and credits"
 msgstr "Licence in zasluge"
 
 #: licenses
-msgid "Swajp uses the following data and libraries. Thanks to their authors."
+msgid "Anax uses the following data and libraries. Thanks to their authors."
 msgstr ""
-"Swajp uporablja naslednje podatke in knjižnice. Hvala njihovim avtorjem."
+"Anax uporablja naslednje podatke in knjižnice. Hvala njihovim avtorjem."
 

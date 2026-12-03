@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Web Swajp: překlady stránek (gettext .po) a sestavení webu.
+"""Web Anax: překlady stránek (gettext .po) a sestavení webu.
 
 Šablona stránek:  en-US/*.html                  (anglický originál, jediné místo, kde se mění vzhled a obsah)
 Překlady:         preklady/<jazyk>.po         (msgid = anglický odstavec nebo nadpis, msgstr = překlad)
@@ -208,7 +208,7 @@ def read_po(path):
     flush()
     return entries
 
-INTRO = """# Překlad webu Swajp – {name}.  Translation of the Swajp website – {name}.
+INTRO = """# Překlad webu Anax Keyboard – {name}.  Translation of the Anax website – {name}.
 #
 # msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
 # msgid = English original (a whole paragraph / heading / button), msgstr = translation.

@@ -1,4 +1,4 @@
-# Překlad webu Swajp – Magyar.  Translation of the Swajp website – Magyar.
+# Překlad webu Anax Keyboard – Magyar.  Translation of the Anax website – Magyar.
 #
 # msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
 # msgid = English original (a whole paragraph / heading / button), msgstr = translation.
@@ -15,9 +15,9 @@ msgstr ""
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid ""
-"Swajp – swipe keyboard for Android, no internet access, offline dictation."
+"Anax Keyboard – swipe keyboard for Android, no internet access, offline dictation."
 msgstr ""
-"Swajp – húzásos billentyűzet Androidra, internet-hozzáférés nélkül, offline diktálással."
+"Anax Keyboard – húzásos billentyűzet Androidra, internet-hozzáférés nélkül, offline diktálással."
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid "Light / dark mode"
@@ -50,9 +50,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Anax and carrying its spirit.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">A Swype ihlette. Swajpként született.</strong> Androidos billentyűzet, amelyen gyorsan koppintasz, vagy az ujjad egyetlen suhintásával írsz. A szavakat a szövegkörnyezetből találja ki, megtanulja a stílusodat, és minden adatod a telefonodon marad."
+"<strong class=\"story\">A Swype ihlette. Anaxként született, és viszi tovább a szellemét.</strong> Androidos billentyűzet, amelyen gyorsan koppintasz, vagy az ujjad egyetlen suhintásával írsz. A szavakat a szövegkörnyezetből találja ki, megtanulja a stílusodat, és minden adatod a telefonodon marad."
 
 #: index
 msgid ""
@@ -186,9 +186,9 @@ msgstr "Suhanj a billentyűk fölött, mint egy szitakötő."
 
 #: index
 msgid ""
-"No need to tap letter by letter – one stroke across the letters of a word is enough. Swajp recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
+"No need to tap letter by letter – one stroke across the letters of a word is enough. Anax recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
 msgstr ""
-"Nem kell betűnként koppintgatnod – elég egyetlen húzás a szó betűin át. A Swajp akkor is felismeri a húzást, ha nem tökéletes, és megtanulja a stílusodat, így egyre pontosabb lesz. A hasonló húzású szavak a javaslatsávban várnak – egy koppintással cserélheted őket. Nagybetűhöz az első betűtől húzz fel a billentyűzet fölé, majd onnan egyenesen a következő betűre. Ha egy betűtől a szóközbillentyűig húzol, a betű sarkában lévő karakter íródik be, például ? vagy !"
+"Nem kell betűnként koppintgatnod – elég egyetlen húzás a szó betűin át. An Anax akkor is felismeri a húzást, ha nem tökéletes, és megtanulja a stílusodat, így egyre pontosabb lesz. A hasonló húzású szavak a javaslatsávban várnak – egy koppintással cserélheted őket. Nagybetűhöz az első betűtől húzz fel a billentyűzet fölé, majd onnan egyenesen a következő betűre. Ha egy betűtől a szóközbillentyűig húzol, a betű sarkában lévő karakter íródik be, például ? vagy !"
 
 #: index
 msgid "Next word suggestion"
@@ -252,9 +252,9 @@ msgstr "Fürge a levegőben, fürge a szövegedben."
 
 #: index
 msgid ""
-"It flies backwards and forwards too – Enter → space undoes, Swajp → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Swajp key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
+"It flies backwards and forwards too – Enter → space undoes, Anax → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Anax key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
 msgstr ""
-"Hátrafelé és előre is repül – az Enter → szóköz visszavon, a Swajp → szóköz újra végrehajt, akár 60 lépésig. Másolás, beillesztés, kivágás vagy minden kijelölése egy húzással a Swajp billentyűtől a C, V, X vagy A betűre, a kis- és nagybetűket pedig egyetlen gesztussal váltod. A ⌫ billentyűtől balra húzva egész szavakat törölsz, felfelé egész sorokat. Koppints duplán a szóközbillentyűre, és húzd – a kurzort olyan pontosan mozgatod, mint a szitakötő, amikor nádszálra száll. Az [I] billentyű megnyitja a szerkesztést nyilakkal, kijelöléssel, Eleje és Vége gombbal."
+"Hátrafelé és előre is repül – az Enter → szóköz visszavon, an Anax → szóköz újra végrehajt, akár 60 lépésig. Másolás, beillesztés, kivágás vagy minden kijelölése egy húzással an Anax billentyűtől a C, V, X vagy A betűre, a kis- és nagybetűket pedig egyetlen gesztussal váltod. A ⌫ billentyűtől balra húzva egész szavakat törölsz, felfelé egész sorokat. Koppints duplán a szóközbillentyűre, és húzd – a kurzort olyan pontosan mozgatod, mint a szitakötő, amikor nádszálra száll. Az [I] billentyű megnyitja a szerkesztést nyilakkal, kijelöléssel, Eleje és Vége gombbal."
 
 #: index
 msgid ""
@@ -322,9 +322,9 @@ msgstr "Tárd ki a szárnyaid, vagy hajtsd be őket, hogy ne legyenek útban."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
+"Hold the Anax key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
 msgstr ""
-"Tartsd lenyomva a Swajp billentyűt, és válaszd a Méret lehetőséget: a fogantyúkat húzva módosítod a magasságot, a szélességet és a helyzetet. Tedd magasabbá, vagy kisebbé és az alsó széltől megemeltté, oszd két félre a két hüvelykujjadhoz (Tablet), told a szélére egykezes használathoz, vagy hagyd szabadon lebegni az alkalmazások fölött. Fekvő módban a billentyűzet alacsonyabb és osztott."
+"Tartsd lenyomva an Anax billentyűt, és válaszd a Méret lehetőséget: a fogantyúkat húzva módosítod a magasságot, a szélességet és a helyzetet. Tedd magasabbá, vagy kisebbé és az alsó széltől megemeltté, oszd két félre a két hüvelykujjadhoz (Tablet), told a szélére egykezes használathoz, vagy hagyd szabadon lebegni az alkalmazások fölött. Fekvő módban a billentyűzet alacsonyabb és osztott."
 
 #: index
 msgid "Number pad"
@@ -364,9 +364,9 @@ msgstr "Kapd el az érzelmet röptében."
 
 #: index
 msgid ""
-"Swipe or type a word – like “heart”, “beer” or “sad” – and Swajp offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
+"Swipe or type a word – like “heart”, “beer” or “sad” – and Anax offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
 msgstr ""
-"Írj be húzással vagy koppintással egy szót – például „szív”, „sör” vagy „szomorú” –, és a Swajp felajánlja az emodzsit a javaslatsávban. A :) rövidítés is működik (J → H húzással), vagy egyszerűen válassz a listából."
+"Írj be húzással vagy koppintással egy szót – például „szív”, „sör” vagy „szomorú” –, és an Anax felajánlja az emodzsit a javaslatsávban. A :) rövidítés is működik (J → H húzással), vagy egyszerűen válassz a listából."
 
 #: index
 msgid "Two languages at once"
@@ -406,9 +406,9 @@ msgstr "Hall téged. Senkinek sem mondja el."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
+"Hold the Anax key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
 msgstr ""
-"Tartsd lenyomva a Swajp billentyűt, és válaszd a mikrofont – a szöveg megjelenik, ahogy beszélsz. A beszéd közvetlenül a telefonodon alakul szöveggé (Parakeet és Omnilingual modellek), internet nélkül. Ha szeretnéd, helyette a Google felismerését is használhatod. A felismert szavakat a szótár alapján ellenőrzi."
+"Tartsd lenyomva an Anax billentyűt, és válaszd a mikrofont – a szöveg megjelenik, ahogy beszélsz. A beszéd közvetlenül a telefonodon alakul szöveggé (Parakeet és Omnilingual modellek), internet nélkül. Ha szeretnéd, helyette a Google felismerését is használhatod. A felismert szavakat a szótár alapján ellenőrzi."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -428,9 +428,9 @@ msgstr ""
 
 #: index
 msgid ""
-"Settings, your own words and everything Swajp has learned from your typing go into a single file – load it on your new phone and Swajp types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
+"Settings, your own words and everything Anax has learned from your typing go into a single file – load it on your new phone and Anax types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
 msgstr ""
-"A beállítások, a saját szavaid és minden, amit a Swajp az írásodból megtanult, egyetlen fájlba kerül – töltsd be az új telefonodon, és a Swajp rögtön úgy ír, mint a régin. A fájl nálad marad: semmi sem megy át az interneten vagy a felhőbe."
+"A beállítások, a saját szavaid és minden, amit an Anax az írásodból megtanult, egyetlen fájlba kerül – töltsd be az új telefonodon, és an Anax rögtön úgy ír, mint a régin. A fájl nálad marad: semmi sem megy át az interneten vagy a felhőbe."
 
 #: index
 msgid "You’re the hunter, never the prey."
@@ -438,9 +438,9 @@ msgstr "Te vagy a vadász, sosem a zsákmány."
 
 #: index
 msgid ""
-"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Swajp has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
+"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Anax has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
 msgstr ""
-"<strong class=\"story\">Nulla követés, maximális adatvédelem. </strong>A Swajpnak nincs internetengedélye. Semmi, amit beírsz vagy offline diktálsz, nem hagyhatja el a telefonodat. Nincs reklám, nincs analitika. A jelszómezőkben semmit nem tanul és nem tárol."
+"<strong class=\"story\">Nulla követés, maximális adatvédelem. </strong>A Anaxnak nincs internetengedélye. Semmi, amit beírsz vagy offline diktálsz, nem hagyhatja el a telefonodat. Nincs reklám, nincs analitika. A jelszómezőkben semmit nem tanul és nem tárol."
 
 #: index
 msgid "Privacy policy →"
@@ -457,8 +457,8 @@ msgid "is fast smart private and yours"
 msgstr "gyors okos privát és a tiéd"
 
 #: languages
-msgid "Swajp – language packs"
-msgstr "Swajp – nyelvi csomagok"
+msgid "Anax Keyboard – language packs"
+msgstr "Anax Keyboard – nyelvi csomagok"
 
 #: languages
 msgid ""
@@ -476,9 +476,9 @@ msgid ""
 msgstr "Töltsd le a kívánt nyelv zip-fájlját. A Letöltések mappába kerül."
 
 #: languages
-msgid "Open <b>Swajp → Settings → Languages → More languages (packs)</b>."
+msgid "Open <b>Anax → Settings → Languages → More languages (packs)</b>."
 msgstr ""
-"Nyisd meg: <b>Swajp → Beállítások → Nyelvek → További nyelvek (csomagok)</b>."
+"Nyisd meg: <b>Anax → Beállítások → Nyelvek → További nyelvek (csomagok)</b>."
 
 #: languages
 msgid ""
@@ -605,8 +605,8 @@ msgstr ""
 "Hangbevitel: a Parakeet modell a legtöbb európai nyelvet támogatja, az Omnilingual az itt felsorolt összes nyelvet, a latint is beleértve."
 
 #: privacy
-msgid "Swajp – Privacy Policy"
-msgstr "Swajp – Adatvédelmi irányelvek"
+msgid "Anax Keyboard – Privacy Policy"
+msgstr "Anax Keyboard – Adatvédelmi irányelvek"
 
 #: privacy
 msgid "Effective 21 November 2026"
@@ -614,9 +614,9 @@ msgstr "Hatályos: 2026. november 21."
 
 #: privacy
 msgid ""
-"Swajp is an Android keyboard designed so that no data leaves your phone."
+"Anax is an Android keyboard designed so that no data leaves your phone."
 msgstr ""
-"A Swajp olyan androidos billentyűzet, amelyről semmilyen adat nem hagyja el a telefonodat."
+"An Anax olyan androidos billentyűzet, amelyről semmilyen adat nem hagyja el a telefonodat."
 
 #: privacy
 msgid "Internet access"
@@ -670,9 +670,9 @@ msgstr ""
 
 #: privacy
 msgid ""
-"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp itself sends nothing."
+"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax itself sends nothing."
 msgstr ""
-"A <b>Google-felismerés</b> (ha ezt választod) az Android rendszer beszédfelismerő szolgáltatását használja; a hangot a Google a saját irányelvei szerint dolgozza fel: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Maga a Swajp semmit nem küld."
+"A <b>Google-felismerés</b> (ha ezt választod) az Android rendszer beszédfelismerő szolgáltatását használja; a hangot a Google a saját irányelvei szerint dolgozza fel: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Maga an Anax semmit nem küld."
 
 #: privacy
 msgid ""
@@ -695,9 +695,9 @@ msgid "Sharing"
 msgstr "Megosztás"
 
 #: privacy
-msgid "Swajp does not sell, share or transfer any data to third parties."
+msgid "Anax does not sell, share or transfer any data to third parties."
 msgstr ""
-"A Swajp semmilyen adatot nem ad el, nem oszt meg és nem ad át harmadik félnek."
+"An Anax semmilyen adatot nem ad el, nem oszt meg és nem ad át harmadik félnek."
 
 #: privacy
 msgid "Deleting data"
@@ -723,24 +723,24 @@ msgstr "Változások és kapcsolat"
 
 #: privacy
 msgid ""
-"Changes will be published on this page. Questions: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Changes will be published on this page. Questions: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 msgstr ""
-"A változásokat ezen az oldalon tesszük közzé. Kérdések: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"A változásokat ezen az oldalon tesszük közzé. Kérdések: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 
 #: privacy
 msgid "Developer: Aleš Brunner, Czech Republic"
 msgstr "Fejlesztő: Aleš Brunner, Csehország"
 
 #: licenses
-msgid "Swajp – licenses and credits"
-msgstr "Swajp – licencek és köszönetnyilvánítás"
+msgid "Anax Keyboard – licenses and credits"
+msgstr "Anax Keyboard – licencek és köszönetnyilvánítás"
 
 #: licenses
 msgid "Licenses and credits"
 msgstr "Licencek és köszönetnyilvánítás"
 
 #: licenses
-msgid "Swajp uses the following data and libraries. Thanks to their authors."
+msgid "Anax uses the following data and libraries. Thanks to their authors."
 msgstr ""
-"A Swajp a következő adatokat és könyvtárakat használja. Köszönet a szerzőiknek."
+"An Anax a következő adatokat és könyvtárakat használja. Köszönet a szerzőiknek."
 

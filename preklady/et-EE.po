@@ -1,4 +1,4 @@
-# Překlad webu Swajp – Eesti.  Translation of the Swajp website – Eesti.
+# Překlad webu Anax Keyboard – Eesti.  Translation of the Anax website – Eesti.
 #
 # msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
 # msgid = English original (a whole paragraph / heading / button), msgstr = translation.
@@ -15,9 +15,9 @@ msgstr ""
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid ""
-"Swajp – swipe keyboard for Android, no internet access, offline dictation."
+"Anax Keyboard – swipe keyboard for Android, no internet access, offline dictation."
 msgstr ""
-"Swajp – libistades kirjutamise klaviatuur Androidile, ilma internetiühenduseta, võrguühenduseta dikteerimisega."
+"Anax Keyboard – libistades kirjutamise klaviatuur Androidile, ilma internetiühenduseta, võrguühenduseta dikteerimisega."
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid "Light / dark mode"
@@ -49,9 +49,9 @@ msgstr "Kiire nagu Anax – rohevööt-kuningkiil.<br>Täpne nagu tema jaht."
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Anax and carrying its spirit.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Swype'ist inspireeritud. Sündinud Swajpina.</strong> Androidi klaviatuur, millel toksid kiiresti või kirjutad sõrme libistades. See arvab sõnu konteksti järgi, õpib sinu stiili ja kõik sinu andmed jäävad telefoni."
+"<strong class=\"story\">Swype'ist inspireeritud. Sündinud Anaxina, kandes edasi tema vaimu.</strong> Androidi klaviatuur, millel toksid kiiresti või kirjutad sõrme libistades. See arvab sõnu konteksti järgi, õpib sinu stiili ja kõik sinu andmed jäävad telefoni."
 
 #: index
 msgid ""
@@ -185,9 +185,9 @@ msgstr "Libise üle klahvide nagu kiil."
 
 #: index
 msgid ""
-"No need to tap letter by letter – one stroke across the letters of a word is enough. Swajp recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
+"No need to tap letter by letter – one stroke across the letters of a word is enough. Anax recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
 msgstr ""
-"Pole vaja toksata täht-tähe haaval – piisab ühest tõmbest üle sõna tähtede. Swajp tunneb libistuse ära ka siis, kui see pole täiuslik, ja õpib sinu stiili, nii et muutub aina täpsemaks. Sarnase libistusega sõnad ootavad soovitusribal – üks puudutus vahetab need. Suure tähe jaoks libista esimeselt tähelt üles klaviatuuri kohale ja sealt otse järgmisele. Libistus tähelt tühikuklahvile kirjutab selle tähe nurgas oleva märgi, näiteks ? või !"
+"Pole vaja toksata täht-tähe haaval – piisab ühest tõmbest üle sõna tähtede. Anax tunneb libistuse ära ka siis, kui see pole täiuslik, ja õpib sinu stiili, nii et muutub aina täpsemaks. Sarnase libistusega sõnad ootavad soovitusribal – üks puudutus vahetab need. Suure tähe jaoks libista esimeselt tähelt üles klaviatuuri kohale ja sealt otse järgmisele. Libistus tähelt tühikuklahvile kirjutab selle tähe nurgas oleva märgi, näiteks ? või !"
 
 #: index
 msgid "Next word suggestion"
@@ -251,9 +251,9 @@ msgstr "Väle õhus, väle sinu tekstis."
 
 #: index
 msgid ""
-"It flies backwards and forwards too – Enter → space undoes, Swajp → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Swajp key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
+"It flies backwards and forwards too – Enter → space undoes, Anax → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Anax key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
 msgstr ""
-"See lendab ka tagasi ja edasi – Enter → tühik võtab tagasi, Swajp → tühik teeb uuesti, kuni 60 sammu. Kopeeri, kleebi, lõika või vali kõik libistusega Swajpi klahvilt tähele C, V, X või A ning muuda tähesuurust ühe žestiga. Libista ⌫ klahvilt vasakule, et kustutada terveid sõnu, või üles, et kustutada terveid ridu. Puuduta tühikuklahvi kaks korda ja libista – kursor liigub nii täpselt, nagu kiil maandub pilliroole. Klahv [I] avab redigeerimise nooltega, valimise, Alguse ja Lõpuga."
+"See lendab ka tagasi ja edasi – Enter → tühik võtab tagasi, Anax → tühik teeb uuesti, kuni 60 sammu. Kopeeri, kleebi, lõika või vali kõik libistusega Anaxi klahvilt tähele C, V, X või A ning muuda tähesuurust ühe žestiga. Libista ⌫ klahvilt vasakule, et kustutada terveid sõnu, või üles, et kustutada terveid ridu. Puuduta tühikuklahvi kaks korda ja libista – kursor liigub nii täpselt, nagu kiil maandub pilliroole. Klahv [I] avab redigeerimise nooltega, valimise, Alguse ja Lõpuga."
 
 #: index
 msgid ""
@@ -321,9 +321,9 @@ msgstr "Siruta tiivad või murra need kokku, et ei jääks ette."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
+"Hold the Anax key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
 msgstr ""
-"Hoia Swajpi klahvi all ja vali Suurus: pidemeid lohistades muudad kõrgust, laiust ja asukohta. Tee see kõrgemaks või väiksemaks ja alumisest servast kõrgemale, jaga see kaheks pooleks mõlema pöidla jaoks (Tahvel), nihuta see ühe käe jaoks serva või lase sel vabalt rakenduste kohal hõljuda. Rõhtpaigutuses on klaviatuur madalam ja poolitatud."
+"Hoia Anaxi klahvi all ja vali Suurus: pidemeid lohistades muudad kõrgust, laiust ja asukohta. Tee see kõrgemaks või väiksemaks ja alumisest servast kõrgemale, jaga see kaheks pooleks mõlema pöidla jaoks (Tahvel), nihuta see ühe käe jaoks serva või lase sel vabalt rakenduste kohal hõljuda. Rõhtpaigutuses on klaviatuur madalam ja poolitatud."
 
 #: index
 msgid "Number pad"
@@ -363,9 +363,9 @@ msgstr "Püüa emotsioon lennult."
 
 #: index
 msgid ""
-"Swipe or type a word – like “heart”, “beer” or “sad” – and Swajp offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
+"Swipe or type a word – like “heart”, “beer” or “sad” – and Anax offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
 msgstr ""
-"Kirjuta libistades või toksates sõna – näiteks „heart“, „beer“ või „sad“ – ja Swajp pakub soovitusribal emojit. Töötab ka lühend :), või vali emoji lihtsalt loendist."
+"Kirjuta libistades või toksates sõna – näiteks „heart“, „beer“ või „sad“ – ja Anax pakub soovitusribal emojit. Töötab ka lühend :), või vali emoji lihtsalt loendist."
 
 #: index
 msgid "Two languages at once"
@@ -405,9 +405,9 @@ msgstr "Kuuleb sind. Ei räägi kellelegi."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
+"Hold the Anax key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
 msgstr ""
-"Hoia Swajpi klahvi all ja vali mikrofon – tekst ilmub samal ajal, kui räägid. Kõne muudetakse tekstiks otse sinu telefonis (mudelid Parakeet ja Omnilingual), ilma internetita. Soovi korral saad kasutada hoopis Google'i tuvastust. Tuvastatud sõnu kontrollitakse sõnastiku järgi."
+"Hoia Anaxi klahvi all ja vali mikrofon – tekst ilmub samal ajal, kui räägid. Kõne muudetakse tekstiks otse sinu telefonis (mudelid Parakeet ja Omnilingual), ilma internetita. Soovi korral saad kasutada hoopis Google'i tuvastust. Tuvastatud sõnu kontrollitakse sõnastiku järgi."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -427,9 +427,9 @@ msgstr ""
 
 #: index
 msgid ""
-"Settings, your own words and everything Swajp has learned from your typing go into a single file – load it on your new phone and Swajp types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
+"Settings, your own words and everything Anax has learned from your typing go into a single file – load it on your new phone and Anax types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
 msgstr ""
-"Seaded, sinu oma sõnad ja kõik, mida Swajp on sinu kirjutamisest õppinud, lähevad ühte faili – laadi see uues telefonis ja Swajp kirjutab kohe nagu sinu oma. Fail jääb sinu kätte: midagi ei liigu interneti kaudu ega pilve."
+"Seaded, sinu oma sõnad ja kõik, mida Anax on sinu kirjutamisest õppinud, lähevad ühte faili – laadi see uues telefonis ja Anax kirjutab kohe nagu sinu oma. Fail jääb sinu kätte: midagi ei liigu interneti kaudu ega pilve."
 
 #: index
 msgid "You’re the hunter, never the prey."
@@ -437,9 +437,9 @@ msgstr "Sina oled kütt, mitte kunagi saak."
 
 #: index
 msgid ""
-"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Swajp has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
+"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Anax has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
 msgstr ""
-"<strong class=\"story\">Null jälgimist, maksimaalne privaatsus. </strong>Swajpil pole interneti luba. Mitte miski, mida kirjutad või võrguühenduseta dikteerid, ei saa sinu telefonist lahkuda. Ei mingeid reklaame ega analüütikat. Parooliväljadel ei õpita ega salvestata midagi."
+"<strong class=\"story\">Null jälgimist, maksimaalne privaatsus. </strong>Anaxil pole interneti luba. Mitte miski, mida kirjutad või võrguühenduseta dikteerid, ei saa sinu telefonist lahkuda. Ei mingeid reklaame ega analüütikat. Parooliväljadel ei õpita ega salvestata midagi."
 
 #: index
 msgid "Privacy policy →"
@@ -456,8 +456,8 @@ msgid "is fast smart private and yours"
 msgstr "on kiire nutikas privaatne ja sinu"
 
 #: languages
-msgid "Swajp – language packs"
-msgstr "Swajp – keelepaketid"
+msgid "Anax Keyboard – language packs"
+msgstr "Anax Keyboard – keelepaketid"
 
 #: languages
 msgid ""
@@ -476,8 +476,8 @@ msgstr ""
 "Laadi alla soovitud keele zip-fail. See salvestatakse kausta Allalaadimised."
 
 #: languages
-msgid "Open <b>Swajp → Settings → Languages → More languages (packs)</b>."
-msgstr "Ava <b>Swajp → Seaded → Keeled → Lisakeeled (paketid)</b>."
+msgid "Open <b>Anax → Settings → Languages → More languages (packs)</b>."
+msgstr "Ava <b>Anax → Seaded → Keeled → Lisakeeled (paketid)</b>."
 
 #: languages
 msgid ""
@@ -604,8 +604,8 @@ msgstr ""
 "Häälsisestus: mudel Parakeet toetab enamikku Euroopa keeli, Omnilingual toetab kõiki siin loetletud keeli, sealhulgas ladina keelt."
 
 #: privacy
-msgid "Swajp – Privacy Policy"
-msgstr "Swajp – privaatsuspoliitika"
+msgid "Anax Keyboard – Privacy Policy"
+msgstr "Anax Keyboard – privaatsuspoliitika"
 
 #: privacy
 msgid "Effective 21 November 2026"
@@ -613,9 +613,9 @@ msgstr "Kehtib alates 21.11.2026"
 
 #: privacy
 msgid ""
-"Swajp is an Android keyboard designed so that no data leaves your phone."
+"Anax is an Android keyboard designed so that no data leaves your phone."
 msgstr ""
-"Swajp on Androidi klaviatuur, mis on loodud nii, et ükski andmeosa ei lahku sinu telefonist."
+"Anax on Androidi klaviatuur, mis on loodud nii, et ükski andmeosa ei lahku sinu telefonist."
 
 #: privacy
 msgid "Internet access"
@@ -669,9 +669,9 @@ msgstr ""
 
 #: privacy
 msgid ""
-"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp itself sends nothing."
+"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax itself sends nothing."
 msgstr ""
-"<b>Google'i tuvastus</b> (kui selle valid) kasutab Androidi süsteemset kõnetuvastusteenust; Google töötleb heli oma põhimõtete järgi: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp ise ei saada midagi."
+"<b>Google'i tuvastus</b> (kui selle valid) kasutab Androidi süsteemset kõnetuvastusteenust; Google töötleb heli oma põhimõtete järgi: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax ise ei saada midagi."
 
 #: privacy
 msgid ""
@@ -694,9 +694,8 @@ msgid "Sharing"
 msgstr "Jagamine"
 
 #: privacy
-msgid "Swajp does not sell, share or transfer any data to third parties."
-msgstr ""
-"Swajp ei müü, jaga ega edasta mingeid andmeid kolmandatele osapooltele."
+msgid "Anax does not sell, share or transfer any data to third parties."
+msgstr "Anax ei müü, jaga ega edasta mingeid andmeid kolmandatele osapooltele."
 
 #: privacy
 msgid "Deleting data"
@@ -722,23 +721,23 @@ msgstr "Muudatused ja kontakt"
 
 #: privacy
 msgid ""
-"Changes will be published on this page. Questions: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Changes will be published on this page. Questions: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 msgstr ""
-"Muudatused avaldatakse sellel lehel. Küsimused: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Muudatused avaldatakse sellel lehel. Küsimused: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 
 #: privacy
 msgid "Developer: Aleš Brunner, Czech Republic"
 msgstr "Arendaja: Aleš Brunner, Tšehhi Vabariik"
 
 #: licenses
-msgid "Swajp – licenses and credits"
-msgstr "Swajp – litsentsid ja autorid"
+msgid "Anax Keyboard – licenses and credits"
+msgstr "Anax Keyboard – litsentsid ja autorid"
 
 #: licenses
 msgid "Licenses and credits"
 msgstr "Litsentsid ja autorid"
 
 #: licenses
-msgid "Swajp uses the following data and libraries. Thanks to their authors."
-msgstr "Swajp kasutab järgmisi andmeid ja teeke. Täname nende autoreid."
+msgid "Anax uses the following data and libraries. Thanks to their authors."
+msgstr "Anax kasutab järgmisi andmeid ja teeke. Täname nende autoreid."
 

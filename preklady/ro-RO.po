@@ -1,4 +1,4 @@
-# Překlad webu Swajp – Română.  Translation of the Swajp website – Română.
+# Překlad webu Anax Keyboard – Română.  Translation of the Anax website – Română.
 #
 # msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
 # msgid = English original (a whole paragraph / heading / button), msgstr = translation.
@@ -15,9 +15,9 @@ msgstr ""
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid ""
-"Swajp – swipe keyboard for Android, no internet access, offline dictation."
+"Anax Keyboard – swipe keyboard for Android, no internet access, offline dictation."
 msgstr ""
-"Swajp – tastatură cu glisare pentru Android, fără acces la internet, dictare offline."
+"Anax Keyboard – tastatură cu glisare pentru Android, fără acces la internet, dictare offline."
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid "Light / dark mode"
@@ -49,9 +49,9 @@ msgstr "Iute ca Anax – libelula-împărat.<br>Precisă ca vânătoarea ei."
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Anax and carrying its spirit.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Inspirată de Swype. Născută ca Swajp.</strong> O tastatură pentru Android pe care atingi rapid tastele sau scrii glisând degetul. Ghicește cuvintele din context, învață stilul tău, iar toate datele tale rămân în telefon."
+"<strong class=\"story\">Inspirată de Swype. Născută ca Anax, îi poartă mai departe spiritul.</strong> O tastatură pentru Android pe care atingi rapid tastele sau scrii glisând degetul. Ghicește cuvintele din context, învață stilul tău, iar toate datele tale rămân în telefon."
 
 #: index
 msgid ""
@@ -185,9 +185,9 @@ msgstr "Plutește peste taste ca o libelulă."
 
 #: index
 msgid ""
-"No need to tap letter by letter – one stroke across the letters of a word is enough. Swajp recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
+"No need to tap letter by letter – one stroke across the letters of a word is enough. Anax recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
 msgstr ""
-"Nu trebuie să atingi literă cu literă – ajunge o singură glisare peste literele cuvântului. Swajp recunoaște glisarea chiar dacă nu e perfectă și îți învață stilul, așa că devine tot mai precisă. Cuvintele cu o glisare asemănătoare așteaptă în bara de sugestii – le schimbi cu o atingere. Pentru o majusculă, glisează de la prima literă în sus, deasupra tastaturii, și de acolo direct la următoarea. O glisare de la o literă la bara de spațiu scrie caracterul din colțul ei, de exemplu ? sau !"
+"Nu trebuie să atingi literă cu literă – ajunge o singură glisare peste literele cuvântului. Anax recunoaște glisarea chiar dacă nu e perfectă și îți învață stilul, așa că devine tot mai precisă. Cuvintele cu o glisare asemănătoare așteaptă în bara de sugestii – le schimbi cu o atingere. Pentru o majusculă, glisează de la prima literă în sus, deasupra tastaturii, și de acolo direct la următoarea. O glisare de la o literă la bara de spațiu scrie caracterul din colțul ei, de exemplu ? sau !"
 
 #: index
 msgid "Next word suggestion"
@@ -251,9 +251,9 @@ msgstr "Agilă în aer, agilă în textul tău."
 
 #: index
 msgid ""
-"It flies backwards and forwards too – Enter → space undoes, Swajp → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Swajp key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
+"It flies backwards and forwards too – Enter → space undoes, Anax → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Anax key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
 msgstr ""
-"Zboară și înapoi, și înainte – Enter → spațiu anulează, Swajp → spațiu reface, până la 60 de pași. Copiezi, lipești, decupezi sau selectezi tot glisând de pe tasta Swajp pe C, V, X sau A, iar majusculele le schimbi dintr-un singur gest. Glisează la stânga de pe ⌫ ca să ștergi cuvinte întregi sau în sus pentru rânduri întregi. Atinge de două ori bara de spațiu și glisează ca să muți cursorul precis, ca o libelulă care se așază pe un fir de trestie. Tasta [I] deschide editarea cu săgeți, selecție, Început și Sfârșit."
+"Zboară și înapoi, și înainte – Enter → spațiu anulează, Anax → spațiu reface, până la 60 de pași. Copiezi, lipești, decupezi sau selectezi tot glisând de pe tasta Anax pe C, V, X sau A, iar majusculele le schimbi dintr-un singur gest. Glisează la stânga de pe ⌫ ca să ștergi cuvinte întregi sau în sus pentru rânduri întregi. Atinge de două ori bara de spațiu și glisează ca să muți cursorul precis, ca o libelulă care se așază pe un fir de trestie. Tasta [I] deschide editarea cu săgeți, selecție, Început și Sfârșit."
 
 #: index
 msgid ""
@@ -321,9 +321,9 @@ msgstr "Desfă-ți aripile sau strânge-le, ca să nu încurce."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
+"Hold the Anax key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
 msgstr ""
-"Ține apăsată tasta Swajp și alege Mărime: trage de mânere pentru a schimba înălțimea, lățimea și poziția. Fă-o mai înaltă sau mai mică și ridicată de la marginea de jos, împarte-o în două jumătăți pentru ambele degete mari (Tabletă), mut-o la margine pentru o singură mână sau las-o să plutească liber deasupra aplicațiilor. În modul peisaj, tastatura este mai joasă și împărțită."
+"Ține apăsată tasta Anax și alege Mărime: trage de mânere pentru a schimba înălțimea, lățimea și poziția. Fă-o mai înaltă sau mai mică și ridicată de la marginea de jos, împarte-o în două jumătăți pentru ambele degete mari (Tabletă), mut-o la margine pentru o singură mână sau las-o să plutească liber deasupra aplicațiilor. În modul peisaj, tastatura este mai joasă și împărțită."
 
 #: index
 msgid "Number pad"
@@ -363,9 +363,9 @@ msgstr "Prinde emoția din zbor."
 
 #: index
 msgid ""
-"Swipe or type a word – like “heart”, “beer” or “sad” – and Swajp offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
+"Swipe or type a word – like “heart”, “beer” or “sad” – and Anax offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
 msgstr ""
-"Glisează sau scrie un cuvânt – de exemplu „inimă”, „bere” sau „trist” – și Swajp îți oferă emoji-ul în bara de sugestii. Merge și scurtătura :) sau îl alegi pur și simplu din listă."
+"Glisează sau scrie un cuvânt – de exemplu „inimă”, „bere” sau „trist” – și Anax îți oferă emoji-ul în bara de sugestii. Merge și scurtătura :) sau îl alegi pur și simplu din listă."
 
 #: index
 msgid "Two languages at once"
@@ -405,9 +405,9 @@ msgstr "Te aude. Nu spune nimănui."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
+"Hold the Anax key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
 msgstr ""
-"Ține apăsată tasta Swajp și alege microfonul – textul apare pe măsură ce vorbești. Vorbirea devine text direct în telefon (modelele Parakeet și Omnilingual), fără internet. Dacă vrei, poți folosi în schimb recunoașterea Google. Cuvintele recunoscute sunt verificate cu dicționarul."
+"Ține apăsată tasta Anax și alege microfonul – textul apare pe măsură ce vorbești. Vorbirea devine text direct în telefon (modelele Parakeet și Omnilingual), fără internet. Dacă vrei, poți folosi în schimb recunoașterea Google. Cuvintele recunoscute sunt verificate cu dicționarul."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -427,9 +427,9 @@ msgstr ""
 
 #: index
 msgid ""
-"Settings, your own words and everything Swajp has learned from your typing go into a single file – load it on your new phone and Swajp types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
+"Settings, your own words and everything Anax has learned from your typing go into a single file – load it on your new phone and Anax types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
 msgstr ""
-"Setările, cuvintele tale și tot ce a învățat Swajp din felul în care scrii intră într-un singur fișier – îl încarci pe noul telefon și Swajp scrie imediat ca al tău. Fișierul rămâne la tine: nimic nu trece prin internet sau în cloud."
+"Setările, cuvintele tale și tot ce a învățat Anax din felul în care scrii intră într-un singur fișier – îl încarci pe noul telefon și Anax scrie imediat ca al tău. Fișierul rămâne la tine: nimic nu trece prin internet sau în cloud."
 
 #: index
 msgid "You’re the hunter, never the prey."
@@ -437,9 +437,9 @@ msgstr "Tu ești vânătorul, niciodată prada."
 
 #: index
 msgid ""
-"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Swajp has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
+"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Anax has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
 msgstr ""
-"<strong class=\"story\">Zero urmărire, confidențialitate maximă. </strong>Swajp nu are permisiunea de acces la internet. Nimic din ce scrii sau dictezi offline nu poate părăsi telefonul. Fără reclame, fără analize. În câmpurile de parolă nu se învață și nu se salvează nimic."
+"<strong class=\"story\">Zero urmărire, confidențialitate maximă. </strong>Anax nu are permisiunea de acces la internet. Nimic din ce scrii sau dictezi offline nu poate părăsi telefonul. Fără reclame, fără analize. În câmpurile de parolă nu se învață și nu se salvează nimic."
 
 #: index
 msgid "Privacy policy →"
@@ -456,8 +456,8 @@ msgid "is fast smart private and yours"
 msgstr "e rapidă isteață privată și a ta"
 
 #: languages
-msgid "Swajp – language packs"
-msgstr "Swajp – pachete de limbă"
+msgid "Anax Keyboard – language packs"
+msgstr "Anax Keyboard – pachete de limbă"
 
 #: languages
 msgid ""
@@ -475,8 +475,8 @@ msgid ""
 msgstr "Descarcă zip-ul limbii dorite. Se salvează în folderul Descărcări."
 
 #: languages
-msgid "Open <b>Swajp → Settings → Languages → More languages (packs)</b>."
-msgstr "Deschide <b>Swajp → Setări → Limbi → Mai multe limbi (pachete)</b>."
+msgid "Open <b>Anax → Settings → Languages → More languages (packs)</b>."
+msgstr "Deschide <b>Anax → Setări → Limbi → Mai multe limbi (pachete)</b>."
 
 #: languages
 msgid ""
@@ -603,8 +603,8 @@ msgstr ""
 "Introducere vocală: modelul Parakeet suportă majoritatea limbilor europene, Omnilingual suportă toate limbile de aici, inclusiv latina."
 
 #: privacy
-msgid "Swajp – Privacy Policy"
-msgstr "Swajp – Politica de confidențialitate"
+msgid "Anax Keyboard – Privacy Policy"
+msgstr "Anax Keyboard – Politica de confidențialitate"
 
 #: privacy
 msgid "Effective 21 November 2026"
@@ -612,9 +612,9 @@ msgstr "În vigoare din 21 noiembrie 2026"
 
 #: privacy
 msgid ""
-"Swajp is an Android keyboard designed so that no data leaves your phone."
+"Anax is an Android keyboard designed so that no data leaves your phone."
 msgstr ""
-"Swajp este o tastatură pentru Android concepută astfel încât nicio dată să nu părăsească telefonul."
+"Anax este o tastatură pentru Android concepută astfel încât nicio dată să nu părăsească telefonul."
 
 #: privacy
 msgid "Internet access"
@@ -668,9 +668,9 @@ msgstr ""
 
 #: privacy
 msgid ""
-"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp itself sends nothing."
+"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax itself sends nothing."
 msgstr ""
-"<b>Recunoașterea Google</b> (dacă o alegi) folosește serviciul de recunoaștere vocală al sistemului Android; Google procesează înregistrarea conform propriei politici: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp însuși nu trimite nimic."
+"<b>Recunoașterea Google</b> (dacă o alegi) folosește serviciul de recunoaștere vocală al sistemului Android; Google procesează înregistrarea conform propriei politici: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax însuși nu trimite nimic."
 
 #: privacy
 msgid ""
@@ -693,8 +693,8 @@ msgid "Sharing"
 msgstr "Partajare"
 
 #: privacy
-msgid "Swajp does not sell, share or transfer any data to third parties."
-msgstr "Swajp nu vinde, nu partajează și nu transferă date către terți."
+msgid "Anax does not sell, share or transfer any data to third parties."
+msgstr "Anax nu vinde, nu partajează și nu transferă date către terți."
 
 #: privacy
 msgid "Deleting data"
@@ -720,24 +720,23 @@ msgstr "Modificări și contact"
 
 #: privacy
 msgid ""
-"Changes will be published on this page. Questions: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Changes will be published on this page. Questions: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 msgstr ""
-"Modificările vor fi publicate pe această pagină. Întrebări: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Modificările vor fi publicate pe această pagină. Întrebări: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 
 #: privacy
 msgid "Developer: Aleš Brunner, Czech Republic"
 msgstr "Dezvoltator: Aleš Brunner, Republica Cehă"
 
 #: licenses
-msgid "Swajp – licenses and credits"
-msgstr "Swajp – licențe și mulțumiri"
+msgid "Anax Keyboard – licenses and credits"
+msgstr "Anax Keyboard – licențe și mulțumiri"
 
 #: licenses
 msgid "Licenses and credits"
 msgstr "Licențe și mulțumiri"
 
 #: licenses
-msgid "Swajp uses the following data and libraries. Thanks to their authors."
-msgstr ""
-"Swajp folosește următoarele date și biblioteci. Mulțumim autorilor lor."
+msgid "Anax uses the following data and libraries. Thanks to their authors."
+msgstr "Anax folosește următoarele date și biblioteci. Mulțumim autorilor lor."
 

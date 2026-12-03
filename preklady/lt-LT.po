@@ -1,4 +1,4 @@
-# Překlad webu Swajp – Lietuvių.  Translation of the Swajp website – Lietuvių.
+# Překlad webu Anax Keyboard – Lietuvių.  Translation of the Anax website – Lietuvių.
 #
 # msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
 # msgid = English original (a whole paragraph / heading / button), msgstr = translation.
@@ -15,9 +15,9 @@ msgstr ""
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid ""
-"Swajp – swipe keyboard for Android, no internet access, offline dictation."
+"Anax Keyboard – swipe keyboard for Android, no internet access, offline dictation."
 msgstr ""
-"Swajp – braukiamoji klaviatūra Android įrenginiams, be prieigos prie interneto, diktavimas neprisijungus."
+"Anax Keyboard – braukiamoji klaviatūra Android įrenginiams, be prieigos prie interneto, diktavimas neprisijungus."
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid "Light / dark mode"
@@ -50,9 +50,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Anax and carrying its spirit.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Įkvėpta Swype. Gimusi kaip Swajp.</strong> Android klaviatūra, kuria rašote greitai bakstelėdami arba tiesiog braukdami pirštu. Žodžius spėja pagal kontekstą, mokosi jūsų stiliaus, o visi jūsų duomenys lieka telefone."
+"<strong class=\"story\">Įkvėpta Swype. Gimusi kaip Anax ir nešanti jo dvasią.</strong> Android klaviatūra, kuria rašote greitai bakstelėdami arba tiesiog braukdami pirštu. Žodžius spėja pagal kontekstą, mokosi jūsų stiliaus, o visi jūsų duomenys lieka telefone."
 
 #: index
 msgid ""
@@ -186,9 +186,9 @@ msgstr "Sklandykite klavišais kaip laumžirgis."
 
 #: index
 msgid ""
-"No need to tap letter by letter – one stroke across the letters of a word is enough. Swajp recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
+"No need to tap letter by letter – one stroke across the letters of a word is enough. Anax recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
 msgstr ""
-"Nereikia spausti raidės po raidės – užtenka vieno brūkšnio per žodžio raides. Swajp atpažįsta braukimą net tada, kai jis nėra tobulas, ir mokosi jūsų stiliaus, todėl veikia vis tiksliau. Žodžiai su panašiu braukimu laukia pasiūlymų juostoje – vienu bakstelėjimu juos sukeisite. Didžiąją raidę parašysite braukdami nuo pirmosios raidės aukštyn virš klaviatūros ir iškart toliau į kitą raidę. Braukimas nuo raidės į tarpo klavišą įrašo ženklą iš raidės kampo, pavyzdžiui, ? arba !"
+"Nereikia spausti raidės po raidės – užtenka vieno brūkšnio per žodžio raides. Anax atpažįsta braukimą net tada, kai jis nėra tobulas, ir mokosi jūsų stiliaus, todėl veikia vis tiksliau. Žodžiai su panašiu braukimu laukia pasiūlymų juostoje – vienu bakstelėjimu juos sukeisite. Didžiąją raidę parašysite braukdami nuo pirmosios raidės aukštyn virš klaviatūros ir iškart toliau į kitą raidę. Braukimas nuo raidės į tarpo klavišą įrašo ženklą iš raidės kampo, pavyzdžiui, ? arba !"
 
 #: index
 msgid "Next word suggestion"
@@ -252,9 +252,9 @@ msgstr "Vikri ore, vikri jūsų tekste."
 
 #: index
 msgid ""
-"It flies backwards and forwards too – Enter → space undoes, Swajp → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Swajp key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
+"It flies backwards and forwards too – Enter → space undoes, Anax → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Anax key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
 msgstr ""
-"Ji skraido ir atgal, ir pirmyn – Enter → tarpas anuliuoja, Swajp → tarpas grąžina, iki 60 žingsnių. Kopijuokite, įklijuokite, iškirpkite arba pažymėkite viską braukdami nuo Swajp klavišo į C, V, X arba A, o raidžių dydį keiskite vienu gestu. Braukite nuo ⌫ į kairę, kad ištrintumėte ištisus žodžius, arba aukštyn – ištisas eilutes. Dukart bakstelėkite tarpo klavišą ir braukite – žymeklis pajudės taip tiksliai, kaip laumžirgis nusileidžia ant nendrės. Klavišas [I] atveria redagavimą su rodyklėmis, žymėjimu, Pradžia ir Pabaiga."
+"Ji skraido ir atgal, ir pirmyn – Enter → tarpas anuliuoja, Anax → tarpas grąžina, iki 60 žingsnių. Kopijuokite, įklijuokite, iškirpkite arba pažymėkite viską braukdami nuo Anax klavišo į C, V, X arba A, o raidžių dydį keiskite vienu gestu. Braukite nuo ⌫ į kairę, kad ištrintumėte ištisus žodžius, arba aukštyn – ištisas eilutes. Dukart bakstelėkite tarpo klavišą ir braukite – žymeklis pajudės taip tiksliai, kaip laumžirgis nusileidžia ant nendrės. Klavišas [I] atveria redagavimą su rodyklėmis, žymėjimu, Pradžia ir Pabaiga."
 
 #: index
 msgid ""
@@ -322,9 +322,9 @@ msgstr "Išskleiskite sparnus arba suglauskite juos, kad netrukdytų."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
+"Hold the Anax key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
 msgstr ""
-"Palaikykite Swajp klavišą ir pasirinkite Dydis: tempdami rankenėles keičiate aukštį, plotį ir padėtį. Padarykite ją aukštesnę arba mažesnę ir pakeltą nuo apatinio krašto, padalykite į dvi puses abiem nykščiams (Planšetė), perkelkite prie krašto vienai rankai arba leiskite jai laisvai plaukioti virš programų. Gulsčiai klaviatūra yra žemesnė ir padalyta."
+"Palaikykite Anax klavišą ir pasirinkite Dydis: tempdami rankenėles keičiate aukštį, plotį ir padėtį. Padarykite ją aukštesnę arba mažesnę ir pakeltą nuo apatinio krašto, padalykite į dvi puses abiem nykščiams (Planšetė), perkelkite prie krašto vienai rankai arba leiskite jai laisvai plaukioti virš programų. Gulsčiai klaviatūra yra žemesnė ir padalyta."
 
 #: index
 msgid "Number pad"
@@ -364,9 +364,9 @@ msgstr "Pagaukite emociją skrydžio metu."
 
 #: index
 msgid ""
-"Swipe or type a word – like “heart”, “beer” or “sad” – and Swajp offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
+"Swipe or type a word – like “heart”, “beer” or “sad” – and Anax offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
 msgstr ""
-"Perbraukite ar parašykite žodį – pavyzdžiui, „širdis“, „alus“ ar „liūdnas“ – ir Swajp pasiūlys jaustuką pasiūlymų juostoje. Veikia ir santrumpa :), arba tiesiog išsirinkite iš sąrašo."
+"Perbraukite ar parašykite žodį – pavyzdžiui, „širdis“, „alus“ ar „liūdnas“ – ir Anax pasiūlys jaustuką pasiūlymų juostoje. Veikia ir santrumpa :), arba tiesiog išsirinkite iš sąrašo."
 
 #: index
 msgid "Two languages at once"
@@ -406,9 +406,9 @@ msgstr "Girdi jus. Niekam nepasakoja."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
+"Hold the Anax key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
 msgstr ""
-"Palaikykite Swajp klavišą ir pasirinkite mikrofoną – tekstas atsiranda jums kalbant. Kalba paverčiama tekstu tiesiog jūsų telefone (modeliai Parakeet ir Omnilingual), be interneto. Jei norite, vietoj to galite naudoti Google atpažinimą. Atpažinti žodžiai tikrinami pagal žodyną."
+"Palaikykite Anax klavišą ir pasirinkite mikrofoną – tekstas atsiranda jums kalbant. Kalba paverčiama tekstu tiesiog jūsų telefone (modeliai Parakeet ir Omnilingual), be interneto. Jei norite, vietoj to galite naudoti Google atpažinimą. Atpažinti žodžiai tikrinami pagal žodyną."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -428,9 +428,9 @@ msgstr ""
 
 #: index
 msgid ""
-"Settings, your own words and everything Swajp has learned from your typing go into a single file – load it on your new phone and Swajp types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
+"Settings, your own words and everything Anax has learned from your typing go into a single file – load it on your new phone and Anax types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
 msgstr ""
-"Nustatymai, jūsų žodžiai ir viskas, ką Swajp išmoko iš jūsų rašymo, sutelpa į vieną failą – įkelkite jį naujame telefone, ir Swajp iškart rašys kaip jūsiškė. Failas lieka pas jus: niekas nekeliauja internetu ar į debesį."
+"Nustatymai, jūsų žodžiai ir viskas, ką Anax išmoko iš jūsų rašymo, sutelpa į vieną failą – įkelkite jį naujame telefone, ir Anax iškart rašys kaip jūsiškė. Failas lieka pas jus: niekas nekeliauja internetu ar į debesį."
 
 #: index
 msgid "You’re the hunter, never the prey."
@@ -438,9 +438,9 @@ msgstr "Jūs – medžiotojas, niekada ne grobis."
 
 #: index
 msgid ""
-"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Swajp has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
+"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Anax has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
 msgstr ""
-"<strong class=\"story\">Jokio sekimo, maksimalus privatumas. </strong>Swajp neturi leidimo naudotis internetu. Niekas, ką parašote ar padiktuojate neprisijungę, negali palikti jūsų telefono. Jokių reklamų, jokios analitikos. Slaptažodžių laukuose nieko neišmokstama ir neišsaugoma."
+"<strong class=\"story\">Jokio sekimo, maksimalus privatumas. </strong>Anax neturi leidimo naudotis internetu. Niekas, ką parašote ar padiktuojate neprisijungę, negali palikti jūsų telefono. Jokių reklamų, jokios analitikos. Slaptažodžių laukuose nieko neišmokstama ir neišsaugoma."
 
 #: index
 msgid "Privacy policy →"
@@ -457,8 +457,8 @@ msgid "is fast smart private and yours"
 msgstr "yra greita protinga privati ir tavo"
 
 #: languages
-msgid "Swajp – language packs"
-msgstr "Swajp – kalbų paketai"
+msgid "Anax Keyboard – language packs"
+msgstr "Anax Keyboard – kalbų paketai"
 
 #: languages
 msgid ""
@@ -477,9 +477,9 @@ msgstr ""
 "Atsisiųsk norimos kalbos zip failą. Jis išsaugomas aplanke „Atsisiuntimai“."
 
 #: languages
-msgid "Open <b>Swajp → Settings → Languages → More languages (packs)</b>."
+msgid "Open <b>Anax → Settings → Languages → More languages (packs)</b>."
 msgstr ""
-"Atidarykite <b>Swajp → Nustatymai → Kalbos → Daugiau kalbų (paketai)</b>."
+"Atidarykite <b>Anax → Nustatymai → Kalbos → Daugiau kalbų (paketai)</b>."
 
 #: languages
 msgid ""
@@ -606,8 +606,8 @@ msgstr ""
 "Balso įvestis: modelis Parakeet palaiko daugumą Europos kalbų, Omnilingual – visas čia išvardytas kalbas, įskaitant lotynų."
 
 #: privacy
-msgid "Swajp – Privacy Policy"
-msgstr "Swajp – privatumo politika"
+msgid "Anax Keyboard – Privacy Policy"
+msgstr "Anax Keyboard – privatumo politika"
 
 #: privacy
 msgid "Effective 21 November 2026"
@@ -615,9 +615,9 @@ msgstr "Galioja nuo 2026 m. lapkričio 21 d."
 
 #: privacy
 msgid ""
-"Swajp is an Android keyboard designed so that no data leaves your phone."
+"Anax is an Android keyboard designed so that no data leaves your phone."
 msgstr ""
-"Swajp – tai Android klaviatūra, sukurta taip, kad jokie duomenys nepaliktų jūsų telefono."
+"Anax Keyboard – tai Android klaviatūra, sukurta taip, kad jokie duomenys nepaliktų jūsų telefono."
 
 #: privacy
 msgid "Internet access"
@@ -671,9 +671,9 @@ msgstr ""
 
 #: privacy
 msgid ""
-"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp itself sends nothing."
+"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax itself sends nothing."
 msgstr ""
-"<b>Google atpažinimas</b> (jei jį pasirenkate) naudoja Android sistemos kalbos atpažinimo paslaugą; Google įrašą apdoroja pagal savo politiką: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Pati Swajp nieko nesiunčia."
+"<b>Google atpažinimas</b> (jei jį pasirenkate) naudoja Android sistemos kalbos atpažinimo paslaugą; Google įrašą apdoroja pagal savo politiką: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Pati Anax nieko nesiunčia."
 
 #: privacy
 msgid ""
@@ -696,9 +696,9 @@ msgid "Sharing"
 msgstr "Dalijimasis"
 
 #: privacy
-msgid "Swajp does not sell, share or transfer any data to third parties."
+msgid "Anax does not sell, share or transfer any data to third parties."
 msgstr ""
-"Swajp neparduoda, nesidalija ir neperduoda jokių duomenų trečiosioms šalims."
+"Anax neparduoda, nesidalija ir neperduoda jokių duomenų trečiosioms šalims."
 
 #: privacy
 msgid "Deleting data"
@@ -724,23 +724,23 @@ msgstr "Pakeitimai ir kontaktai"
 
 #: privacy
 msgid ""
-"Changes will be published on this page. Questions: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Changes will be published on this page. Questions: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 msgstr ""
-"Pakeitimai bus skelbiami šiame puslapyje. Klausimai: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Pakeitimai bus skelbiami šiame puslapyje. Klausimai: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 
 #: privacy
 msgid "Developer: Aleš Brunner, Czech Republic"
 msgstr "Kūrėjas: Aleš Brunner, Čekija"
 
 #: licenses
-msgid "Swajp – licenses and credits"
-msgstr "Swajp – licencijos ir padėkos"
+msgid "Anax Keyboard – licenses and credits"
+msgstr "Anax Keyboard – licencijos ir padėkos"
 
 #: licenses
 msgid "Licenses and credits"
 msgstr "Licencijos ir padėkos"
 
 #: licenses
-msgid "Swajp uses the following data and libraries. Thanks to their authors."
-msgstr "Swajp naudoja šiuos duomenis ir bibliotekas. Dėkojame jų autoriams."
+msgid "Anax uses the following data and libraries. Thanks to their authors."
+msgstr "Anax naudoja šiuos duomenis ir bibliotekas. Dėkojame jų autoriams."
 

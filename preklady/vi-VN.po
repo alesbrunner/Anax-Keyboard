@@ -1,4 +1,4 @@
-# Překlad webu Swajp – Tiếng Việt.  Translation of the Swajp website – Tiếng Việt.
+# Překlad webu Anax Keyboard – Tiếng Việt.  Translation of the Anax website – Tiếng Việt.
 #
 # msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
 # msgid = English original (a whole paragraph / heading / button), msgstr = translation.
@@ -15,9 +15,9 @@ msgstr ""
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid ""
-"Swajp – swipe keyboard for Android, no internet access, offline dictation."
+"Anax Keyboard – swipe keyboard for Android, no internet access, offline dictation."
 msgstr ""
-"Swajp – bàn phím gõ bằng cách vuốt cho Android, không truy cập Internet, đọc chính tả ngoại tuyến."
+"Anax Keyboard – bàn phím gõ bằng cách vuốt cho Android, không truy cập Internet, đọc chính tả ngoại tuyến."
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid "Light / dark mode"
@@ -50,9 +50,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Anax and carrying its spirit.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Cảm hứng từ Swype. Ra đời với tên Swajp.</strong> Bàn phím Android cho phép bạn chạm gõ thật nhanh hoặc gõ chỉ bằng một nét lướt ngón tay. Swajp đoán từ theo ngữ cảnh, học phong cách của bạn, và mọi dữ liệu của bạn đều nằm trong điện thoại."
+"<strong class=\"story\">Cảm hứng từ Swype. Ra đời với tên Anax, mang theo tinh thần ấy.</strong> Bàn phím Android cho phép bạn chạm gõ thật nhanh hoặc gõ chỉ bằng một nét lướt ngón tay. Anax đoán từ theo ngữ cảnh, học phong cách của bạn, và mọi dữ liệu của bạn đều nằm trong điện thoại."
 
 #: index
 msgid ""
@@ -186,9 +186,9 @@ msgstr "Lướt trên phím nhẹ như cánh chuồn chuồn."
 
 #: index
 msgid ""
-"No need to tap letter by letter – one stroke across the letters of a word is enough. Swajp recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
+"No need to tap letter by letter – one stroke across the letters of a word is enough. Anax recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
 msgstr ""
-"Không cần chạm từng chữ cái – chỉ một nét vuốt qua các chữ cái của từ là đủ. Swajp nhận ra nét vuốt ngay cả khi chưa hoàn hảo và học phong cách của bạn để ngày càng chính xác hơn. Các từ có nét vuốt tương tự chờ sẵn trên thanh gợi ý – chạm một lần để đổi. Để viết hoa, vuốt từ chữ cái đầu tiên lên phía trên bàn phím rồi đi thẳng sang chữ tiếp theo. Vuốt từ một chữ cái tới phím cách sẽ gõ ký tự ở góc của phím đó, chẳng hạn ? hoặc !"
+"Không cần chạm từng chữ cái – chỉ một nét vuốt qua các chữ cái của từ là đủ. Anax nhận ra nét vuốt ngay cả khi chưa hoàn hảo và học phong cách của bạn để ngày càng chính xác hơn. Các từ có nét vuốt tương tự chờ sẵn trên thanh gợi ý – chạm một lần để đổi. Để viết hoa, vuốt từ chữ cái đầu tiên lên phía trên bàn phím rồi đi thẳng sang chữ tiếp theo. Vuốt từ một chữ cái tới phím cách sẽ gõ ký tự ở góc của phím đó, chẳng hạn ? hoặc !"
 
 #: index
 msgid "Next word suggestion"
@@ -252,9 +252,9 @@ msgstr "Nhanh nhẹn trên không, nhanh nhẹn trong văn bản của bạn."
 
 #: index
 msgid ""
-"It flies backwards and forwards too – Enter → space undoes, Swajp → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Swajp key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
+"It flies backwards and forwards too – Enter → space undoes, Anax → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Anax key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
 msgstr ""
-"Nó còn bay lùi và bay tới – Enter → phím cách để hoàn tác, Swajp → phím cách để làm lại, tối đa 60 bước. Sao chép, dán, cắt hoặc chọn tất cả bằng một nét vuốt từ phím Swajp tới C, V, X hoặc A, và đổi chữ hoa/thường chỉ với một cử chỉ. Vuốt sang trái từ ⌫ để xóa cả từ, hoặc lên trên để xóa cả dòng. Chạm hai lần vào phím cách rồi trượt để di chuyển con trỏ chính xác như chuồn chuồn đậu trên ngọn lau. Phím [I] mở chế độ chỉnh sửa với các phím mũi tên, chọn, Đầu và Cuối."
+"Nó còn bay lùi và bay tới – Enter → phím cách để hoàn tác, Anax → phím cách để làm lại, tối đa 60 bước. Sao chép, dán, cắt hoặc chọn tất cả bằng một nét vuốt từ phím Anax tới C, V, X hoặc A, và đổi chữ hoa/thường chỉ với một cử chỉ. Vuốt sang trái từ ⌫ để xóa cả từ, hoặc lên trên để xóa cả dòng. Chạm hai lần vào phím cách rồi trượt để di chuyển con trỏ chính xác như chuồn chuồn đậu trên ngọn lau. Phím [I] mở chế độ chỉnh sửa với các phím mũi tên, chọn, Đầu và Cuối."
 
 #: index
 msgid ""
@@ -322,9 +322,9 @@ msgstr "Dang rộng đôi cánh, hoặc khép lại cho gọn."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
+"Hold the Anax key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
 msgstr ""
-"Nhấn giữ phím Swajp và chọn Kích thước: kéo các tay nắm để đổi chiều cao, chiều rộng và vị trí. Làm bàn phím cao hơn, hoặc nhỏ hơn và nâng lên khỏi cạnh dưới, tách đôi cho cả hai ngón cái (Máy tính bảng), dời sát cạnh để dùng một tay, hoặc để nó nổi tự do phía trên các ứng dụng. Khi xoay ngang, bàn phím thấp hơn và được tách đôi."
+"Nhấn giữ phím Anax và chọn Kích thước: kéo các tay nắm để đổi chiều cao, chiều rộng và vị trí. Làm bàn phím cao hơn, hoặc nhỏ hơn và nâng lên khỏi cạnh dưới, tách đôi cho cả hai ngón cái (Máy tính bảng), dời sát cạnh để dùng một tay, hoặc để nó nổi tự do phía trên các ứng dụng. Khi xoay ngang, bàn phím thấp hơn và được tách đôi."
 
 #: index
 msgid "Number pad"
@@ -364,9 +364,9 @@ msgstr "Bắt lấy cảm xúc ngay giữa không trung."
 
 #: index
 msgid ""
-"Swipe or type a word – like “heart”, “beer” or “sad” – and Swajp offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
+"Swipe or type a word – like “heart”, “beer” or “sad” – and Anax offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
 msgstr ""
-"Vuốt hoặc gõ một từ – như “heart”, “beer” hay “sad” – và Swajp sẽ đề xuất emoji ngay trên thanh gợi ý. Ký hiệu tắt :) cũng dùng được, hoặc bạn chỉ cần chọn từ danh sách."
+"Vuốt hoặc gõ một từ – như “heart”, “beer” hay “sad” – và Anax sẽ đề xuất emoji ngay trên thanh gợi ý. Ký hiệu tắt :) cũng dùng được, hoặc bạn chỉ cần chọn từ danh sách."
 
 #: index
 msgid "Two languages at once"
@@ -406,9 +406,9 @@ msgstr "Nghe bạn nói. Không kể với ai."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
+"Hold the Anax key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
 msgstr ""
-"Nhấn giữ phím Swajp và chọn micrô – văn bản hiện ra ngay khi bạn nói. Giọng nói được chuyển thành văn bản ngay trên điện thoại (mô hình Parakeet và Omnilingual), không cần Internet. Nếu muốn, bạn cũng có thể dùng tính năng nhận dạng của Google. Các từ nhận dạng được sẽ được đối chiếu với từ điển."
+"Nhấn giữ phím Anax và chọn micrô – văn bản hiện ra ngay khi bạn nói. Giọng nói được chuyển thành văn bản ngay trên điện thoại (mô hình Parakeet và Omnilingual), không cần Internet. Nếu muốn, bạn cũng có thể dùng tính năng nhận dạng của Google. Các từ nhận dạng được sẽ được đối chiếu với từ điển."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -428,9 +428,9 @@ msgstr ""
 
 #: index
 msgid ""
-"Settings, your own words and everything Swajp has learned from your typing go into a single file – load it on your new phone and Swajp types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
+"Settings, your own words and everything Anax has learned from your typing go into a single file – load it on your new phone and Anax types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
 msgstr ""
-"Cài đặt, từ riêng của bạn và mọi thứ Swajp đã học từ cách bạn gõ được lưu vào một tệp duy nhất – nạp tệp đó trên điện thoại mới và Swajp sẽ gõ như của bạn ngay lập tức. Tệp nằm trong tay bạn: không có gì đi qua Internet hay lên đám mây."
+"Cài đặt, từ riêng của bạn và mọi thứ Anax đã học từ cách bạn gõ được lưu vào một tệp duy nhất – nạp tệp đó trên điện thoại mới và Anax sẽ gõ như của bạn ngay lập tức. Tệp nằm trong tay bạn: không có gì đi qua Internet hay lên đám mây."
 
 #: index
 msgid "You’re the hunter, never the prey."
@@ -438,9 +438,9 @@ msgstr "Bạn là thợ săn, không bao giờ là con mồi."
 
 #: index
 msgid ""
-"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Swajp has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
+"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Anax has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
 msgstr ""
-"<strong class=\"story\">Không theo dõi, quyền riêng tư tối đa. </strong>Swajp không có quyền truy cập Internet. Không gì bạn gõ hoặc đọc chính tả ngoại tuyến có thể rời khỏi điện thoại. Không quảng cáo, không phân tích dữ liệu. Không có gì được học hoặc lưu trong ô mật khẩu."
+"<strong class=\"story\">Không theo dõi, quyền riêng tư tối đa. </strong>Anax không có quyền truy cập Internet. Không gì bạn gõ hoặc đọc chính tả ngoại tuyến có thể rời khỏi điện thoại. Không quảng cáo, không phân tích dữ liệu. Không có gì được học hoặc lưu trong ô mật khẩu."
 
 #: index
 msgid "Privacy policy →"
@@ -457,8 +457,8 @@ msgid "is fast smart private and yours"
 msgstr "nhanh thông minh riêng tư và của bạn"
 
 #: languages
-msgid "Swajp – language packs"
-msgstr "Swajp – gói ngôn ngữ"
+msgid "Anax Keyboard – language packs"
+msgstr "Anax Keyboard – gói ngôn ngữ"
 
 #: languages
 msgid ""
@@ -477,8 +477,8 @@ msgstr ""
 "Tải tệp zip của ngôn ngữ bạn muốn. Tệp sẽ được lưu vào thư mục Tải xuống."
 
 #: languages
-msgid "Open <b>Swajp → Settings → Languages → More languages (packs)</b>."
-msgstr "Mở <b>Swajp → Cài đặt → Ngôn ngữ → Ngôn ngữ khác (gói)</b>."
+msgid "Open <b>Anax → Settings → Languages → More languages (packs)</b>."
+msgstr "Mở <b>Anax → Cài đặt → Ngôn ngữ → Ngôn ngữ khác (gói)</b>."
 
 #: languages
 msgid ""
@@ -604,8 +604,8 @@ msgstr ""
 "Nhập bằng giọng nói: mô hình Parakeet hỗ trợ hầu hết các ngôn ngữ châu Âu, Omnilingual hỗ trợ mọi ngôn ngữ trong danh sách này, kể cả tiếng Latinh."
 
 #: privacy
-msgid "Swajp – Privacy Policy"
-msgstr "Swajp – Chính sách quyền riêng tư"
+msgid "Anax Keyboard – Privacy Policy"
+msgstr "Anax Keyboard – Chính sách quyền riêng tư"
 
 #: privacy
 msgid "Effective 21 November 2026"
@@ -613,9 +613,9 @@ msgstr "Có hiệu lực từ ngày 21 tháng 11 năm 2026"
 
 #: privacy
 msgid ""
-"Swajp is an Android keyboard designed so that no data leaves your phone."
+"Anax is an Android keyboard designed so that no data leaves your phone."
 msgstr ""
-"Swajp là bàn phím Android được thiết kế để không có dữ liệu nào rời khỏi điện thoại của bạn."
+"Anax là bàn phím Android được thiết kế để không có dữ liệu nào rời khỏi điện thoại của bạn."
 
 #: privacy
 msgid "Internet access"
@@ -669,9 +669,9 @@ msgstr ""
 
 #: privacy
 msgid ""
-"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp itself sends nothing."
+"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax itself sends nothing."
 msgstr ""
-"<b>Nhận dạng của Google</b> (nếu bạn chọn) sử dụng dịch vụ nhận dạng giọng nói của hệ thống Android; Google xử lý âm thanh theo chính sách riêng của Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Bản thân Swajp không gửi gì cả."
+"<b>Nhận dạng của Google</b> (nếu bạn chọn) sử dụng dịch vụ nhận dạng giọng nói của hệ thống Android; Google xử lý âm thanh theo chính sách riêng của Google: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Bản thân Anax không gửi gì cả."
 
 #: privacy
 msgid ""
@@ -694,9 +694,9 @@ msgid "Sharing"
 msgstr "Chia sẻ dữ liệu"
 
 #: privacy
-msgid "Swajp does not sell, share or transfer any data to third parties."
+msgid "Anax does not sell, share or transfer any data to third parties."
 msgstr ""
-"Swajp không bán, chia sẻ hay chuyển giao bất kỳ dữ liệu nào cho bên thứ ba."
+"Anax không bán, chia sẻ hay chuyển giao bất kỳ dữ liệu nào cho bên thứ ba."
 
 #: privacy
 msgid "Deleting data"
@@ -722,23 +722,23 @@ msgstr "Thay đổi và liên hệ"
 
 #: privacy
 msgid ""
-"Changes will be published on this page. Questions: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Changes will be published on this page. Questions: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 msgstr ""
-"Các thay đổi sẽ được công bố trên trang này. Câu hỏi: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Các thay đổi sẽ được công bố trên trang này. Câu hỏi: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 
 #: privacy
 msgid "Developer: Aleš Brunner, Czech Republic"
 msgstr "Nhà phát triển: Aleš Brunner, Cộng hòa Séc"
 
 #: licenses
-msgid "Swajp – licenses and credits"
-msgstr "Swajp – giấy phép và tác giả"
+msgid "Anax Keyboard – licenses and credits"
+msgstr "Anax Keyboard – giấy phép và tác giả"
 
 #: licenses
 msgid "Licenses and credits"
 msgstr "Giấy phép và tác giả"
 
 #: licenses
-msgid "Swajp uses the following data and libraries. Thanks to their authors."
-msgstr "Swajp sử dụng các dữ liệu và thư viện sau. Xin cảm ơn các tác giả."
+msgid "Anax uses the following data and libraries. Thanks to their authors."
+msgstr "Anax sử dụng các dữ liệu và thư viện sau. Xin cảm ơn các tác giả."
 

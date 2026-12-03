@@ -76,7 +76,7 @@ Srpski
 Srpski (latinica)
 Suomi
 Svenska
-Swajp
+Anax
 TL
 TR
 Tagalog
@@ -108,12 +108,12 @@ sl
 sq
 sr
 sv
-swajp.keyboard@gmail.com
+anaxkeyboard@gmail.com
 tl
 tr
 vi
 © 2026 Aleš Brunner
 Íslenska
 Čeština
-SWAJP – ANAX KEYBOARD
-Swajp – Anax keyboard · Android
+ANAX KEYBOARD
+Anax Keyboard · Android

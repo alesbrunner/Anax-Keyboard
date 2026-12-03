@@ -1,3 +1,3 @@
-# Swajp – web
+# Anax Keyboard – web
 
-Webová stránka klávesnice Swajp (GitHub Pages). Kód aplikace tu není.
+Webová stránka klávesnice Anax (GitHub Pages). Kód aplikace tu není.

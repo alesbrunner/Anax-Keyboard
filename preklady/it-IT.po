@@ -1,4 +1,4 @@
-# Překlad webu Swajp – Italiano.  Translation of the Swajp website – Italiano.
+# Překlad webu Anax Keyboard – Italiano.  Translation of the Anax website – Italiano.
 #
 # msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
 # msgid = English original (a whole paragraph / heading / button), msgstr = translation.
@@ -15,9 +15,9 @@ msgstr ""
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid ""
-"Swajp – swipe keyboard for Android, no internet access, offline dictation."
+"Anax Keyboard – swipe keyboard for Android, no internet access, offline dictation."
 msgstr ""
-"Swajp – tastiera a tratto per Android, senza accesso a internet, dettatura offline."
+"Anax Keyboard – tastiera a tratto per Android, senza accesso a internet, dettatura offline."
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid "Light / dark mode"
@@ -50,9 +50,9 @@ msgstr ""
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Anax and carrying its spirit.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Ispirata a Swype. Nata come Swajp.</strong> Una tastiera Android su cui tocchi velocemente o scrivi facendo scivolare il dito. Indovina le parole dal contesto, impara il tuo stile e tutti i tuoi dati restano sul telefono."
+"<strong class=\"story\">Ispirata a Swype. Nata come Anax, ne porta avanti lo spirito.</strong> Una tastiera Android su cui tocchi velocemente o scrivi facendo scivolare il dito. Indovina le parole dal contesto, impara il tuo stile e tutti i tuoi dati restano sul telefono."
 
 #: index
 msgid ""
@@ -186,9 +186,9 @@ msgstr "Scivola sui tasti come una libellula."
 
 #: index
 msgid ""
-"No need to tap letter by letter – one stroke across the letters of a word is enough. Swajp recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
+"No need to tap letter by letter – one stroke across the letters of a word is enough. Anax recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
 msgstr ""
-"Non serve toccare lettera per lettera: basta un solo tratto sulle lettere di una parola. Swajp riconosce il tratto anche quando non è perfetto e impara il tuo stile, diventando sempre più preciso. Le parole con un tratto simile aspettano nella barra dei suggerimenti: un tocco e le scambi. Per una maiuscola, scorri dalla prima lettera verso l’alto, sopra la tastiera, e prosegui subito sulla successiva. Un tratto da una lettera alla barra spaziatrice scrive il carattere nel suo angolo, come ? o !"
+"Non serve toccare lettera per lettera: basta un solo tratto sulle lettere di una parola. Anax riconosce il tratto anche quando non è perfetto e impara il tuo stile, diventando sempre più preciso. Le parole con un tratto simile aspettano nella barra dei suggerimenti: un tocco e le scambi. Per una maiuscola, scorri dalla prima lettera verso l’alto, sopra la tastiera, e prosegui subito sulla successiva. Un tratto da una lettera alla barra spaziatrice scrive il carattere nel suo angolo, come ? o !"
 
 #: index
 msgid "Next word suggestion"
@@ -252,9 +252,9 @@ msgstr "Agile in volo, agile nel tuo testo."
 
 #: index
 msgid ""
-"It flies backwards and forwards too – Enter → space undoes, Swajp → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Swajp key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
+"It flies backwards and forwards too – Enter → space undoes, Anax → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Anax key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
 msgstr ""
-"Vola anche all’indietro e di nuovo in avanti: Invio → spazio annulla, Swajp → spazio ripete, fino a 60 passaggi. Copia, incolla, taglia o seleziona tutto con un tratto dal tasto Swajp a C, V, X o A, e cambia maiuscole e minuscole con un solo gesto. Scorri da ⌫ verso sinistra per cancellare parole intere, o verso l’alto per righe intere. Tocca due volte la barra spaziatrice e trascina: sposti il cursore con la precisione di una libellula che si posa su un giunco. Il tasto [I] apre la modifica con frecce, selezione, Inizio e Fine."
+"Vola anche all’indietro e di nuovo in avanti: Invio → spazio annulla, Anax → spazio ripete, fino a 60 passaggi. Copia, incolla, taglia o seleziona tutto con un tratto dal tasto Anax a C, V, X o A, e cambia maiuscole e minuscole con un solo gesto. Scorri da ⌫ verso sinistra per cancellare parole intere, o verso l’alto per righe intere. Tocca due volte la barra spaziatrice e trascina: sposti il cursore con la precisione di una libellula che si posa su un giunco. Il tasto [I] apre la modifica con frecce, selezione, Inizio e Fine."
 
 #: index
 msgid ""
@@ -322,9 +322,9 @@ msgstr "Spiega le ali, o ripiegale perché non diano fastidio."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
+"Hold the Anax key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
 msgstr ""
-"Tieni premuto il tasto Swajp e scegli Dimensione: trascinando le maniglie cambi altezza, larghezza e posizione. Rendila più alta, o più piccola e sollevata dal bordo inferiore, dividila in due metà per entrambi i pollici (Tablet), spostala sul bordo per usarla con una mano o lasciala fluttuare liberamente sopra le app. In orizzontale la tastiera è più bassa e divisa."
+"Tieni premuto il tasto Anax e scegli Dimensione: trascinando le maniglie cambi altezza, larghezza e posizione. Rendila più alta, o più piccola e sollevata dal bordo inferiore, dividila in due metà per entrambi i pollici (Tablet), spostala sul bordo per usarla con una mano o lasciala fluttuare liberamente sopra le app. In orizzontale la tastiera è più bassa e divisa."
 
 #: index
 msgid "Number pad"
@@ -364,9 +364,9 @@ msgstr "Cattura l’emozione al volo."
 
 #: index
 msgid ""
-"Swipe or type a word – like “heart”, “beer” or “sad” – and Swajp offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
+"Swipe or type a word – like “heart”, “beer” or “sad” – and Anax offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
 msgstr ""
-"Scrivi a tratto o digita una parola – come “cuore”, “birra” o “triste” – e Swajp ti propone l’emoji nella barra dei suggerimenti. Funziona anche l’abbreviazione :), oppure sceglila semplicemente dall’elenco."
+"Scrivi a tratto o digita una parola – come “cuore”, “birra” o “triste” – e Anax ti propone l’emoji nella barra dei suggerimenti. Funziona anche l’abbreviazione :), oppure sceglila semplicemente dall’elenco."
 
 #: index
 msgid "Two languages at once"
@@ -406,9 +406,9 @@ msgstr "Ti ascolta. Non lo dice a nessuno."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
+"Hold the Anax key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
 msgstr ""
-"Tieni premuto il tasto Swajp e scegli il microfono: il testo compare mentre parli. La voce viene trasformata in testo direttamente sul telefono (modelli Parakeet e Omnilingual), senza internet. Se vuoi, puoi usare invece il riconoscimento di Google. Le parole riconosciute vengono verificate con il dizionario."
+"Tieni premuto il tasto Anax e scegli il microfono: il testo compare mentre parli. La voce viene trasformata in testo direttamente sul telefono (modelli Parakeet e Omnilingual), senza internet. Se vuoi, puoi usare invece il riconoscimento di Google. Le parole riconosciute vengono verificate con il dizionario."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -428,9 +428,9 @@ msgstr ""
 
 #: index
 msgid ""
-"Settings, your own words and everything Swajp has learned from your typing go into a single file – load it on your new phone and Swajp types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
+"Settings, your own words and everything Anax has learned from your typing go into a single file – load it on your new phone and Anax types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
 msgstr ""
-"Impostazioni, le tue parole e tutto ciò che Swajp ha imparato dalla tua scrittura finiscono in un unico file – caricalo sul nuovo telefono e Swajp scrive subito come il tuo. Il file resta con te: nulla passa da internet o dal cloud."
+"Impostazioni, le tue parole e tutto ciò che Anax ha imparato dalla tua scrittura finiscono in un unico file – caricalo sul nuovo telefono e Anax scrive subito come il tuo. Il file resta con te: nulla passa da internet o dal cloud."
 
 #: index
 msgid "You’re the hunter, never the prey."
@@ -438,9 +438,9 @@ msgstr "Il cacciatore sei tu, mai la preda."
 
 #: index
 msgid ""
-"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Swajp has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
+"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Anax has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
 msgstr ""
-"<strong class=\"story\">Zero tracciamento, massima privacy. </strong>Swajp non ha l’autorizzazione ad accedere a internet. Nulla di ciò che scrivi o detti offline può lasciare il telefono. Niente pubblicità, niente analisi. Nei campi password non viene appreso né salvato nulla."
+"<strong class=\"story\">Zero tracciamento, massima privacy. </strong>Anax non ha l’autorizzazione ad accedere a internet. Nulla di ciò che scrivi o detti offline può lasciare il telefono. Niente pubblicità, niente analisi. Nei campi password non viene appreso né salvato nulla."
 
 #: index
 msgid "Privacy policy →"
@@ -457,8 +457,8 @@ msgid "is fast smart private and yours"
 msgstr "è veloce furbo privato e tuo"
 
 #: languages
-msgid "Swajp – language packs"
-msgstr "Swajp – pacchetti di lingua"
+msgid "Anax Keyboard – language packs"
+msgstr "Anax Keyboard – pacchetti di lingua"
 
 #: languages
 msgid ""
@@ -477,8 +477,8 @@ msgstr ""
 "Scarica lo zip della lingua che vuoi. Viene salvato nella cartella Download."
 
 #: languages
-msgid "Open <b>Swajp → Settings → Languages → More languages (packs)</b>."
-msgstr "Apri <b>Swajp → Impostazioni → Lingue → Altre lingue (pacchetti)</b>."
+msgid "Open <b>Anax → Settings → Languages → More languages (packs)</b>."
+msgstr "Apri <b>Anax → Impostazioni → Lingue → Altre lingue (pacchetti)</b>."
 
 #: languages
 msgid ""
@@ -605,8 +605,8 @@ msgstr ""
 "Digitazione vocale: il modello Parakeet supporta la maggior parte delle lingue europee, Omnilingual tutte le lingue elencate qui, compreso il latino."
 
 #: privacy
-msgid "Swajp – Privacy Policy"
-msgstr "Swajp – Informativa sulla privacy"
+msgid "Anax Keyboard – Privacy Policy"
+msgstr "Anax Keyboard – Informativa sulla privacy"
 
 #: privacy
 msgid "Effective 21 November 2026"
@@ -614,9 +614,9 @@ msgstr "In vigore dal 21 novembre 2026"
 
 #: privacy
 msgid ""
-"Swajp is an Android keyboard designed so that no data leaves your phone."
+"Anax is an Android keyboard designed so that no data leaves your phone."
 msgstr ""
-"Swajp è una tastiera Android progettata in modo che nessun dato lasci il tuo telefono."
+"Anax è una tastiera Android progettata in modo che nessun dato lasci il tuo telefono."
 
 #: privacy
 msgid "Internet access"
@@ -670,9 +670,9 @@ msgstr ""
 
 #: privacy
 msgid ""
-"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp itself sends nothing."
+"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax itself sends nothing."
 msgstr ""
-"<b>Il riconoscimento di Google</b> (se lo scegli) usa il servizio di riconoscimento vocale del sistema Android; Google elabora l’audio secondo la propria informativa: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp di per sé non invia nulla."
+"<b>Il riconoscimento di Google</b> (se lo scegli) usa il servizio di riconoscimento vocale del sistema Android; Google elabora l’audio secondo la propria informativa: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax di per sé non invia nulla."
 
 #: privacy
 msgid ""
@@ -695,8 +695,8 @@ msgid "Sharing"
 msgstr "Condivisione"
 
 #: privacy
-msgid "Swajp does not sell, share or transfer any data to third parties."
-msgstr "Swajp non vende, non condivide e non trasferisce alcun dato a terzi."
+msgid "Anax does not sell, share or transfer any data to third parties."
+msgstr "Anax non vende, non condivide e non trasferisce alcun dato a terzi."
 
 #: privacy
 msgid "Deleting data"
@@ -722,23 +722,23 @@ msgstr "Modifiche e contatti"
 
 #: privacy
 msgid ""
-"Changes will be published on this page. Questions: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Changes will be published on this page. Questions: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 msgstr ""
-"Le modifiche verranno pubblicate su questa pagina. Domande: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Le modifiche verranno pubblicate su questa pagina. Domande: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 
 #: privacy
 msgid "Developer: Aleš Brunner, Czech Republic"
 msgstr "Sviluppatore: Aleš Brunner, Repubblica Ceca"
 
 #: licenses
-msgid "Swajp – licenses and credits"
-msgstr "Swajp – licenze e riconoscimenti"
+msgid "Anax Keyboard – licenses and credits"
+msgstr "Anax Keyboard – licenze e riconoscimenti"
 
 #: licenses
 msgid "Licenses and credits"
 msgstr "Licenze e riconoscimenti"
 
 #: licenses
-msgid "Swajp uses the following data and libraries. Thanks to their authors."
-msgstr "Swajp utilizza i seguenti dati e librerie. Grazie ai loro autori."
+msgid "Anax uses the following data and libraries. Thanks to their authors."
+msgstr "Anax utilizza i seguenti dati e librerie. Grazie ai loro autori."
 

@@ -1,4 +1,4 @@
-# Překlad webu Swajp – Bahasa Indonesia.  Translation of the Swajp website – Bahasa Indonesia.
+# Překlad webu Anax Keyboard – Bahasa Indonesia.  Translation of the Anax website – Bahasa Indonesia.
 #
 # msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
 # msgid = English original (a whole paragraph / heading / button), msgstr = translation.
@@ -15,9 +15,9 @@ msgstr ""
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid ""
-"Swajp – swipe keyboard for Android, no internet access, offline dictation."
+"Anax Keyboard – swipe keyboard for Android, no internet access, offline dictation."
 msgstr ""
-"Swajp – keyboard geser untuk Android, tanpa akses internet, dikte offline."
+"Anax Keyboard – keyboard geser untuk Android, tanpa akses internet, dikte offline."
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid "Light / dark mode"
@@ -49,9 +49,9 @@ msgstr "Secepat Anax – sang capung kaisar.<br>Setepat caranya berburu."
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Anax and carrying its spirit.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Terinspirasi Swype. Lahir sebagai Swajp.</strong> Keyboard Android tempat kamu mengetuk dengan cepat atau mengetik cukup dengan menggeser jari. Ia menebak kata dari konteks, mempelajari gayamu, dan semua datamu tetap di ponsel."
+"<strong class=\"story\">Terinspirasi Swype. Lahir sebagai Anax, membawa semangatnya.</strong> Keyboard Android tempat kamu mengetuk dengan cepat atau mengetik cukup dengan menggeser jari. Ia menebak kata dari konteks, mempelajari gayamu, dan semua datamu tetap di ponsel."
 
 #: index
 msgid ""
@@ -185,9 +185,9 @@ msgstr "Meluncur di atas tombol bagai capung."
 
 #: index
 msgid ""
-"No need to tap letter by letter – one stroke across the letters of a word is enough. Swajp recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
+"No need to tap letter by letter – one stroke across the letters of a word is enough. Anax recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
 msgstr ""
-"Tak perlu mengetuk huruf demi huruf – cukup satu goresan melewati huruf-huruf sebuah kata. Swajp mengenali geseranmu meski tidak sempurna, dan mempelajari gayamu sehingga makin lama makin akurat. Kata dengan geseran serupa menunggu di bilah saran – sekali ketuk untuk menukarnya. Untuk huruf kapital, geser dari huruf pertama ke atas melewati keyboard, lalu langsung ke huruf berikutnya. Geseran dari sebuah huruf ke tombol spasi mengetikkan karakter di sudut tombol huruf itu, seperti ? atau !"
+"Tak perlu mengetuk huruf demi huruf – cukup satu goresan melewati huruf-huruf sebuah kata. Anax mengenali geseranmu meski tidak sempurna, dan mempelajari gayamu sehingga makin lama makin akurat. Kata dengan geseran serupa menunggu di bilah saran – sekali ketuk untuk menukarnya. Untuk huruf kapital, geser dari huruf pertama ke atas melewati keyboard, lalu langsung ke huruf berikutnya. Geseran dari sebuah huruf ke tombol spasi mengetikkan karakter di sudut tombol huruf itu, seperti ? atau !"
 
 #: index
 msgid "Next word suggestion"
@@ -207,7 +207,7 @@ msgstr ""
 msgid ""
 "From the words before, it suggests what you are likely to type next – after a space, just tap it. It uses context to tell similar words apart and learns the words you actually use. When you tap out a word with a typo, the bar shows what you typed next to the fix, and the space bar inserts the highlighted fix."
 msgstr ""
-"Dari kata-kata sebelumnya, Swajp menebak apa yang kemungkinan akan kamu ketik berikutnya – setelah spasi, cukup ketuk. Konteks dipakai untuk membedakan kata yang mirip, dan Swajp mempelajari kata yang benar-benar kamu gunakan. Saat kamu salah ketik, bilah menampilkan apa yang kamu ketik di samping koreksinya, dan tombol spasi menyisipkan koreksi yang disorot."
+"Dari kata-kata sebelumnya, Anax menebak apa yang kemungkinan akan kamu ketik berikutnya – setelah spasi, cukup ketuk. Konteks dipakai untuk membedakan kata yang mirip, dan Anax mempelajari kata yang benar-benar kamu gunakan. Saat kamu salah ketik, bilah menampilkan apa yang kamu ketik di samping koreksinya, dan tombol spasi menyisipkan koreksi yang disorot."
 
 #: index
 msgid "Copy and paste"
@@ -251,9 +251,9 @@ msgstr "Lincah di udara, lincah di teksmu."
 
 #: index
 msgid ""
-"It flies backwards and forwards too – Enter → space undoes, Swajp → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Swajp key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
+"It flies backwards and forwards too – Enter → space undoes, Anax → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Anax key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
 msgstr ""
-"Ia juga bisa terbang mundur dan maju – Enter → spasi mengurungkan, Swajp → spasi mengulangi, hingga 60 langkah. Salin, tempel, potong, atau pilih semua dengan menggeser dari tombol Swajp ke C, V, X, atau A, dan ubah huruf besar/kecil dengan satu gestur. Geser ke kiri dari ⌫ untuk menghapus kata utuh, atau ke atas untuk baris utuh. Ketuk dua kali tombol spasi lalu geser untuk memindahkan kursor, setepat capung yang hinggap di sebatang buluh. Tombol [I] membuka mode edit dengan panah, pilihan, Awal, dan Akhir."
+"Ia juga bisa terbang mundur dan maju – Enter → spasi mengurungkan, Anax → spasi mengulangi, hingga 60 langkah. Salin, tempel, potong, atau pilih semua dengan menggeser dari tombol Anax ke C, V, X, atau A, dan ubah huruf besar/kecil dengan satu gestur. Geser ke kiri dari ⌫ untuk menghapus kata utuh, atau ke atas untuk baris utuh. Ketuk dua kali tombol spasi lalu geser untuk memindahkan kursor, setepat capung yang hinggap di sebatang buluh. Tombol [I] membuka mode edit dengan panah, pilihan, Awal, dan Akhir."
 
 #: index
 msgid ""
@@ -321,9 +321,9 @@ msgstr "Bentangkan sayapmu, atau lipat agar tidak menghalangi."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
+"Hold the Anax key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
 msgstr ""
-"Tahan tombol Swajp dan pilih Ukuran: seret pegangan untuk mengubah tinggi, lebar, dan posisi. Buat lebih tinggi, atau lebih kecil dan terangkat dari tepi bawah, bagi menjadi dua bagian untuk kedua ibu jari (Tablet), geser ke tepi untuk satu tangan, atau biarkan mengambang bebas di atas aplikasi. Dalam mode lanskap, keyboard lebih rendah dan terbelah."
+"Tahan tombol Anax dan pilih Ukuran: seret pegangan untuk mengubah tinggi, lebar, dan posisi. Buat lebih tinggi, atau lebih kecil dan terangkat dari tepi bawah, bagi menjadi dua bagian untuk kedua ibu jari (Tablet), geser ke tepi untuk satu tangan, atau biarkan mengambang bebas di atas aplikasi. Dalam mode lanskap, keyboard lebih rendah dan terbelah."
 
 #: index
 msgid "Number pad"
@@ -363,9 +363,9 @@ msgstr "Tangkap emosimu di udara."
 
 #: index
 msgid ""
-"Swipe or type a word – like “heart”, “beer” or “sad” – and Swajp offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
+"Swipe or type a word – like “heart”, “beer” or “sad” – and Anax offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
 msgstr ""
-"Geser atau ketik sebuah kata – misalnya “hati”, “bir”, atau “sedih” – dan Swajp menawarkan emojinya di bilah saran. Pintasan :) juga bisa, atau pilih saja dari daftar."
+"Geser atau ketik sebuah kata – misalnya “hati”, “bir”, atau “sedih” – dan Anax menawarkan emojinya di bilah saran. Pintasan :) juga bisa, atau pilih saja dari daftar."
 
 #: index
 msgid "Two languages at once"
@@ -405,9 +405,9 @@ msgstr "Mendengarmu. Tak bercerita pada siapa pun."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
+"Hold the Anax key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
 msgstr ""
-"Tahan tombol Swajp dan pilih mikrofon – teks muncul saat kamu berbicara. Ucapan diubah menjadi teks langsung di ponselmu (model Parakeet dan Omnilingual), tanpa internet. Jika mau, kamu juga bisa memakai pengenalan Google. Kata yang dikenali dicocokkan dengan kamus."
+"Tahan tombol Anax dan pilih mikrofon – teks muncul saat kamu berbicara. Ucapan diubah menjadi teks langsung di ponselmu (model Parakeet dan Omnilingual), tanpa internet. Jika mau, kamu juga bisa memakai pengenalan Google. Kata yang dikenali dicocokkan dengan kamus."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -427,9 +427,9 @@ msgstr ""
 
 #: index
 msgid ""
-"Settings, your own words and everything Swajp has learned from your typing go into a single file – load it on your new phone and Swajp types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
+"Settings, your own words and everything Anax has learned from your typing go into a single file – load it on your new phone and Anax types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
 msgstr ""
-"Setelan, kata-katamu sendiri, dan semua yang dipelajari Swajp dari ketikanmu masuk ke satu file – muat di ponsel barumu dan Swajp langsung mengetik seperti milikmu yang lama. File itu tetap bersamamu: tidak ada yang lewat internet atau ke cloud."
+"Setelan, kata-katamu sendiri, dan semua yang dipelajari Anax dari ketikanmu masuk ke satu file – muat di ponsel barumu dan Anax langsung mengetik seperti milikmu yang lama. File itu tetap bersamamu: tidak ada yang lewat internet atau ke cloud."
 
 #: index
 msgid "You’re the hunter, never the prey."
@@ -437,9 +437,9 @@ msgstr "Kamu pemburunya, bukan mangsanya."
 
 #: index
 msgid ""
-"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Swajp has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
+"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Anax has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
 msgstr ""
-"<strong class=\"story\">Tanpa pelacakan, privasi maksimal. </strong>Swajp tidak punya izin internet. Apa pun yang kamu ketik atau diktekan secara offline tidak bisa keluar dari ponselmu. Tanpa iklan, tanpa analitik. Di kolom kata sandi tidak ada yang dipelajari atau disimpan."
+"<strong class=\"story\">Tanpa pelacakan, privasi maksimal. </strong>Anax tidak punya izin internet. Apa pun yang kamu ketik atau diktekan secara offline tidak bisa keluar dari ponselmu. Tanpa iklan, tanpa analitik. Di kolom kata sandi tidak ada yang dipelajari atau disimpan."
 
 #: index
 msgid "Privacy policy →"
@@ -456,8 +456,8 @@ msgid "is fast smart private and yours"
 msgstr "cepat pintar pribadi dan milikmu"
 
 #: languages
-msgid "Swajp – language packs"
-msgstr "Swajp – paket bahasa"
+msgid "Anax Keyboard – language packs"
+msgstr "Anax Keyboard – paket bahasa"
 
 #: languages
 msgid ""
@@ -475,8 +475,8 @@ msgid ""
 msgstr "Unduh zip bahasa yang kamu inginkan. File disimpan di folder Unduhan."
 
 #: languages
-msgid "Open <b>Swajp → Settings → Languages → More languages (packs)</b>."
-msgstr "Buka <b>Swajp → Setelan → Bahasa → Bahasa lainnya (paket)</b>."
+msgid "Open <b>Anax → Settings → Languages → More languages (packs)</b>."
+msgstr "Buka <b>Anax → Setelan → Bahasa → Bahasa lainnya (paket)</b>."
 
 #: languages
 msgid ""
@@ -603,8 +603,8 @@ msgstr ""
 "Input suara: model Parakeet mendukung sebagian besar bahasa Eropa, Omnilingual mendukung semua bahasa di daftar ini, termasuk bahasa Latin."
 
 #: privacy
-msgid "Swajp – Privacy Policy"
-msgstr "Swajp – Kebijakan Privasi"
+msgid "Anax Keyboard – Privacy Policy"
+msgstr "Anax Keyboard – Kebijakan Privasi"
 
 #: privacy
 msgid "Effective 21 November 2026"
@@ -612,9 +612,9 @@ msgstr "Berlaku sejak 21 November 2026"
 
 #: privacy
 msgid ""
-"Swajp is an Android keyboard designed so that no data leaves your phone."
+"Anax is an Android keyboard designed so that no data leaves your phone."
 msgstr ""
-"Swajp adalah keyboard Android yang dirancang agar tidak ada data yang keluar dari ponselmu."
+"Anax adalah keyboard Android yang dirancang agar tidak ada data yang keluar dari ponselmu."
 
 #: privacy
 msgid "Internet access"
@@ -668,9 +668,9 @@ msgstr ""
 
 #: privacy
 msgid ""
-"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp itself sends nothing."
+"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax itself sends nothing."
 msgstr ""
-"<b>Pengenalan Google</b> (jika kamu memilihnya) memakai layanan pengenalan ucapan sistem Android; Google memproses audio sesuai kebijakannya sendiri: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp sendiri tidak mengirim apa pun."
+"<b>Pengenalan Google</b> (jika kamu memilihnya) memakai layanan pengenalan ucapan sistem Android; Google memproses audio sesuai kebijakannya sendiri: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax sendiri tidak mengirim apa pun."
 
 #: privacy
 msgid ""
@@ -693,9 +693,9 @@ msgid "Sharing"
 msgstr "Berbagi data"
 
 #: privacy
-msgid "Swajp does not sell, share or transfer any data to third parties."
+msgid "Anax does not sell, share or transfer any data to third parties."
 msgstr ""
-"Swajp tidak menjual, membagikan, atau memindahkan data apa pun kepada pihak ketiga."
+"Anax tidak menjual, membagikan, atau memindahkan data apa pun kepada pihak ketiga."
 
 #: privacy
 msgid "Deleting data"
@@ -722,24 +722,24 @@ msgstr "Perubahan dan kontak"
 
 #: privacy
 msgid ""
-"Changes will be published on this page. Questions: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Changes will be published on this page. Questions: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 msgstr ""
-"Perubahan akan dipublikasikan di halaman ini. Pertanyaan: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Perubahan akan dipublikasikan di halaman ini. Pertanyaan: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 
 #: privacy
 msgid "Developer: Aleš Brunner, Czech Republic"
 msgstr "Pengembang: Aleš Brunner, Republik Ceko"
 
 #: licenses
-msgid "Swajp – licenses and credits"
-msgstr "Swajp – lisensi dan kredit"
+msgid "Anax Keyboard – licenses and credits"
+msgstr "Anax Keyboard – lisensi dan kredit"
 
 #: licenses
 msgid "Licenses and credits"
 msgstr "Lisensi dan kredit"
 
 #: licenses
-msgid "Swajp uses the following data and libraries. Thanks to their authors."
+msgid "Anax uses the following data and libraries. Thanks to their authors."
 msgstr ""
-"Swajp menggunakan data dan pustaka berikut. Terima kasih kepada para pembuatnya."
+"Anax menggunakan data dan pustaka berikut. Terima kasih kepada para pembuatnya."
 

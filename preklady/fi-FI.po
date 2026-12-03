@@ -1,4 +1,4 @@
-# Překlad webu Swajp – Suomi.  Translation of the Swajp website – Suomi.
+# Překlad webu Anax Keyboard – Suomi.  Translation of the Anax website – Suomi.
 #
 # msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
 # msgid = English original (a whole paragraph / heading / button), msgstr = translation.
@@ -15,9 +15,9 @@ msgstr ""
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid ""
-"Swajp – swipe keyboard for Android, no internet access, offline dictation."
+"Anax Keyboard – swipe keyboard for Android, no internet access, offline dictation."
 msgstr ""
-"Swajp – pyyhkäisynäppäimistö Androidille, ilman internetyhteyttä, offline-sanelu."
+"Anax Keyboard – pyyhkäisynäppäimistö Androidille, ilman internetyhteyttä, offline-sanelu."
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid "Light / dark mode"
@@ -49,9 +49,9 @@ msgstr "Nopea kuin Anax – keisarikorento.<br>Tarkka kuin sen saalistus."
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Anax and carrying its spirit.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Swypen innoittama. Syntynyt Swajpina.</strong> Android-näppäimistö, jolla napautat nopeasti tai kirjoitat sormen liu’utuksella. Se arvaa sanat asiayhteydestä, oppii tyylisi, ja kaikki tietosi pysyvät puhelimessasi."
+"<strong class=\"story\">Swypen innoittama. Syntynyt Anaxina, sen henkeä jatkaen.</strong> Android-näppäimistö, jolla napautat nopeasti tai kirjoitat sormen liu’utuksella. Se arvaa sanat asiayhteydestä, oppii tyylisi, ja kaikki tietosi pysyvät puhelimessasi."
 
 #: index
 msgid ""
@@ -185,9 +185,9 @@ msgstr "Liu’u näppäinten yli kuin sudenkorento."
 
 #: index
 msgid ""
-"No need to tap letter by letter – one stroke across the letters of a word is enough. Swajp recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
+"No need to tap letter by letter – one stroke across the letters of a word is enough. Anax recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
 msgstr ""
-"Kirjaimia ei tarvitse napauttaa yksitellen – yksi veto sanan kirjainten yli riittää. Swajp tunnistaa pyyhkäisyn, vaikka se ei olisi täydellinen, ja oppii tyylisi, joten se tarkentuu jatkuvasti. Samankaltaisella pyyhkäisyllä syntyvät sanat odottavat ehdotuspalkissa – yksi napautus vaihtaa ne. Ison kirjaimen saat, kun liu’ut ensimmäisestä kirjaimesta ylös näppäimistön yläpuolelle ja siitä suoraan seuraavaan. Pyyhkäisy kirjaimesta välilyöntinäppäimeen kirjoittaa kirjaimen kulmassa olevan merkin, kuten ? tai !"
+"Kirjaimia ei tarvitse napauttaa yksitellen – yksi veto sanan kirjainten yli riittää. Anax tunnistaa pyyhkäisyn, vaikka se ei olisi täydellinen, ja oppii tyylisi, joten se tarkentuu jatkuvasti. Samankaltaisella pyyhkäisyllä syntyvät sanat odottavat ehdotuspalkissa – yksi napautus vaihtaa ne. Ison kirjaimen saat, kun liu’ut ensimmäisestä kirjaimesta ylös näppäimistön yläpuolelle ja siitä suoraan seuraavaan. Pyyhkäisy kirjaimesta välilyöntinäppäimeen kirjoittaa kirjaimen kulmassa olevan merkin, kuten ? tai !"
 
 #: index
 msgid "Next word suggestion"
@@ -251,9 +251,9 @@ msgstr "Ketterä ilmassa, ketterä tekstissäsi."
 
 #: index
 msgid ""
-"It flies backwards and forwards too – Enter → space undoes, Swajp → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Swajp key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
+"It flies backwards and forwards too – Enter → space undoes, Anax → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Anax key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
 msgstr ""
-"Se lentää myös taakse ja eteen – Enter → välilyönti kumoaa, Swajp → välilyönti tekee uudelleen, jopa 60 askelta. Kopioi, liitä, leikkaa tai valitse kaikki pyyhkäisemällä Swajp-näppäimestä kirjaimeen C, V, X tai A, ja vaihda kirjainkoko yhdellä eleellä. Liu’u näppäimestä ⌫ vasemmalle poistaaksesi kokonaisia sanoja tai ylös poistaaksesi kokonaisia rivejä. Kaksoisnapauta välilyöntinäppäintä ja liu’u – kohdistin siirtyy yhtä tarkasti kuin sudenkorento laskeutuu kaislalle. Näppäin [I] avaa muokkauksen, jossa on nuolet, valinta, Alku ja Loppu."
+"Se lentää myös taakse ja eteen – Enter → välilyönti kumoaa, Anax → välilyönti tekee uudelleen, jopa 60 askelta. Kopioi, liitä, leikkaa tai valitse kaikki pyyhkäisemällä Anax-näppäimestä kirjaimeen C, V, X tai A, ja vaihda kirjainkoko yhdellä eleellä. Liu’u näppäimestä ⌫ vasemmalle poistaaksesi kokonaisia sanoja tai ylös poistaaksesi kokonaisia rivejä. Kaksoisnapauta välilyöntinäppäintä ja liu’u – kohdistin siirtyy yhtä tarkasti kuin sudenkorento laskeutuu kaislalle. Näppäin [I] avaa muokkauksen, jossa on nuolet, valinta, Alku ja Loppu."
 
 #: index
 msgid ""
@@ -321,9 +321,9 @@ msgstr "Levitä siipesi tai taita ne pois tieltä."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
+"Hold the Anax key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
 msgstr ""
-"Pidä Swajp-näppäintä painettuna ja valitse Koko: kahvoista vetämällä muutat korkeutta, leveyttä ja sijaintia. Tee siitä korkeampi tai pienempi ja nosta se irti alareunasta, jaa se kahteen puolikkaaseen molemmille peukaloille (Tabletti), siirrä se reunaan yhdelle kädelle tai anna sen kellua vapaasti sovellusten päällä. Vaakatilassa näppäimistö on matalampi ja jaettu."
+"Pidä Anax-näppäintä painettuna ja valitse Koko: kahvoista vetämällä muutat korkeutta, leveyttä ja sijaintia. Tee siitä korkeampi tai pienempi ja nosta se irti alareunasta, jaa se kahteen puolikkaaseen molemmille peukaloille (Tabletti), siirrä se reunaan yhdelle kädelle tai anna sen kellua vapaasti sovellusten päällä. Vaakatilassa näppäimistö on matalampi ja jaettu."
 
 #: index
 msgid "Number pad"
@@ -363,9 +363,9 @@ msgstr "Nappaa tunne lennosta."
 
 #: index
 msgid ""
-"Swipe or type a word – like “heart”, “beer” or “sad” – and Swajp offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
+"Swipe or type a word – like “heart”, “beer” or “sad” – and Anax offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
 msgstr ""
-"Pyyhkäise tai kirjoita sana – esimerkiksi ”sydän”, ”olut” tai ”surullinen” – ja Swajp tarjoaa emojin ehdotuspalkissa. Myös lyhenne :) toimii, tai valitse emoji luettelosta."
+"Pyyhkäise tai kirjoita sana – esimerkiksi ”sydän”, ”olut” tai ”surullinen” – ja Anax tarjoaa emojin ehdotuspalkissa. Myös lyhenne :) toimii, tai valitse emoji luettelosta."
 
 #: index
 msgid "Two languages at once"
@@ -405,9 +405,9 @@ msgstr "Kuulee sinut. Ei kerro kenellekään."
 
 #: index
 msgid ""
-"Hold the Swajp key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
+"Hold the Anax key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
 msgstr ""
-"Pidä Swajp-näppäintä painettuna ja valitse mikrofoni – teksti ilmestyy sitä mukaa kuin puhut. Puhe muunnetaan tekstiksi suoraan puhelimessasi (Parakeet- ja Omnilingual-mallit) ilman internetiä. Halutessasi voit käyttää sen sijaan Googlen tunnistusta. Tunnistetut sanat tarkistetaan sanakirjaa vasten."
+"Pidä Anax-näppäintä painettuna ja valitse mikrofoni – teksti ilmestyy sitä mukaa kuin puhut. Puhe muunnetaan tekstiksi suoraan puhelimessasi (Parakeet- ja Omnilingual-mallit) ilman internetiä. Halutessasi voit käyttää sen sijaan Googlen tunnistusta. Tunnistetut sanat tarkistetaan sanakirjaa vasten."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -427,9 +427,9 @@ msgstr ""
 
 #: index
 msgid ""
-"Settings, your own words and everything Swajp has learned from your typing go into a single file – load it on your new phone and Swajp types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
+"Settings, your own words and everything Anax has learned from your typing go into a single file – load it on your new phone and Anax types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
 msgstr ""
-"Asetukset, omat sanasi ja kaikki, mitä Swajp on oppinut kirjoituksestasi, tallentuvat yhteen tiedostoon – lataa se uudessa puhelimessa, niin Swajp kirjoittaa heti kuin omasi. Tiedosto pysyy sinulla: mitään ei siirry internetin kautta eikä pilveen."
+"Asetukset, omat sanasi ja kaikki, mitä Anax on oppinut kirjoituksestasi, tallentuvat yhteen tiedostoon – lataa se uudessa puhelimessa, niin Anax kirjoittaa heti kuin omasi. Tiedosto pysyy sinulla: mitään ei siirry internetin kautta eikä pilveen."
 
 #: index
 msgid "You’re the hunter, never the prey."
@@ -437,9 +437,9 @@ msgstr "Sinä olet metsästäjä, et koskaan saalis."
 
 #: index
 msgid ""
-"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Swajp has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
+"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Anax has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
 msgstr ""
-"<strong class=\"story\">Ei seurantaa, täysi yksityisyys. </strong>Swajpilla ei ole internet-käyttöoikeutta. Mikään, mitä kirjoitat tai sanelet offline-tilassa, ei voi poistua puhelimestasi. Ei mainoksia, ei analytiikkaa. Salasanakentissä ei opita eikä tallenneta mitään."
+"<strong class=\"story\">Ei seurantaa, täysi yksityisyys. </strong>Anaxilla ei ole internet-käyttöoikeutta. Mikään, mitä kirjoitat tai sanelet offline-tilassa, ei voi poistua puhelimestasi. Ei mainoksia, ei analytiikkaa. Salasanakentissä ei opita eikä tallenneta mitään."
 
 #: index
 msgid "Privacy policy →"
@@ -456,8 +456,8 @@ msgid "is fast smart private and yours"
 msgstr "on nopea fiksu yksityinen ja sinun"
 
 #: languages
-msgid "Swajp – language packs"
-msgstr "Swajp – kielipaketit"
+msgid "Anax Keyboard – language packs"
+msgstr "Anax Keyboard – kielipaketit"
 
 #: languages
 msgid ""
@@ -475,8 +475,8 @@ msgid ""
 msgstr "Lataa haluamasi kielen zip. Se tallentuu Lataukset-kansioon."
 
 #: languages
-msgid "Open <b>Swajp → Settings → Languages → More languages (packs)</b>."
-msgstr "Avaa <b>Swajp → Asetukset → Kielet → Lisää kieliä (paketit)</b>."
+msgid "Open <b>Anax → Settings → Languages → More languages (packs)</b>."
+msgstr "Avaa <b>Anax → Asetukset → Kielet → Lisää kieliä (paketit)</b>."
 
 #: languages
 msgid ""
@@ -603,8 +603,8 @@ msgstr ""
 "Puhesyöte: Parakeet-malli tukee useimpia eurooppalaisia kieliä, Omnilingual kaikkia tässä lueteltuja kieliä, myös latinaa."
 
 #: privacy
-msgid "Swajp – Privacy Policy"
-msgstr "Swajp – Tietosuojakäytäntö"
+msgid "Anax Keyboard – Privacy Policy"
+msgstr "Anax Keyboard – Tietosuojakäytäntö"
 
 #: privacy
 msgid "Effective 21 November 2026"
@@ -612,9 +612,9 @@ msgstr "Voimassa 21.11.2026 alkaen"
 
 #: privacy
 msgid ""
-"Swajp is an Android keyboard designed so that no data leaves your phone."
+"Anax is an Android keyboard designed so that no data leaves your phone."
 msgstr ""
-"Swajp on Android-näppäimistö, joka on suunniteltu niin, ettei mitään tietoja poistu puhelimestasi."
+"Anax on Android-näppäimistö, joka on suunniteltu niin, ettei mitään tietoja poistu puhelimestasi."
 
 #: privacy
 msgid "Internet access"
@@ -668,9 +668,9 @@ msgstr ""
 
 #: privacy
 msgid ""
-"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp itself sends nothing."
+"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax itself sends nothing."
 msgstr ""
-"<b>Googlen puheentunnistus</b> (jos valitset sen) käyttää Android-järjestelmän puheentunnistuspalvelua; Google käsittelee äänen omien käytäntöjensä mukaisesti: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp itse ei lähetä mitään."
+"<b>Googlen puheentunnistus</b> (jos valitset sen) käyttää Android-järjestelmän puheentunnistuspalvelua; Google käsittelee äänen omien käytäntöjensä mukaisesti: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax itse ei lähetä mitään."
 
 #: privacy
 msgid ""
@@ -693,8 +693,8 @@ msgid "Sharing"
 msgstr "Tietojen jakaminen"
 
 #: privacy
-msgid "Swajp does not sell, share or transfer any data to third parties."
-msgstr "Swajp ei myy, jaa eikä luovuta mitään tietoja kolmansille osapuolille."
+msgid "Anax does not sell, share or transfer any data to third parties."
+msgstr "Anax ei myy, jaa eikä luovuta mitään tietoja kolmansille osapuolille."
 
 #: privacy
 msgid "Deleting data"
@@ -720,24 +720,24 @@ msgstr "Muutokset ja yhteystiedot"
 
 #: privacy
 msgid ""
-"Changes will be published on this page. Questions: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Changes will be published on this page. Questions: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 msgstr ""
-"Muutokset julkaistaan tällä sivulla. Kysymykset: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Muutokset julkaistaan tällä sivulla. Kysymykset: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 
 #: privacy
 msgid "Developer: Aleš Brunner, Czech Republic"
 msgstr "Kehittäjä: Aleš Brunner, Tšekki"
 
 #: licenses
-msgid "Swajp – licenses and credits"
-msgstr "Swajp – lisenssit ja tekijät"
+msgid "Anax Keyboard – licenses and credits"
+msgstr "Anax Keyboard – lisenssit ja tekijät"
 
 #: licenses
 msgid "Licenses and credits"
 msgstr "Lisenssit ja tekijät"
 
 #: licenses
-msgid "Swajp uses the following data and libraries. Thanks to their authors."
+msgid "Anax uses the following data and libraries. Thanks to their authors."
 msgstr ""
-"Swajp käyttää seuraavia tietoja ja kirjastoja. Kiitos niiden tekijöille."
+"Anax käyttää seuraavia tietoja ja kirjastoja. Kiitos niiden tekijöille."
 

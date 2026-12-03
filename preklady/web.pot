@@ -1,4 +1,4 @@
-# Překlad webu Swajp – šablona / template.  Translation of the Swajp website – šablona / template.
+# Překlad webu Anax Keyboard – šablona / template.  Translation of the Anax website – šablona / template.
 #
 # msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
 # msgid = English original (a whole paragraph / heading / button), msgstr = translation.
@@ -13,13 +13,9 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: index
-msgid "Swajp – Anax Keyboard for Android"
-msgstr ""
-
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid ""
-"Swajp – swipe keyboard for Android, no internet access, offline dictation."
+"Anax Keyboard – swipe keyboard for Android, no internet access, offline dictation."
 msgstr ""
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
@@ -43,10 +39,6 @@ msgid "Licenses"
 msgstr ""
 
 #: index
-msgid "Swajp – Anax Keyboard"
-msgstr ""
-
-#: index
 msgid "A keyboard<br><em>fit for an emperor.</em>"
 msgstr ""
 
@@ -56,11 +48,16 @@ msgstr ""
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Anax and carrying its spirit.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
 
 #: index
-msgid "Get it on Google Play"
+msgid ""
+"Born from the need for perfection – like Anax imperator, emperor of the insect empire."
+msgstr ""
+
+#: index
+msgid "Open Google Play"
 msgstr ""
 
 #: index languages
@@ -96,6 +93,30 @@ msgid "Copy, paste, undo and select with one swipe."
 msgstr ""
 
 #: index
+msgid "Themes &amp; colours"
+msgstr ""
+
+#: index
+msgid "Six themes or colours of your own."
+msgstr ""
+
+#: index
+msgid "Size &amp; layout"
+msgstr ""
+
+#: index
+msgid "Split, one-handed or floating."
+msgstr ""
+
+#: index
+msgid "Number pad & calculator"
+msgstr ""
+
+#: index
+msgid "Big digits, a calculator and a scientific one."
+msgstr ""
+
+#: index
 msgid "Emoji"
 msgstr ""
 
@@ -124,14 +145,6 @@ msgid "Your last 30 copied texts at hand."
 msgstr ""
 
 #: index
-msgid "Number pad & calculator"
-msgstr ""
-
-#: index
-msgid "Big digits, a calculator and a scientific one."
-msgstr ""
-
-#: index
 msgid "Backup"
 msgstr ""
 
@@ -143,10 +156,6 @@ msgstr ""
 msgid "No internet, no ads, no tracking."
 msgstr ""
 
-#: index
-msgid "Glide over the keys like a dragonfly."
-msgstr ""
-
 #: index (atribut / attribute)
 msgid "Previous"
 msgstr ""
@@ -156,26 +165,87 @@ msgid "Next"
 msgstr ""
 
 #: index
-msgid ""
-"No need to tap letter by letter – one stroke across the letters of a word is enough. Swajp recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate."
+msgid "Another word from the bar"
 msgstr ""
 
 #: index
-msgid "Predicts your next word like a dragonfly predicts its prey."
+msgid "Capital letter"
 msgstr ""
 
 #: index
-msgid ""
-"From the words before, it suggests what you are likely to type next, and uses context to tell similar words apart. It learns the words you actually use."
+msgid "Character from the key corner"
 msgstr ""
 
 #: index
-msgid "Rules the air. Now rules your text."
+msgid "Glide over the keys like a dragonfly."
 msgstr ""
 
 #: index
 msgid ""
-"It flies backwards and forwards too – undo and redo, up to 60 steps. Moving the cursor to select or delete text is as precise as landing on a reed. Copy, paste, cut and select all with a swipe from the Swajp key, change case with a single gesture."
+"No need to tap letter by letter – one stroke across the letters of a word is enough. Anax recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
+msgstr ""
+
+#: index
+msgid "Next word suggestion"
+msgstr ""
+
+#: index
+msgid "Fixing a typo"
+msgstr ""
+
+#: index
+msgid ""
+"Predicts your next words, like a dragonfly predicts where its prey will be."
+msgstr ""
+
+#: index
+msgid ""
+"From the words before, it suggests what you are likely to type next – after a space, just tap it. It uses context to tell similar words apart and learns the words you actually use. When you tap out a word with a typo, the bar shows what you typed next to the fix, and the space bar inserts the highlighted fix."
+msgstr ""
+
+#: index
+msgid "Copy and paste"
+msgstr ""
+
+#: index
+msgid "Undo and redo"
+msgstr ""
+
+#: index
+msgid "Select all and deselect"
+msgstr ""
+
+#: index
+msgid "UPPER / lower case"
+msgstr ""
+
+#: index
+msgid "Deleting words and lines"
+msgstr ""
+
+#: index
+msgid "Moving the cursor"
+msgstr ""
+
+#: index
+msgid "Text editing – the [I] key"
+msgstr ""
+
+#: index
+msgid "Selecting several lines"
+msgstr ""
+
+#: index
+msgid "Start and end"
+msgstr ""
+
+#: index
+msgid "Agile in the air, agile in your text."
+msgstr ""
+
+#: index
+msgid ""
+"It flies backwards and forwards too – Enter → space undoes, Anax → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Anax key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
 msgstr ""
 
 #: index
@@ -184,26 +254,134 @@ msgid ""
 msgstr ""
 
 #: index
+msgid "Light green"
+msgstr ""
+
+#: index
+msgid "Light"
+msgstr ""
+
+#: index
+msgid "AMOLED black"
+msgstr ""
+
+#: index
+msgid "Blue"
+msgstr ""
+
+#: index
+msgid "Orange"
+msgstr ""
+
+#: index
+msgid "Purple"
+msgstr ""
+
+#: index
+msgid "Admire its many shimmering colours."
+msgstr ""
+
+#: index
+msgid ""
+"Pick a ready-made theme or set your own colours for the highlight, keys, special keys, background and text. You can also adjust the font size in the suggestion bar, vibration and key sounds."
+msgstr ""
+
+#: index
+msgid "Full"
+msgstr ""
+
+#: index
+msgid "Taller"
+msgstr ""
+
+#: index
+msgid "Smaller and lifted"
+msgstr ""
+
+#: index
+msgid "Tablet"
+msgstr ""
+
+#: index
+msgid "Floating"
+msgstr ""
+
+#: index
+msgid "Spread your wings, or fold them out of the way."
+msgstr ""
+
+#: index
+msgid ""
+"Hold the Anax key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
+msgstr ""
+
+#: index
+msgid "Number pad"
+msgstr ""
+
+#: index
+msgid "Calculator"
+msgstr ""
+
+#: index
+msgid "Percent and brackets"
+msgstr ""
+
+#: index
+msgid "Scientific calculator"
+msgstr ""
+
+#: index
+msgid ""
+"A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
+msgstr ""
+
+#: index
+msgid ""
+"Hold the [I] key for the number pad: big digits for quick entry of phone numbers and amounts. The calculator counts right in the suggestion bar and inserts the result into the text. It handles percent (200 + 10 % = 220) and brackets, and the scientific mode adds functions, powers, degrees and radians – no switching apps."
+msgstr ""
+
+#: index
+msgid "Emoji from a word"
+msgstr ""
+
+#: index
 msgid "Catch your emotion mid-air."
 msgstr ""
 
 #: index
 msgid ""
-"Swipe or type a word – like “heart”, “beer” or “sad” – and Swajp offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
+"Swipe or type a word – like “heart”, “beer” or “sad” – and Anax offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
 msgstr ""
 
 #: index
-msgid "Born to rule – in 35 languages."
+msgid "Two languages at once"
+msgstr ""
+
+#: index
+msgid "A new word for the dictionary"
+msgstr ""
+
+#: index
+msgid "Hindi"
+msgstr ""
+
+#: index
+msgid "Born in Czechia. Rules 35 languages."
 msgstr ""
 
 #: index
 msgid ""
-"Type in two languages without switching – the keyboard knows words from both. 9 languages are built in (English in two variants), 26 more can be downloaded as packs."
+"Type in two languages without switching – the keyboard knows words from both. Tap an unknown word in the bar to add it to the dictionary of one language or both. In Hindi you type in Latin letters (Hinglish) and get Devanagari – or stay with Latin. 9 languages are built in (English in two variants), 26 more can be downloaded as packs."
 msgstr ""
 
 #: index
 msgid ""
-"<span style=\"color:var(--g)\">Green</span> languages are built in, the others can be <a href=\"languages.html\">downloaded as packs</a>."
+"<span style=\"color:var(--g)\">Green</span> languages are built in. The others can be <a href=\"languages.html\">downloaded as packs</a>."
+msgstr ""
+
+#: index
+msgid "Dictation"
 msgstr ""
 
 #: index
@@ -212,7 +390,7 @@ msgstr ""
 
 #: index
 msgid ""
-"Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
+"Hold the Anax key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
 msgstr ""
 
 #: index
@@ -221,16 +399,7 @@ msgstr ""
 
 #: index
 msgid ""
-"Your last 30 copied texts are always at hand. Passwords, codes and text marked as sensitive are never stored, and the history clears itself after the time you choose."
-msgstr ""
-
-#: index
-msgid "Even sharp minds reach for a calculator."
-msgstr ""
-
-#: index
-msgid ""
-"Big digits for quick entry of phone numbers and amounts. A calculator and a scientific calculator right in the keyboard – no switching apps."
+"Hold Enter and pick the clipboard: your last 30 copied texts are always at hand – tap to paste, pin the ones you want to keep. Passwords, codes and text marked as sensitive are never stored, and the history clears itself after the time you choose."
 msgstr ""
 
 #: index
@@ -240,7 +409,7 @@ msgstr ""
 
 #: index
 msgid ""
-"Settings, your own words and everything Swajp has learned from your typing go into a single file – load it on your new phone and Swajp types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
+"Settings, your own words and everything Anax has learned from your typing go into a single file – load it on your new phone and Anax types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
 msgstr ""
 
 #: index
@@ -249,7 +418,7 @@ msgstr ""
 
 #: index
 msgid ""
-"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Swajp has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
+"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Anax has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
 msgstr ""
 
 #: index
@@ -261,8 +430,12 @@ msgid ""
 "<span class=\"o1\">They say when a dragonfly lands on you, change is coming into your life.</span>Let this one land on your fingertips."
 msgstr ""
 
+#: index (lišta klávesnice – slova oddělená mezerou / keyboard suggestion words, space-separated)
+msgid "is fast smart private and yours"
+msgstr ""
+
 #: languages
-msgid "Swajp – language packs"
+msgid "Anax Keyboard – language packs"
 msgstr ""
 
 #: languages
@@ -280,7 +453,7 @@ msgid ""
 msgstr ""
 
 #: languages
-msgid "Open <b>Swajp → Settings → Languages → More languages (packs)</b>."
+msgid "Open <b>Anax → Settings → Languages → More languages (packs)</b>."
 msgstr ""
 
 #: languages
@@ -325,7 +498,7 @@ msgid "Galician · 30,624 words"
 msgstr ""
 
 #: languages
-msgid "Hindi (Latin letters or Devanagari) · 52,622 words"
+msgid "Hindi · 52,622 words"
 msgstr ""
 
 #: languages
@@ -405,12 +578,8 @@ msgid ""
 "Voice input: the Parakeet model supports most European languages, Omnilingual supports every language listed here, including Latin."
 msgstr ""
 
-#: languages privacy licenses
-msgid "Swajp – keyboard for Android"
-msgstr ""
-
 #: privacy
-msgid "Swajp – Privacy Policy"
+msgid "Anax Keyboard – Privacy Policy"
 msgstr ""
 
 #: privacy
@@ -419,7 +588,7 @@ msgstr ""
 
 #: privacy
 msgid ""
-"Swajp is an Android keyboard designed so that no data leaves your phone."
+"Anax is an Android keyboard designed so that no data leaves your phone."
 msgstr ""
 
 #: privacy
@@ -469,7 +638,7 @@ msgstr ""
 
 #: privacy
 msgid ""
-"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp itself sends nothing."
+"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax itself sends nothing."
 msgstr ""
 
 #: privacy
@@ -491,7 +660,7 @@ msgid "Sharing"
 msgstr ""
 
 #: privacy
-msgid "Swajp does not sell, share or transfer any data to third parties."
+msgid "Anax does not sell, share or transfer any data to third parties."
 msgstr ""
 
 #: privacy
@@ -517,7 +686,7 @@ msgstr ""
 
 #: privacy
 msgid ""
-"Changes will be published on this page. Questions: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Changes will be published on this page. Questions: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 msgstr ""
 
 #: privacy
@@ -525,7 +694,7 @@ msgid "Developer: Aleš Brunner, Czech Republic"
 msgstr ""
 
 #: licenses
-msgid "Swajp – licenses and credits"
+msgid "Anax Keyboard – licenses and credits"
 msgstr ""
 
 #: licenses
@@ -533,6 +702,6 @@ msgid "Licenses and credits"
 msgstr ""
 
 #: licenses
-msgid "Swajp uses the following data and libraries. Thanks to their authors."
+msgid "Anax uses the following data and libraries. Thanks to their authors."
 msgstr ""
 

@@ -1,4 +1,4 @@
-# Překlady webu Swajp
+# Překlady webu Anax Keyboard
 
 Každý jazyk je jeden soubor `<kód>.po`. `msgid` = anglický odstavec ze stránek `en-US/*.html`, `msgstr` = překlad.
 Značky jako `<strong>`, `<br>`, `<a href="…">` musí v překladu zůstat. Řádek `#, fuzzy` = nejisté, web to nepoužije.

@@ -1,4 +1,4 @@
-# Překlad webu Swajp – हिन्दी.  Translation of the Swajp website – हिन्दी.
+# Překlad webu Anax Keyboard – हिन्दी.  Translation of the Anax website – हिन्दी.
 #
 # msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
 # msgid = English original (a whole paragraph / heading / button), msgstr = translation.
@@ -15,9 +15,9 @@ msgstr ""
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid ""
-"Swajp – swipe keyboard for Android, no internet access, offline dictation."
+"Anax Keyboard – swipe keyboard for Android, no internet access, offline dictation."
 msgstr ""
-"Swajp – Android के लिए स्वाइप कीबोर्ड, बिना इंटरनेट एक्सेस के, ऑफ़लाइन बोलकर लिखने की सुविधा के साथ।"
+"Anax Keyboard – Android के लिए स्वाइप कीबोर्ड, बिना इंटरनेट एक्सेस के, ऑफ़लाइन बोलकर लिखने की सुविधा के साथ।"
 
 #: index (atribut / attribute) languages (atribut / attribute) privacy (atribut / attribute) licenses (atribut / attribute)
 msgid "Light / dark mode"
@@ -49,9 +49,9 @@ msgstr "Anax जितना तेज़ – सम्राट ड्रैग
 
 #: index
 msgid ""
-"<strong class=\"story\">Inspired by Swype. Born as Swajp.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
+"<strong class=\"story\">Inspired by Swype. Born as Anax and carrying its spirit.</strong> An Android keyboard you tap on quickly or type on with a glide of your finger. It guesses words from context, learns your style, and all your data stays on your phone."
 msgstr ""
-"<strong class=\"story\">Swype से प्रेरित। Swajp के रूप में जन्मा।</strong> Android के लिए एक कीबोर्ड, जिस पर आप तेज़ी से टैप करते हैं या उंगली फिसलाकर लिखते हैं। यह संदर्भ से शब्दों का अनुमान लगाता है, आपका अंदाज़ सीखता है, और आपका सारा डेटा आपके फ़ोन में ही रहता है।"
+"<strong class=\"story\">Swype से प्रेरित। Anax के रूप में जन्मा, उसकी भावना को आगे बढ़ाते हुए।</strong> Android के लिए एक कीबोर्ड, जिस पर आप तेज़ी से टैप करते हैं या उंगली फिसलाकर लिखते हैं। यह संदर्भ से शब्दों का अनुमान लगाता है, आपका अंदाज़ सीखता है, और आपका सारा डेटा आपके फ़ोन में ही रहता है।"
 
 #: index
 msgid ""
@@ -185,9 +185,9 @@ msgstr "कुंजियों के ऊपर ड्रैगनफ़्ल
 
 #: index
 msgid ""
-"No need to tap letter by letter – one stroke across the letters of a word is enough. Swajp recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
+"No need to tap letter by letter – one stroke across the letters of a word is enough. Anax recognises the swipe even when it is not perfect, and learns your style so it keeps getting more accurate. Words with a similar swipe wait in the suggestion bar – one tap swaps them. For a capital letter, slide from the first letter up above the keyboard and straight on to the next one. A swipe from a letter to the space bar types the character from its corner, such as ? or !"
 msgstr ""
-"अक्षर-अक्षर टैप करने की ज़रूरत नहीं – शब्द के अक्षरों पर एक ही स्ट्रोक काफ़ी है। स्वाइप परफ़ेक्ट न हो, तब भी Swajp उसे पहचान लेता है और आपका अंदाज़ सीखता रहता है, इसलिए लगातार और सटीक होता जाता है। मिलते-जुलते स्वाइप वाले शब्द सुझाव बार में इंतज़ार करते हैं – एक टैप से बदल जाते हैं। बड़े (कैपिटल) अक्षर के लिए पहले अक्षर से ऊपर कीबोर्ड के बाहर तक जाएँ और वहीं से सीधे अगले अक्षर पर। किसी अक्षर से स्पेस बार तक स्वाइप करने पर उस कुंजी के कोने वाला चिह्न लिखा जाता है, जैसे ? या !"
+"अक्षर-अक्षर टैप करने की ज़रूरत नहीं – शब्द के अक्षरों पर एक ही स्ट्रोक काफ़ी है। स्वाइप परफ़ेक्ट न हो, तब भी Anax उसे पहचान लेता है और आपका अंदाज़ सीखता रहता है, इसलिए लगातार और सटीक होता जाता है। मिलते-जुलते स्वाइप वाले शब्द सुझाव बार में इंतज़ार करते हैं – एक टैप से बदल जाते हैं। बड़े (कैपिटल) अक्षर के लिए पहले अक्षर से ऊपर कीबोर्ड के बाहर तक जाएँ और वहीं से सीधे अगले अक्षर पर। किसी अक्षर से स्पेस बार तक स्वाइप करने पर उस कुंजी के कोने वाला चिह्न लिखा जाता है, जैसे ? या !"
 
 #: index
 msgid "Next word suggestion"
@@ -251,9 +251,9 @@ msgstr "हवा में फुर्तीला, आपके टेक्�
 
 #: index
 msgid ""
-"It flies backwards and forwards too – Enter → space undoes, Swajp → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Swajp key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
+"It flies backwards and forwards too – Enter → space undoes, Anax → space redoes, up to 60 steps. Copy, paste, cut or select all with a swipe from the Anax key to C, V, X or A, and change case with a single gesture. Slide left from ⌫ to delete whole words, or up for whole lines. Double-tap the space bar and slide to move the cursor as precisely as landing on a reed. The [I] key opens editing with arrows, selection, Start and End."
 msgstr ""
-"यह पीछे और आगे भी उड़ता है – Enter → स्पेस से पूर्ववत, Swajp → स्पेस से दोबारा करें, 60 कदम तक। Swajp कुंजी से C, V, X या A तक स्वाइप करके कॉपी करें, चिपकाएँ, काटें या सब चुनें, और एक ही जेस्चर से छोटे-बड़े अक्षर बदलें। पूरे शब्द मिटाने के लिए ⌫ से बाईं ओर स्वाइप करें, पूरी पंक्तियों के लिए ऊपर की ओर। स्पेस बार पर दो बार टैप करके उंगली सरकाएँ – कर्सर उतनी ही सटीकता से खिसकता है, जितनी सटीकता से ड्रैगनफ़्लाई सरकंडे पर उतरती है। [I] कुंजी तीर, चयन, शुरुआत और अंत वाला संपादन खोलती है।"
+"यह पीछे और आगे भी उड़ता है – Enter → स्पेस से पूर्ववत, Anax → स्पेस से दोबारा करें, 60 कदम तक। Anax कुंजी से C, V, X या A तक स्वाइप करके कॉपी करें, चिपकाएँ, काटें या सब चुनें, और एक ही जेस्चर से छोटे-बड़े अक्षर बदलें। पूरे शब्द मिटाने के लिए ⌫ से बाईं ओर स्वाइप करें, पूरी पंक्तियों के लिए ऊपर की ओर। स्पेस बार पर दो बार टैप करके उंगली सरकाएँ – कर्सर उतनी ही सटीकता से खिसकता है, जितनी सटीकता से ड्रैगनफ़्लाई सरकंडे पर उतरती है। [I] कुंजी तीर, चयन, शुरुआत और अंत वाला संपादन खोलती है।"
 
 #: index
 msgid ""
@@ -321,9 +321,9 @@ msgstr "पंख फैलाएँ, या उन्हें समेट ल
 
 #: index
 msgid ""
-"Hold the Swajp key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
+"Hold the Anax key and pick Size: drag the handles to change the height, width and position. Make it taller, or smaller and lifted off the bottom edge, split it into two halves for both thumbs (Tablet), move it to the edge for one hand, or let it float freely above apps. In landscape the keyboard is lower and split."
 msgstr ""
-"Swajp कुंजी दबाकर रखें और आकार चुनें: हैंडल खींचकर ऊँचाई, चौड़ाई और जगह बदलें। इसे ज़्यादा ऊँचा करें, या छोटा करके नीचे के किनारे से ऊपर उठाएँ, दोनों अंगूठों के लिए इसे दो हिस्सों में बाँटें (टैबलेट), एक हाथ के लिए इसे किनारे पर ले जाएँ, या इसे ऐप्स के ऊपर आज़ादी से तैरने दें। लैंडस्केप में कीबोर्ड नीचा और स्प्लिट होता है।"
+"Anax कुंजी दबाकर रखें और आकार चुनें: हैंडल खींचकर ऊँचाई, चौड़ाई और जगह बदलें। इसे ज़्यादा ऊँचा करें, या छोटा करके नीचे के किनारे से ऊपर उठाएँ, दोनों अंगूठों के लिए इसे दो हिस्सों में बाँटें (टैबलेट), एक हाथ के लिए इसे किनारे पर ले जाएँ, या इसे ऐप्स के ऊपर आज़ादी से तैरने दें। लैंडस्केप में कीबोर्ड नीचा और स्प्लिट होता है।"
 
 #: index
 msgid "Number pad"
@@ -363,9 +363,9 @@ msgstr "अपनी भावना को हवा में ही लपक
 
 #: index
 msgid ""
-"Swipe or type a word – like “heart”, “beer” or “sad” – and Swajp offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
+"Swipe or type a word – like “heart”, “beer” or “sad” – and Anax offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
 msgstr ""
-"कोई शब्द स्वाइप या टाइप करें – जैसे “heart”, “beer” या “sad” – और Swajp सुझाव बार में इमोजी पेश कर देगा। :) शॉर्टकट भी काम करता है, या बस सूची से कोई इमोजी चुन लें।"
+"कोई शब्द स्वाइप या टाइप करें – जैसे “heart”, “beer” या “sad” – और Anax सुझाव बार में इमोजी पेश कर देगा। :) शॉर्टकट भी काम करता है, या बस सूची से कोई इमोजी चुन लें।"
 
 #: index
 msgid "Two languages at once"
@@ -405,9 +405,9 @@ msgstr "सब सुनता है। किसी से कहता नह
 
 #: index
 msgid ""
-"Hold the Swajp key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
+"Hold the Anax key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
 msgstr ""
-"Swajp कुंजी दबाकर रखें और माइक्रोफ़ोन चुनें – जैसे-जैसे आप बोलते हैं, टेक्स्ट लिखा जाता है। बोली सीधे आपके फ़ोन पर टेक्स्ट में बदली जाती है (Parakeet और Omnilingual मॉडल), बिना इंटरनेट के। चाहें तो इसके बजाय Google की आवाज़ पहचान भी इस्तेमाल कर सकते हैं। पहचाने गए शब्दों को शब्दकोश से जाँचा जाता है।"
+"Anax कुंजी दबाकर रखें और माइक्रोफ़ोन चुनें – जैसे-जैसे आप बोलते हैं, टेक्स्ट लिखा जाता है। बोली सीधे आपके फ़ोन पर टेक्स्ट में बदली जाती है (Parakeet और Omnilingual मॉडल), बिना इंटरनेट के। चाहें तो इसके बजाय Google की आवाज़ पहचान भी इस्तेमाल कर सकते हैं। पहचाने गए शब्दों को शब्दकोश से जाँचा जाता है।"
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -427,9 +427,9 @@ msgstr ""
 
 #: index
 msgid ""
-"Settings, your own words and everything Swajp has learned from your typing go into a single file – load it on your new phone and Swajp types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
+"Settings, your own words and everything Anax has learned from your typing go into a single file – load it on your new phone and Anax types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
 msgstr ""
-"सेटिंग, आपके अपने शब्द और वह सब कुछ जो Swajp ने आपकी टाइपिंग से सीखा है – एक ही फ़ाइल में चला जाता है। इसे नए फ़ोन पर लोड करें और Swajp वहाँ तुरंत बिल्कुल आपके अपने Swajp की तरह लिखेगा। फ़ाइल आपके पास रहती है: कुछ भी इंटरनेट या क्लाउड पर नहीं जाता।"
+"सेटिंग, आपके अपने शब्द और वह सब कुछ जो Anax ने आपकी टाइपिंग से सीखा है – एक ही फ़ाइल में चला जाता है। इसे नए फ़ोन पर लोड करें और Anax वहाँ तुरंत बिल्कुल आपके अपने Anax की तरह लिखेगा। फ़ाइल आपके पास रहती है: कुछ भी इंटरनेट या क्लाउड पर नहीं जाता।"
 
 #: index
 msgid "You’re the hunter, never the prey."
@@ -437,9 +437,9 @@ msgstr "शिकारी आप हैं, शिकार कभी नही
 
 #: index
 msgid ""
-"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Swajp has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
+"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Anax has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
 msgstr ""
-"<strong class=\"story\">ज़ीरो ट्रैकिंग, पूरी निजता। </strong>Swajp के पास इंटरनेट की अनुमति नहीं है। आप जो कुछ टाइप करते हैं या ऑफ़लाइन बोलकर लिखते हैं, वह आपके फ़ोन से बाहर नहीं जा सकता। न विज्ञापन, न एनालिटिक्स। पासवर्ड फ़ील्ड में कुछ भी सीखा या सेव नहीं किया जाता।"
+"<strong class=\"story\">ज़ीरो ट्रैकिंग, पूरी निजता। </strong>Anax के पास इंटरनेट की अनुमति नहीं है। आप जो कुछ टाइप करते हैं या ऑफ़लाइन बोलकर लिखते हैं, वह आपके फ़ोन से बाहर नहीं जा सकता। न विज्ञापन, न एनालिटिक्स। पासवर्ड फ़ील्ड में कुछ भी सीखा या सेव नहीं किया जाता।"
 
 #: index
 msgid "Privacy policy →"
@@ -456,8 +456,8 @@ msgid "is fast smart private and yours"
 msgstr "तेज़ स्मार्ट निजी और आपका"
 
 #: languages
-msgid "Swajp – language packs"
-msgstr "Swajp – भाषा पैक"
+msgid "Anax Keyboard – language packs"
+msgstr "Anax Keyboard – भाषा पैक"
 
 #: languages
 msgid ""
@@ -476,8 +476,8 @@ msgstr ""
 "अपनी पसंद की भाषा की zip फ़ाइल डाउनलोड करें। यह आपके डाउनलोड फ़ोल्डर में सेव हो जाएगी।"
 
 #: languages
-msgid "Open <b>Swajp → Settings → Languages → More languages (packs)</b>."
-msgstr "<b>Swajp → सेटिंग → भाषाएँ → और भाषाएँ (पैक)</b> खोलें।"
+msgid "Open <b>Anax → Settings → Languages → More languages (packs)</b>."
+msgstr "<b>Anax → सेटिंग → भाषाएँ → और भाषाएँ (पैक)</b> खोलें।"
 
 #: languages
 msgid ""
@@ -604,8 +604,8 @@ msgstr ""
 "वॉइस इनपुट: Parakeet मॉडल ज़्यादातर यूरोपीय भाषाएँ समझता है, Omnilingual यहाँ दी गई सभी भाषाएँ, लैटिन समेत।"
 
 #: privacy
-msgid "Swajp – Privacy Policy"
-msgstr "Swajp – निजता नीति"
+msgid "Anax Keyboard – Privacy Policy"
+msgstr "Anax Keyboard – निजता नीति"
 
 #: privacy
 msgid "Effective 21 November 2026"
@@ -613,9 +613,9 @@ msgstr "21 नवंबर 2026 से लागू"
 
 #: privacy
 msgid ""
-"Swajp is an Android keyboard designed so that no data leaves your phone."
+"Anax is an Android keyboard designed so that no data leaves your phone."
 msgstr ""
-"Swajp एक Android कीबोर्ड है, जिसे इस तरह बनाया गया है कि कोई भी डेटा आपके फ़ोन से बाहर न जाए।"
+"Anax एक Android कीबोर्ड है, जिसे इस तरह बनाया गया है कि कोई भी डेटा आपके फ़ोन से बाहर न जाए।"
 
 #: privacy
 msgid "Internet access"
@@ -670,9 +670,9 @@ msgstr ""
 
 #: privacy
 msgid ""
-"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Swajp itself sends nothing."
+"<b>Google recognition</b> (if you choose it) uses the Android system speech recognition service; Google processes the audio under its own policy: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>. Anax itself sends nothing."
 msgstr ""
-"<b>Google आवाज़ पहचान</b> (अगर आप इसे चुनें) Android सिस्टम की आवाज़ पहचान सेवा का इस्तेमाल करती है; Google ऑडियो को अपनी नीति के तहत प्रोसेस करता है: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>। Swajp ख़ुद कुछ नहीं भेजता।"
+"<b>Google आवाज़ पहचान</b> (अगर आप इसे चुनें) Android सिस्टम की आवाज़ पहचान सेवा का इस्तेमाल करती है; Google ऑडियो को अपनी नीति के तहत प्रोसेस करता है: <a href=\"https://policies.google.com/privacy\">policies.google.com/privacy</a>। Anax ख़ुद कुछ नहीं भेजता।"
 
 #: privacy
 msgid ""
@@ -695,9 +695,9 @@ msgid "Sharing"
 msgstr "डेटा साझा करना"
 
 #: privacy
-msgid "Swajp does not sell, share or transfer any data to third parties."
+msgid "Anax does not sell, share or transfer any data to third parties."
 msgstr ""
-"Swajp कोई भी डेटा न बेचता है, न साझा करता है और न ही किसी तीसरे पक्ष को देता है।"
+"Anax कोई भी डेटा न बेचता है, न साझा करता है और न ही किसी तीसरे पक्ष को देता है।"
 
 #: privacy
 msgid "Deleting data"
@@ -723,24 +723,24 @@ msgstr "बदलाव और संपर्क"
 
 #: privacy
 msgid ""
-"Changes will be published on this page. Questions: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"Changes will be published on this page. Questions: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 msgstr ""
-"बदलाव इसी पेज पर प्रकाशित किए जाएँगे। सवालों के लिए: <a href=\"mailto:swajp.keyboard@gmail.com\">swajp.keyboard@gmail.com</a>"
+"बदलाव इसी पेज पर प्रकाशित किए जाएँगे। सवालों के लिए: <a href=\"mailto:anaxkeyboard@gmail.com\">anaxkeyboard@gmail.com</a>"
 
 #: privacy
 msgid "Developer: Aleš Brunner, Czech Republic"
 msgstr "डेवलपर: Aleš Brunner, चेक गणराज्य"
 
 #: licenses
-msgid "Swajp – licenses and credits"
-msgstr "Swajp – लाइसेंस और लेखक"
+msgid "Anax Keyboard – licenses and credits"
+msgstr "Anax Keyboard – लाइसेंस और लेखक"
 
 #: licenses
 msgid "Licenses and credits"
 msgstr "लाइसेंस और लेखक"
 
 #: licenses
-msgid "Swajp uses the following data and libraries. Thanks to their authors."
+msgid "Anax uses the following data and libraries. Thanks to their authors."
 msgstr ""
-"Swajp नीचे दिए गए डेटा और लाइब्रेरी का इस्तेमाल करता है। इनके लेखकों का दिल से धन्यवाद।"
+"Anax नीचे दिए गए डेटा और लाइब्रेरी का इस्तेमाल करता है। इनके लेखकों का दिल से धन्यवाद।"
 

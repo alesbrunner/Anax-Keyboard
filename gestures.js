@@ -1,4 +1,4 @@
-/* Swajp – animované ukázky na webu: malá klávesnice jako v aplikaci, prst přehraje gesto,
+/* Anax Keyboard – animované ukázky na webu: malá klávesnice jako v aplikaci, prst přehraje gesto,
    v poli nahoře je vidět výsledek (text, označení, kurzor). Okénka: #gdemo (gesta), #cdemo (číselník a kalkulačka). */
 (function () {
   var en = (document.documentElement.lang || '').indexOf('cs') !== 0; // ostatní jazyky webu mají ukázky anglicky
@@ -108,7 +108,7 @@
         });
       });
     }
-    function dragonfly(x, y, w) { // klávesa Swajp: stejná vážka jako v aplikaci
+    function dragonfly(x, y, w) { // klávesa Anax: stejná vážka jako v aplikaci
       var sv = el('svg', {x: x + 1.5, y: y + 1, width: w - 3, height: RH - 4, viewBox: '12 18 84 72'}, kbG);
       sv.innerHTML = DRAGON;
     }
@@ -373,7 +373,7 @@
   var hello = L('Ahoj světe', 'Hello world'), hw = L('Ahoj ', 'Hello ');
 
   var GEST = [
-    {t: L('Psaní tahem', 'Swipe typing'), d: L('Táhni prstem přes písmena slova – Swajp ho pozná a mezeru přidá sám. Podobná slova nabídne v liště.', 'Slide over the letters of the word – Swajp recognises it and adds the space. Similar words are offered in the bar.'),
+    {t: L('Psaní tahem', 'Swipe typing'), d: L('Táhni prstem přes písmena slova – Anax ho pozná a mezeru přidá sám. Podobná slova nabídne v liště.', 'Slide over the letters of the word – Anax recognises it and adds the space. Similar words are offered in the bar.'),
       s: cat([['T', ''], ['W', 600]], swipe('super', 380), [['T', 'super '], ['B', en ? ['super', 'supper', 'superb'] : ['super', 'supr', 'superb']], ['W', 1600]])},
     {t: L('Jiné slovo z lišty', 'Another word from the bar'), d: L('Slova s podobným tahem (mám / nám / nás) najdeš v liště – klepnutím nahradíš vložené.', 'Words with a similar swipe (our / out / or) are in the bar – a tap replaces the inserted one.'),
       s: cat([['T', L('Řekni ', "Let's go ")], ['W', 500]], swipe(en ? 'our' : 'mam', 420), [['T', L('Řekni mám ', "Let's go our ")], ['B', en ? ['our', 'out', 'or', 'pour'] : ['mám', 'nám', 'nás', 'mam']], ['W', 1100]],
@@ -381,16 +381,16 @@
     {t: L('Velké písmeno', 'Capital letter'), d: L('Z prvního písmene vyjeď nad klávesnici a odtud rovnou na další písmeno (nevracej se zpět).', 'From the first letter go up above the keyboard and straight on to the next letter (don\'t go back).'),
       s: cat([['T', L('Byl jsem v ', 'I was in ')], ['W', 500], ['D', 'p'], ['M', 'p@0,-1.1', 360]], (en ? 'aris' : 'raze').split('').map(function (c) { return ['M', c, 380]; }),
         [['U'], ['T', L('Byl jsem v Praze ', 'I was in Paris ')], ['W', 1800]])},
-    {t: L('Kopírovat a vložit', 'Copy and paste'), d: L('Klepnutí na Swajp označí slovo. Tah ze Swajp na C zkopíruje, na V vloží, na X vyjme – jako Ctrl na počítači.', 'A tap on Swajp selects the word. Swajp → C copies, → V pastes, → X cuts – like Ctrl on a computer.'),
+    {t: L('Kopírovat a vložit', 'Copy and paste'), d: L('Klepnutí na Anax označí slovo. Tah z Anax na C zkopíruje, na V vloží, na X vyjme – jako Ctrl na počítači.', 'A tap on Anax selects the word. Anax → C copies, → V pastes, → X cuts – like Ctrl on a computer.'),
       s: cat([['T', hello], ['W', 500]], tap('star'), [['S', hw.length], ['W', 700], ['D', 'star'], ['G', 'c', L('Kopírovat', 'Copy')], ['M', 'c', 480], ['W', 200], ['U'], ['F', L('Zkopírováno', 'Copied')],
         ['W', 500], ['T', hello + ' '], ['W', 600], ['D', 'star'], ['G', 'v', L('Vložit', 'Paste')], ['M', 'v', 480], ['W', 200], ['U'], ['T', hello + ' ' + hello.split(' ')[1]], ['W', 1600]])},
-    {t: L('Zpět a znovu', 'Undo and redo'), d: L('Enter → mezerník vrátí poslední změnu, Swajp → mezerník ji vrátí zpět. Až 60 kroků (i Swajp → Z / Y).', 'Enter → space undoes the last change, Swajp → space redoes it. Up to 60 steps (also Swajp → Z / Y).'),
+    {t: L('Zpět a znovu', 'Undo and redo'), d: L('Enter → mezerník vrátí poslední změnu, Anax → mezerník ji vrátí zpět. Až 60 kroků (i Anax → Z / Y).', 'Enter → space undoes the last change, Anax → space redoes it. Up to 60 steps (also Anax → Z / Y).'),
       s: [['T', hello], ['W', 600], ['D', 'enter'], ['G', 'space', L('Zpět', 'Undo')], ['M', 'space', 520], ['W', 200], ['U'], ['T', hw], ['F', '↶'], ['W', 1100],
         ['D', 'star'], ['G', 'space', L('Znovu', 'Redo')], ['M', 'space', 520], ['W', 200], ['U'], ['T', hello], ['F', '↷'], ['W', 1600]]},
-    {t: L('Označit vše a odznačit', 'Select all and deselect'), d: L('Swajp → A označí celý text, Swajp → D označení zruší.', 'Swajp → A selects all text, Swajp → D removes the selection.'),
+    {t: L('Označit vše a odznačit', 'Select all and deselect'), d: L('Anax → A označí celý text, Anax → D označení zruší.', 'Anax → A selects all text, Anax → D removes the selection.'),
       s: [['T', L('Ahoj, jak se máš?', 'Hi, how are you?')], ['W', 600], ['D', 'star'], ['G', 'a', L('Označit vše', 'Select all')], ['M', 'a', 500], ['W', 200], ['U'], ['S', 0], ['W', 1300],
         ['D', 'star'], ['G', 'd', L('Odznačit', 'Deselect')], ['M', 'd', 500], ['W', 200], ['U'], ['N'], ['W', 1600]]},
-    {t: L('VELKÁ / malá', 'UPPER / lower case'), d: L('Swajp → Shift přepne slovo na VELKÁ písmena, Swajp → Shift → zpět na Swajp na První velké.', 'Swajp → Shift switches the word to UPPER case, Swajp → Shift → back to Swajp to First capital.'),
+    {t: L('VELKÁ / malá', 'UPPER / lower case'), d: L('Anax → Shift přepne slovo na VELKÁ písmena, Anax → Shift → zpět na Anax na První velké.', 'Anax → Shift switches the word to UPPER case, Anax → Shift → back to Anax to First capital.'),
       s: [['T', L('praha', 'london')], ['W', 600], ['D', 'star'], ['G', 'shift', L('VELKÁ', 'UPPER')], ['M', 'shift', 520], ['W', 200], ['U'], ['T', L('PRAHA', 'LONDON')], ['W', 1100],
         ['D', 'star'], ['M', 'shift', 450], ['G', 'star', L('První velké', 'First capital')], ['M', 'star', 450], ['W', 200], ['U'], ['T', L('Praha', 'London')], ['W', 1600]]},
     {t: L('Mazání slov a řádků', 'Deleting words and lines'), d: L('Táhni z ⌫ doleva – slova se označují jedno po druhém, tahem nahoru celé řádky. Puštěním se smažou.', 'Slide left from ⌫ – words get selected one by one, slide up for whole lines. Lift to delete.'),
@@ -460,7 +460,7 @@
         [['T', L('Ahoj ', 'The ')], ['B', null], ['W', 1600]])}
   ];
   var LANG = [
-    {t: L('Dva jazyky najednou', 'Two languages at once'), d: L('Zapni dva jazyky a piš bez přepínání – Swajp zná slova z obou.', 'Turn on two languages and type without switching – Swajp knows words from both.'),
+    {t: L('Dva jazyky najednou', 'Two languages at once'), d: L('Zapni dva jazyky a piš bez přepínání – Anax zná slova z obou.', 'Turn on two languages and type without switching – Anax knows words from both.'),
       s: cat([['Y', en ? 'English · Español' : 'Čeština · English'], ['T', L('Zítra mám ', 'Hola ')], ['W', 600]], swipe(en ? 'amigo' : 'meeting', 320),
         [['T', L('Zítra mám meeting ', 'Hola amigo ')], ['B', en ? ['amigo', 'amigos', 'amino'] : ['meeting', 'meetingu', 'meetingy']], ['W', 900]], swipe(en ? 'how' : 'pak', 380),
         [['T', L('Zítra mám meeting pak ', 'Hola amigo how ')], ['B', null], ['W', 500]], swipe(en ? 'are' : 'deadline', 300),
@@ -473,14 +473,14 @@
       s: cat([['Y', 'Hindi'], ['T', ''], ['W', 600]], swipe('namaste', 300), [['T', 'नमस्ते '], ['B', ['नमस्ते', 'नमस्कार', 'namaste']], ['W', 900]],
         swipe('kaise', 340), [['T', 'नमस्ते कैसे '], ['B', ['कैसे', 'कैसी', 'kaise']], ['W', 800]], swipe('ho', 420), [['T', 'नमस्ते कैसे हो '], ['B', ['हो', 'हैं', 'ho']], ['W', 1800]])}
   ];
-  var CLIPS = [L('Ahoj, jak se máš?', 'Hi, how are you?'), 'swajp.keyboard@gmail.com', L('Nákup: chleba, mléko, máslo', 'Shopping: bread, milk, butter'), L('Sraz v 18:00 u kina', 'Meet at 6 pm at the cinema')];
+  var CLIPS = [L('Ahoj, jak se máš?', 'Hi, how are you?'), 'anaxkeyboard@gmail.com', L('Nákup: chleba, mléko, máslo', 'Shopping: bread, milk, butter'), L('Sraz v 18:00 u kina', 'Meet at 6 pm at the cinema')];
   var CLIP = [
     {t: L('Historie schránky', 'Clipboard history'), d: L('Podrž Enter a vyber schránku: posledních 30 zkopírovaných textů. Klepnutím vložíš, špendlíkem připneš. Hesla se nikdy neukládají.', 'Hold Enter and pick the clipboard: your last 30 copied texts. Tap to paste, pin to keep. Passwords are never stored.'),
       s: [['T', 'E-mail: '], ['W', 600], ['D', 'enter'], ['W', 550], ['O', 'enter', ['#emoji', '#clip']], ['W', 400], ['M', 'pop1', 380], ['W', 400], ['U'], ['Q', CLIPS], ['W', 1100],
-        ['D', 'clip1'], ['W', 130], ['U'], ['W', 150], ['Q', null], ['T', 'E-mail: swajp.keyboard@gmail.com'], ['W', 1800]]}
+        ['D', 'clip1'], ['W', 130], ['U'], ['W', 150], ['Q', null], ['T', 'E-mail: anaxkeyboard@gmail.com'], ['W', 1800]]}
   ];
   var VOICE = [
-    {t: L('Diktování', 'Dictation'), d: L('Podrž Swajp a vyber mikrofon. Mluv – text se píše rovnou. Velký zelený kruh diktování ukončí, vpravo přepneš model.', 'Hold Swajp and pick the microphone. Speak – the text appears right away. The big green circle stops, the models are on the right.'),
+    {t: L('Diktování', 'Dictation'), d: L('Podrž Anax a vyber mikrofon. Mluv – text se píše rovnou. Velký zelený kruh diktování ukončí, vpravo přepneš model.', 'Hold Anax and pick the microphone. Speak – the text appears right away. The big green circle stops, the models are on the right.'),
       s: (function () {
         var words = L('Ahoj, zítra se uvidíme v kavárně.', 'Hi, see you tomorrow at the café.').split(' '), a = [['T', ''], ['W', 500], ['D', 'star'], ['W', 600], ['O', 'star', ['#mic', '#set', '#size']], ['W', 700], ['U'], ['V', 1], ['W', 700], ['V', 2]];
         for (var i = 1; i <= words.length; i++) a.push(['T', words.slice(0, i).join(' ')], ['W', 420]);
