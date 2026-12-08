@@ -173,11 +173,11 @@ msgid "Take your learned words to your new phone."
 msgstr ""
 
 #: index
-msgid "Typing free forever, Anax Pro 14 days free."
+msgid "No internet, no ads, no tracking."
 msgstr ""
 
 #: index
-msgid "No internet, no ads, no tracking."
+msgid "Typing free forever, Anax Pro 14 days free."
 msgstr ""
 
 #: index (atribut / attribute)
@@ -425,7 +425,7 @@ msgid "Dictation"
 msgstr ""
 
 #: index
-msgid "Hears you. Tells no one."
+msgid "Dragonflies are deaf – this one hears you even offline."
 msgstr ""
 
 #: index
@@ -434,16 +434,16 @@ msgid ""
 msgstr ""
 
 #: index
-msgid "Every word takes wing."
+msgid "Give your eyes a rest. It reads even long texts to you."
 msgstr ""
 
 #: index
 msgid ""
-"Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for checking a long message before you send it."
+"Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for reading articles and long messages in a conversation, or for checking a message before you send it."
 msgstr ""
 
 #: index
-msgid "Eyes like a dragonfly – thirty thousand lenses that miss no letter."
+msgid "Nothing escapes its 30,000 lenses. Not even the text you need to copy."
 msgstr ""
 
 #: index
@@ -461,12 +461,35 @@ msgid ""
 msgstr ""
 
 #: index
-msgid "Every dragonfly flies. Only one is the emperor."
+msgid ""
+"A dragonfly can cross the sea. Your learned words and typing style can cross to your new phone."
 msgstr ""
 
 #: index
 msgid ""
-"Anax is free in Google Play. All Anax Pro features are yours to try free for 14 days from installation. After that only the Anax Pro features lock – typing keeps working, and Anax Pro is unlocked with a single in-app purchase."
+"Settings, your own words and everything Anax has learned from your typing go into a single file – load it on your new phone and Anax types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
+msgstr ""
+
+#: index
+msgid "You’re the hunter, never the prey."
+msgstr ""
+
+#: index
+msgid ""
+"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Anax has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
+msgstr ""
+
+#: index
+msgid "Privacy policy →"
+msgstr ""
+
+#: index
+msgid "There are many kinds of dragonflies. Only one is the emperor."
+msgstr ""
+
+#: index
+msgid ""
+"Anax is free at its core. You can try the professional features free for 14 days. If you like them and get used to them, you can buy Anax Pro."
 msgstr ""
 
 #: index
@@ -507,6 +530,10 @@ msgstr ""
 
 #: index
 msgid "Number pad and symbols"
+msgstr ""
+
+#: index
+msgid "Keyboard size (tablet, left/right, floating)"
 msgstr ""
 
 #: index
@@ -558,34 +585,7 @@ msgid "Read text from a photo"
 msgstr ""
 
 #: index
-msgid "Keyboard size (tablet, left/right, floating)"
-msgstr ""
-
-#: index
 msgid "Themes and custom colours"
-msgstr ""
-
-#: index
-msgid ""
-"A dragonfly can cross the sea. Your learned words and typing style can cross to your new phone."
-msgstr ""
-
-#: index
-msgid ""
-"Settings, your own words and everything Anax has learned from your typing go into a single file – load it on your new phone and Anax types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
-msgstr ""
-
-#: index
-msgid "You’re the hunter, never the prey."
-msgstr ""
-
-#: index
-msgid ""
-"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Anax has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
-msgstr ""
-
-#: index
-msgid "Privacy policy →"
 msgstr ""
 
 #: index

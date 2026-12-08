@@ -19,7 +19,7 @@
     var view = box.querySelector('.gview'), dots = box.querySelector('.gdots'), cap = box.querySelector('.gcap');
     var v = document.createElement('video');
     v.muted = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.setAttribute('muted', ''); v.preload = 'none';
-    v.className = 'gvid';
+    v.className = 'gvid'; v.disablePictureInPicture = true; v.setAttribute('disablepictureinpicture', ''); v.setAttribute('disableremoteplayback', '');
     view.appendChild(v);
     var cur = 0, vis = false;
     ids.forEach(function (id, i) {
@@ -57,32 +57,43 @@
   var gal = document.querySelector('.hgal');
   if (gal) {
     var hb = gal.querySelector('.hbox'), sl = [].slice.call(gal.querySelectorAll('.hs')), playBtn = gal.querySelector('.hplay');
-    var i = 0, timer = null, running = false, open = false;
+    var hd = gal.querySelector('.hdots');
+    var i = 0, timer = null, running = false, open = false, busy = false, FADE = 900, HOLD = 2000;
     function vid(s) { return s.querySelector('video'); }
-    function show(k) {
-      var s = sl[k], v = vid(s);
-      s.classList.add('on');
-      hb.classList.toggle('vid', !!v);
-      if (v) {
-        if (!v.src) v.src = v.getAttribute('data-src');
-        try { v.currentTime = 0; } catch (e) {}
-        var p = v.play(); if (p && p.catch) p.catch(function () {});
-      }
+    function load(k) { var v = vid(sl[k]); if (v && !v.src) { v.preload = 'auto'; v.src = v.getAttribute('data-src'); v.load(); } }
+    function ready(v, cb) {                       // počkej, až je video připravené (max 1,5 s), ať je vidět i rozsvícení
+      if (!v || v.readyState >= 3) { cb(); return; }
+      var done = false, t = setTimeout(go, 1500);
+      function go() { if (done) return; done = true; clearTimeout(t); v.removeEventListener('canplay', go); cb(); }
+      v.addEventListener('canplay', go);
     }
-    function step() {
-      if (!running || open) return;
+    sl.forEach(function (s, k) {
+      var b = document.createElement('button'); b.setAttribute('aria-label', (k + 1) + '');
+      b.onclick = function () { if (k !== i) to(k, true); }; hd.appendChild(b);
+    });
+    function dots() { [].forEach.call(hd.children, function (b, k) { b.className = k === i ? 'on' : ''; }); }
+    function to(k, user) {
+      if (busy) return; busy = true; clearTimeout(timer);
       var old = sl[i];
-      old.classList.remove('on');                 // ztmavení
-      hb.classList.remove('vid');
-      timer = setTimeout(function () {
-        var v = vid(old); if (v) v.pause();
-        i = (i + 1) % sl.length;
-        show(i);
-        timer = setTimeout(step, 2000 + 450);
-      }, 450);
+      old.classList.remove('on'); hb.classList.remove('vid');          // ztmavení
+      i = k; dots(); load(k);
+      setTimeout(function () {
+        var ov = vid(old); if (ov) ov.pause();
+        var s = sl[k], v = vid(s);
+        ready(v, function () {
+          if (v) { try { v.currentTime = 0; } catch (e) {} var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+          s.classList.add('on'); hb.classList.toggle('vid', !!v);         // rozsvícení
+          busy = false;
+          load((k + 1) % sl.length);
+          if (running && !open) timer = setTimeout(next, FADE + HOLD);
+        });
+      }, FADE);
     }
-    function start() { if (running || sl.length < 2 || reduce) return; running = true; timer = setTimeout(step, 2000); }
+    function next() { if (running && !open) to((i + 1) % sl.length); }
+    function start() { if (running || sl.length < 2 || reduce) return; running = true; load(1); timer = setTimeout(next, HOLD); }
     function stop() { running = false; clearTimeout(timer); }
+    dots();
+    if (sl.length < 2) hd.style.display = 'none';
     onVisible(gal, function (on) { if (on) start(); else stop(); });
 
     // ▶ = celé video přes celou obrazovku (YouTube, nebo soubor)
@@ -98,7 +109,7 @@
         m.src = 'https://www.youtube-nocookie.com/embed/' + yt + '?autoplay=1&rel=0&modestbranding=1';
         m.allow = 'autoplay; fullscreen; picture-in-picture'; m.setAttribute('allowfullscreen', '');
       } else {
-        m = document.createElement('video'); m.controls = true; m.autoplay = true; m.playsInline = true;
+        m = document.createElement('video'); m.controls = true; m.disablePictureInPicture = true; m.autoplay = true; m.playsInline = true;
         m.src = full || vid(s).getAttribute('data-src');
       }
       lb.appendChild(m); lb.appendChild(x); document.body.appendChild(lb);

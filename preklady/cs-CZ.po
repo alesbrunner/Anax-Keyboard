@@ -176,12 +176,12 @@ msgid "Take your learned words to your new phone."
 msgstr "Naučená slova si přeneseš do nového telefonu."
 
 #: index
-msgid "Typing free forever, Anax Pro 14 days free."
-msgstr "Psaní zdarma navždy, Anax Pro 14 dní zdarma."
-
-#: index
 msgid "No internet, no ads, no tracking."
 msgstr "Bez internetu, bez reklam a sledování."
+
+#: index
+msgid "Typing free forever, Anax Pro 14 days free."
+msgstr "Psaní zdarma navždy, Anax Pro 14 dní zdarma."
 
 #: index (atribut / attribute)
 msgid "Previous"
@@ -439,8 +439,8 @@ msgid "Dictation"
 msgstr "Diktování"
 
 #: index
-msgid "Hears you. Tells no one."
-msgstr "Slyší tě. Nikomu to neřekne."
+msgid "Dragonflies are deaf – this one hears you even offline."
+msgstr "Přestože jsou hluché, tato tě uslyší i bez připojení."
 
 #: index
 msgid ""
@@ -449,18 +449,18 @@ msgstr ""
 "Podrž klávesu Anax a vyber mikrofon – text se píše, jak mluvíš. Řeč se mění na text přímo v telefonu (modely Parakeet a Omnilingual), bez internetu. Když chceš, můžeš místo toho použít rozpoznávání Google. Rozpoznaná slova se ověřují podle slovníku."
 
 #: index
-msgid "Every word takes wing."
-msgstr "Každé slovo dostane křídla."
+msgid "Give your eyes a rest. It reads even long texts to you."
+msgstr "Dopřej svým očím odpočinek. Přečte ti i dlouhé texty."
 
 #: index
 msgid ""
-"Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for checking a long message before you send it."
+"Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for reading articles and long messages in a conversation, or for checking a message before you send it."
 msgstr ""
-"Podrž klávesu Anax a vyber reproduktor – Anax přečte text v poli nahlas hlasem tvého telefonu a zvýrazní právě čtené slovo. Klepnutím na slovo začne číst od něj, můžeš přeskakovat dopředu i zpět a rychlost nastavíš od 0,75× do 2×. Hodí se na kontrolu dlouhé zprávy, než ji odešleš."
+"Podrž klávesu Anax a vyber reproduktor – Anax přečte text v poli nahlas hlasem tvého telefonu a zvýrazní právě čtené slovo. Klepnutím na slovo začne číst od něj, můžeš přeskakovat dopředu i zpět a rychlost nastavíš od 0,75× do 2×. Hodí se na čtení článků a dlouhých zpráv v konverzaci nebo jako kontrola zprávy, než ji odešleš."
 
 #: index
-msgid "Eyes like a dragonfly – thirty thousand lenses that miss no letter."
-msgstr "Oči jako vážka – třicet tisíc čoček, kterým neunikne žádné písmeno."
+msgid "Nothing escapes its 30,000 lenses. Not even the text you need to copy."
+msgstr "Jejím 30 000 čočkám nic neunikne. Ani text, který potřebuješ opsat."
 
 #: index
 msgid ""
@@ -479,14 +479,40 @@ msgstr ""
 "Podrž Enter a vyber schránku: posledních 30 zkopírovaných textů máš vždy po ruce – klepnutím vložíš, špendlíkem připneš ty, které chceš nechat. Hesla, kódy a text označený jako citlivý se nikdy neukládají a historie se sama smaže po době, kterou si zvolíš."
 
 #: index
-msgid "Every dragonfly flies. Only one is the emperor."
-msgstr "Létá každá vážka. Králem je jen jedna."
+msgid ""
+"A dragonfly can cross the sea. Your learned words and typing style can cross to your new phone."
+msgstr ""
+"Šídlo může přeletět i moře. Tvoje naučená slova i styl psaní mohou přeletět do nového telefonu."
 
 #: index
 msgid ""
-"Anax is free in Google Play. All Anax Pro features are yours to try free for 14 days from installation. After that only the Anax Pro features lock – typing keeps working, and Anax Pro is unlocked with a single in-app purchase."
+"Settings, your own words and everything Anax has learned from your typing go into a single file – load it on your new phone and Anax types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
 msgstr ""
-"Anax je v Google Play zdarma. Všechny funkce Anax Pro si 14 dní od instalace vyzkoušíš zdarma. Pak se zamknou jen funkce Anax Pro – psaní funguje dál a Anax Pro odemkne jednorázový nákup v aplikaci."
+"Nastavení, vlastní slova i všechno, co s Anax naučil z tvého psaní, uložíš do jednoho souboru a v novém telefonu ho načteš – Anax tam rovnou píše jako ten tvůj. Soubor máš u sebe ty: nic nejde přes internet ani do cloudu."
+
+#: index
+msgid "You’re the hunter, never the prey."
+msgstr "Ty jsi lovec, nikdy kořist."
+
+#: index
+msgid ""
+"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Anax has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
+msgstr ""
+"<strong class=\"story\">Žádné sledování, maximální soukromí. </strong>Anax nemá oprávnění k internetu. Nic z toho, co napíšeš nebo nadiktuješ offline, nemůže opustit telefon. Žádné reklamy, žádná analytika. V polích pro heslo se nic neučí ani neukládá."
+
+#: index
+msgid "Privacy policy →"
+msgstr "Zásady ochrany soukromí →"
+
+#: index
+msgid "There are many kinds of dragonflies. Only one is the emperor."
+msgstr "Je spousta druhů vážek, králem je jen jedna."
+
+#: index
+msgid ""
+"Anax is free at its core. You can try the professional features free for 14 days. If you like them and get used to them, you can buy Anax Pro."
+msgstr ""
+"Anax je v základu zdarma. Profesionální funkce si můžeš zkoušet zdarma 14 dní. Pokud tě zaujmou a naučíš se je využívat, můžeš koupit Anax Pro."
 
 #: index
 msgid "Free forever"
@@ -527,6 +553,10 @@ msgstr "Seznam smajlíků (podržení Enteru)"
 #: index
 msgid "Number pad and symbols"
 msgstr "Číselník a znaky"
+
+#: index
+msgid "Keyboard size (tablet, left/right, floating)"
+msgstr "Velikost klávesnice (tablet, vlevo/vpravo, plovoucí)"
 
 #: index
 msgid "Everything in Anax Free, plus"
@@ -578,38 +608,8 @@ msgid "Read text from a photo"
 msgstr "Načíst text z fotky"
 
 #: index
-msgid "Keyboard size (tablet, left/right, floating)"
-msgstr "Velikost klávesnice (tablet, vlevo/vpravo, plovoucí)"
-
-#: index
 msgid "Themes and custom colours"
 msgstr "Motivy a vlastní barvy"
-
-#: index
-msgid ""
-"A dragonfly can cross the sea. Your learned words and typing style can cross to your new phone."
-msgstr ""
-"Šídlo může přeletět i moře. Tvoje naučená slova i styl psaní mohou přeletět do nového telefonu."
-
-#: index
-msgid ""
-"Settings, your own words and everything Anax has learned from your typing go into a single file – load it on your new phone and Anax types like yours right away. The file stays with you: nothing goes over the internet or to the cloud."
-msgstr ""
-"Nastavení, vlastní slova i všechno, co s Anax naučil z tvého psaní, uložíš do jednoho souboru a v novém telefonu ho načteš – Anax tam rovnou píše jako ten tvůj. Soubor máš u sebe ty: nic nejde přes internet ani do cloudu."
-
-#: index
-msgid "You’re the hunter, never the prey."
-msgstr "Ty jsi lovec, nikdy kořist."
-
-#: index
-msgid ""
-"<strong class=\"story\">Zero tracking, maximum privacy. </strong>Anax has no internet permission. Nothing you type or dictate offline can leave your phone. No ads, no analytics. Nothing is learned or stored in password fields."
-msgstr ""
-"<strong class=\"story\">Žádné sledování, maximální soukromí. </strong>Anax nemá oprávnění k internetu. Nic z toho, co napíšeš nebo nadiktuješ offline, nemůže opustit telefon. Žádné reklamy, žádná analytika. V polích pro heslo se nic neučí ani neukládá."
-
-#: index
-msgid "Privacy policy →"
-msgstr "Zásady ochrany soukromí →"
 
 #: index
 msgid ""
