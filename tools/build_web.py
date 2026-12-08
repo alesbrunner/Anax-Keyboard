@@ -52,6 +52,12 @@ def kbbar(html, d, lang):
     html = KBBAR.sub(rep, html)
     if lang != 'en-US' and lang in NAMES: html = KBLANG.sub(lambda m: m.group(1) + NAMES[lang][1] + m.group(3), html)
     return html
+def hero(html, lang):
+    """Obrázek klávesnice na úvodu: media/hero/<jazyk>.webp (lišta ve svém jazyce), když existuje; jinak anglický."""
+    def rep(m):
+        f = f'media/hero/{lang}{m.group(1) or ""}.webp'
+        return '../' + f if os.path.exists(os.path.join(SITE, f)) else m.group(0)
+    return re.sub(r'\.\./media/hero/en-US(-light)?\.webp', rep, html)
 def keep_set():
     f = os.path.join(PO_DIR, 'neprekladat.txt')
     return {l.rstrip('\n') for l in open(f, encoding='utf-8') if l.strip() and not l.startswith('#')} if os.path.exists(f) else set()
@@ -327,6 +333,7 @@ def build(out):
             html = open(f'{SITE}/en-US/{page}', encoding='utf-8').read()
             html = translate(html, d, keep)
             html = kbbar(html, d, lang)
+            html = hero(html, lang)
             html = re.sub(r'<html lang="[^"]*"', f'<html lang="{lang}"', html, count=1)
             alt = ''.join(f'<link rel="alternate" hreflang="{c}" href="../{c}/{page}">' for c in ls)
             html = HREFLANG.sub(alt + '\n', html, count=1) if HREFLANG.search(html) else html.replace('</title>', '</title>' + alt, 1)
