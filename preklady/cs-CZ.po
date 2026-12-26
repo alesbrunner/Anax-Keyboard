@@ -404,7 +404,7 @@ msgstr "Zachyť emoci v letu."
 msgid ""
 "Swipe or type a word – like “heart”, “beer” or “sad” – and Anax offers the emoji in the suggestion bar. The :) shortcut works too, or simply pick one from the list."
 msgstr ""
-"Napiš tahem nebo ťukáním slovo – třeba „srdce“, „pivo“ nebo „smutný“ – an Anax ti v liště nabídne smajlíka. Funguje i zkratka :) tahem J → H, nebo si ho vyber ze seznamu."
+"Napiš tahem nebo ťukáním slovo – třeba „srdce“, „pivo“ nebo „smutný“ – a Anax ti v liště nabídne smajlíka. Funguje i zkratka :) tahem V → H, nebo si ho vyber ze seznamu."
 
 #: index
 msgid "Typing language"

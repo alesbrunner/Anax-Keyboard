@@ -14,8 +14,10 @@
 
   // ------------------------------------------------------------ rozložení (šířky v klávesách, řada = 10)
   var R0 = en ? 'qwertyuiop' : 'qwertzuiop', R2 = en ? 'zxcvbnm' : 'yxcvbnm';
-  var HINT = {q: '1', w: '2', e: '3', r: '4', t: '5', u: '7', i: '8', o: '9', p: '0', j: ':', h: ')',
-    x: '!', c: '#', v: '=', b: '/', n: '+', m: '?'};
+  // horní řada čísla (web je bez řady čísel), dál znaky z rohů jako v aplikaci (od 1.79)
+  var HINT = {q: '1', w: '2', e: '3', r: '4', t: '5', u: '7', i: '8', o: '9', p: '0',
+    a: '@', s: '#', d: '€', f: '_', g: '(', h: ')', j: '-', k: '+', l: '&',
+    x: '"', c: "'", v: ':', b: ';', n: '!', m: '?'};
   HINT[en ? 'y' : 'z'] = '6'; HINT[en ? 'z' : 'y'] = '*';
   function k(id, w, lab, kind, sub) { return {id: id, w: w, lab: lab, kind: kind || 0, sub: sub}; }
   var EL = {X: ['✂', L('Vyjmout', 'Cut')], U: ['↑', L('Nahoru', 'Up')], V: ['⎘', L('Vložit', 'Paste')], H: ['⇤', L('Začátek', 'Start')],
@@ -405,11 +407,11 @@
         a.push(['W', 300], ['M', 'space@-2.4,-1', 400], ['C', Math.min(n - 4 - tx.indexOf('\n') - 1, tx.indexOf('\n'))], ['W', 700], ['M', 'space@-2.4', 400], ['C', n - 4], ['W', 600], ['U'], ['W', 1200]);
         return a;
       })()},
-    {t: L('Znak z rohu klávesy', 'Character from the key corner'), d: L('Tah z písmene na mezerník napíše znak z jeho rohu: M → ?, X → !', 'A swipe from a letter to the space bar types its corner character: M → ?, X → !'),
+    {t: L('Znak z rohu klávesy', 'Character from the key corner'), d: L('Tah z písmene na mezerník napíše znak z jeho rohu: M → ?, N → !', 'A swipe from a letter to the space bar types its corner character: M → ?, N → !'),
       s: [['T', L('Jak se máš', 'How are you')], ['W', 600], ['D', 'm'], ['G', 'space', '?'], ['M', 'space', 480], ['W', 200], ['U'], ['T', L('Jak se máš? ', 'How are you? ')], ['W', 1000],
-        ['D', 'x'], ['G', 'space', '!'], ['M', 'space', 520], ['W', 200], ['U'], ['T', L('Jak se máš?! ', 'How are you?! ')], ['W', 1600]]},
-    {t: L('Smajlíci', 'Emoji'), d: L('J → H napíše :) a lišta nabídne 🙂. Napiš slovo jako pivo, srdce nebo smutný – smajlík se nabídne taky.', 'J → H types :) and the bar offers 🙂. Type a word like beer, heart or sad – an emoji is offered too.'),
-      s: cat([['T', L('Ahoj ', 'Hi ')], ['W', 500], ['D', 'j'], ['G', 'h', ':)'], ['M', 'h', 480], ['W', 200], ['U'], ['T', L('Ahoj :)', 'Hi :)')], ['B', [':)', '🙂', '😊', '😉']], ['W', 1000]],
+        ['D', 'n'], ['G', 'space', '!'], ['M', 'space', 520], ['W', 200], ['U'], ['T', L('Jak se máš?! ', 'How are you?! ')], ['W', 1600]]},
+    {t: L('Smajlíci', 'Emoji'), d: L('V → H napíše :) a lišta nabídne 🙂. Napiš slovo jako pivo, srdce nebo smutný – smajlík se nabídne taky.', 'V → H types :) and the bar offers 🙂. Type a word like beer, heart or sad – an emoji is offered too.'),
+      s: cat([['T', L('Ahoj ', 'Hi ')], ['W', 500], ['D', 'v'], ['G', 'h', ':)'], ['M', 'h', 480], ['W', 200], ['U'], ['T', L('Ahoj :)', 'Hi :)')], ['B', [':)', '🙂', '😊', '😉']], ['W', 1000]],
         tap('bar1'), [['T', L('Ahoj 🙂 ', 'Hi 🙂 ')], ['B', null], ['W', 700]], swipe(en ? 'beer' : 'pivo', 360),
         [['T', L('Ahoj 🙂 pivo', 'Hi 🙂 beer')], ['B', en ? ['beer', '🍺', '🍻', 'been'] : ['pivo', '🍺', '🍻', 'piva']], ['W', 1000]], tap('bar1'), [['T', L('Ahoj 🙂 🍺', 'Hi 🙂 🍺')], ['B', null], ['W', 1600]])},
     {t: L('Úpravy textu – klávesa [I]', 'Text editing – the [I] key'), d: L('Klepnutí na [I] otevře úpravy: šipky, Označit (šipky pak označují), Kopírovat, Vyjmout, Vložit, Zpět a Znovu.', 'Tapping [I] opens editing: arrows, Select (the arrows then select), Copy, Cut, Paste, Undo and Redo.'),
