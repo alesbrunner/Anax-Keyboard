@@ -69,7 +69,7 @@ msgstr "Dil paketleri"
 
 #: index (atribut / attribute)
 msgid "Play video"
-msgstr ""
+msgstr "Videoyu oynat"
 
 #: index
 msgid "Features"
@@ -145,19 +145,19 @@ msgstr "Konuşmayı doğrudan telefonunda metne çevirir."
 
 #: index privacy
 msgid "Read aloud"
-msgstr ""
+msgstr "Sesli okuma"
 
 #: index
 msgid "Any text read out to you, word by word."
-msgstr ""
+msgstr "Her metni size kelime kelime okur."
 
 #: index privacy
 msgid "Text from a photo"
-msgstr ""
+msgstr "Fotoğraftan metin"
 
 #: index
 msgid "Snap a sign or a page, get editable text."
-msgstr ""
+msgstr "Tabela veya sayfanın fotoğrafını çekin, düzenlenebilir metin alın."
 
 #: index
 msgid "Clipboard history"
@@ -181,7 +181,7 @@ msgstr "İnternet yok, reklam yok, takip yok."
 
 #: index
 msgid "Typing free forever, Anax Pro 14 days free."
-msgstr ""
+msgstr "Yazmak sonsuza dek ücretsiz, Anax Pro 14 gün ücretsiz."
 
 #: index
 msgid "Screenshots"
@@ -205,7 +205,7 @@ msgstr "Büyük harf"
 
 #: index
 msgid "Join without a space"
-msgstr ""
+msgstr "Boşluksuz birleştirme"
 
 #: index
 msgid "Character from the key corner"
@@ -213,7 +213,7 @@ msgstr "Tuş köşesindeki karakter"
 
 #: index
 msgid "Accents and characters"
-msgstr ""
+msgstr "Aksanlar ve karakterler"
 
 #: index
 msgid "Glide over the keys like a dragonfly."
@@ -247,7 +247,7 @@ msgstr ""
 
 #: index
 msgid "Copy, cut, paste"
-msgstr ""
+msgstr "Kopyala, kes, yapıştır"
 
 #: index
 msgid "Undo and redo"
@@ -255,7 +255,7 @@ msgstr "Geri al ve yinele"
 
 #: index
 msgid "Selecting a word, line and paragraph"
-msgstr ""
+msgstr "Kelime, satır ve paragraf seçme"
 
 #: index
 msgid "Select all and deselect"
@@ -263,15 +263,15 @@ msgstr "Tümünü seç ve seçimi kaldır"
 
 #: index
 msgid "Upper and lower case"
-msgstr ""
+msgstr "Büyük ve küçük harf"
 
 #: index
 msgid "Case of selected text"
-msgstr ""
+msgstr "Seçili metnin harf büyüklüğü"
 
 #: index
 msgid "Shift and CAPS LOCK"
-msgstr ""
+msgstr "Shift ve CAPS LOCK"
 
 #: index
 msgid "Deleting words and lines"
@@ -287,19 +287,19 @@ msgstr "Metin düzenleme – [I] tuşu"
 
 #: index
 msgid "Selecting in text editing"
-msgstr ""
+msgstr "Metin düzenlemede seçme"
 
 #: index
 msgid "Start and end of line, paragraph and text"
-msgstr ""
+msgstr "Satır, paragraf ve metnin başı ve sonu"
 
 #: index
 msgid "Find"
-msgstr ""
+msgstr "Bul"
 
 #: index
 msgid "Hiding the keyboard"
-msgstr ""
+msgstr "Klavyeyi gizleme"
 
 #: index
 msgid "Agile in the air, agile in your text."
@@ -353,7 +353,7 @@ msgstr ""
 
 #: index
 msgid "Size and position"
-msgstr ""
+msgstr "Boyut ve konum"
 
 #: index
 msgid "Taller"
@@ -361,11 +361,11 @@ msgstr "Daha yüksek"
 
 #: index
 msgid "One-handed"
-msgstr ""
+msgstr "Tek el"
 
 #: index
 msgid "Tablet (split)"
-msgstr ""
+msgstr "Tablet (bölünmüş)"
 
 #: index
 msgid "Spread your wings, or fold them out of the way."
@@ -399,7 +399,7 @@ msgstr ""
 
 #: index
 msgid "Emoji panel"
-msgstr ""
+msgstr "Emoji paneli"
 
 #: index
 msgid "Catch your emotion mid-air."
@@ -413,7 +413,7 @@ msgstr ""
 
 #: index
 msgid "Typing language"
-msgstr ""
+msgstr "Yazma dili"
 
 #: index
 msgid "Two languages at once"
@@ -445,7 +445,7 @@ msgstr "Dikte"
 
 #: index
 msgid "Dragonflies are deaf – this one hears you even offline."
-msgstr ""
+msgstr "Yusufçuklar sağırdır – bu ise sizi çevrimdışı bile duyar."
 
 #: index
 msgid ""
@@ -455,21 +455,23 @@ msgstr ""
 
 #: index
 msgid "Give your eyes a rest. It reads even long texts to you."
-msgstr ""
+msgstr "Gözlerinizi dinlendirin. Uzun metinleri bile size okur."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for reading articles and long messages in a conversation, or for checking a message before you send it."
 msgstr ""
+"Anax tuşunu basılı tutun ve hoparlörü seçin – Anax alandaki metni telefonunuzun sesiyle sesli okur ve okunan kelimeyi vurgular. Oradan başlamak için herhangi bir kelimeye dokunun, ileri geri atlayın ve hızı 0,75× ile 2× arasında ayarlayın. Makaleleri ve bir sohbetteki uzun mesajları okumak ya da göndermeden önce bir mesajı kontrol etmek için kullanışlıdır."
 
 #: index
 msgid "Nothing escapes its 30,000 lenses. Not even the text you need to copy."
-msgstr ""
+msgstr "30.000 merceğinden hiçbir şey kaçmaz. Kopyalamanız gereken metin bile."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the camera: photograph a document, a sign or a screen, or choose a picture. The text is recognised right on your phone, with no internet. Fix what you need, then insert it into the field or copy all of it or just a selection. Another photo adds its text below."
 msgstr ""
+"Anax tuşunu basılı tutun ve kamerayı seçin: bir belgenin, tabelanın veya ekranın fotoğrafını çekin ya da bir resim seçin. Metin doğrudan telefonda, internetsiz tanınır. Gerekeni düzeltin, sonra alana ekleyin ya da tümünü veya yalnızca bir seçimi kopyalayın. Yeni bir fotoğraf kendi metnini altına ekler."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -509,108 +511,109 @@ msgstr "Gizlilik politikası →"
 
 #: index
 msgid "There are many kinds of dragonflies. Only one is the emperor."
-msgstr ""
+msgstr "Pek çok yusufçuk türü vardır. Yalnızca biri imparatordur."
 
 #: index
 msgid ""
 "Anax is free at its core. You can try the professional features free for 14 days. If you like them and get used to them, you can buy Anax Pro."
 msgstr ""
+"Anax özünde ücretsizdir. Profesyonel özellikleri 14 gün ücretsiz deneyebilirsiniz. Beğenir ve alışırsanız Anax Pro’yu satın alabilirsiniz."
 
 #: index
 msgid "Free forever"
-msgstr ""
+msgstr "Sonsuza dek ücretsiz"
 
 #: index
 msgid "Swipe and tap typing"
-msgstr ""
+msgstr "Kaydırarak ve dokunarak yazma"
 
 #: index
 msgid "Word suggestions"
-msgstr ""
+msgstr "Kelime önerileri"
 
 #: index
 msgid "Automatic learning of your typing style"
-msgstr ""
+msgstr "Yazma tarzının otomatik öğrenilmesi"
 
 #: index
 msgid "Managing added words and export"
-msgstr ""
+msgstr "Eklenen kelimeleri yönetme ve dışa aktarma"
 
 #: index
 msgid "Changing the letter case of a selected word"
-msgstr ""
+msgstr "Seçili kelimenin harf boyutunu değiştirme"
 
 #: index
 msgid "Moving the cursor sideways with the space bar"
-msgstr ""
+msgstr "Imleci boşluk tuşuyla yana kaydırma"
 
 #: index
 msgid "Deleting by words with a swipe from ⌫"
-msgstr ""
+msgstr "⌫'den kaydırarak kelime kelime silme"
 
 #: index
 msgid "The emoji list (hold Enter)"
-msgstr ""
+msgstr "Emoji listesi (Enter'ı basılı tut)"
 
 #: index
 msgid "Number pad and symbols"
-msgstr ""
+msgstr "Sayı tuş takımı ve semboller"
 
 #: index
 msgid "Keyboard size (tablet, left/right, floating)"
-msgstr ""
+msgstr "Klavye boyutu (tablet, sol/sağ, yüzen)"
 
 #: index
 msgid "Everything in Anax Free, plus"
-msgstr ""
+msgstr "Anax Free’deki her şey, artı"
 
 #: index
 msgid "Anax gestures (select, copy, formatting, letter case, undo and redo)"
-msgstr ""
+msgstr "Anax hareketleri (seç, kopyala, biçimlendirme, harf boyutu, geri al ve yinele)"
 
 #: index
 msgid "Advanced text editing (the [I] key)"
-msgstr ""
+msgstr "Gelişmiş metin işleme ([I] tuşu)"
 
 #: index
 msgid "Selecting a line and paragraph with the Anax key"
-msgstr ""
+msgstr "Anax tuşuyla satır ve paragraf seçme"
 
 #: index
 msgid "Moving the cursor up and down"
-msgstr ""
+msgstr "İmleci yukarı ve aşağı taşıma"
 
 #: index
 msgid "Deleting and selecting by lines"
-msgstr ""
+msgstr "Satır satır silme ve seçme"
 
 #: index
 msgid "Quick insertion of corner characters by swiping to the space bar"
-msgstr ""
+msgstr "Tuş köşelerindeki karakterleri boşluğa kaydırarak hızlı ekleme"
 
 #: index
 msgid "Emoji in the bar based on the text and emoji swipe gestures"
-msgstr ""
+msgstr "Metne göre çubukta emojiler ve kaydırarak emoji hareketleri"
 
 #: index
 msgid "A second language and switching languages with the space bar"
-msgstr ""
+msgstr "İkinci dil ve boşluk tuşuyla dil değiştirme"
 
 #: index
 msgid "Dictation (Google and offline models)"
-msgstr ""
+msgstr "Dikte (Google ve çevrimdışı modeller)"
 
 #: index
 msgid "Reading text aloud"
-msgstr ""
+msgstr "Metni sesli okuma"
 
 #: index
 msgid "Read text from a photo"
-msgstr ""
+msgstr "Fotoğraftan metin okuma"
 
 #: index
 msgid "Themes and custom colours"
-msgstr ""
+msgstr "Temalar ve özel renkler"
 
 #: index
 msgid ""
@@ -771,9 +774,8 @@ msgid "Anax Keyboard – Privacy Policy"
 msgstr "Anax Keyboard – Gizlilik Politikası"
 
 #: privacy
-#, fuzzy
 msgid "Effective 8 December 2026"
-msgstr "Yürürlük tarihi: 21 Kasım 2026"
+msgstr "8 Aralık 2026’dan itibaren geçerli"
 
 #: privacy
 msgid ""
@@ -847,20 +849,23 @@ msgstr ""
 msgid ""
 "The camera is used only when you choose “Text from a photo”. The photo is taken by your phone’s camera app or picked by you from your pictures. The text is recognised on the phone (Google ML Kit, offline) – the picture is not uploaded anywhere. The last photo stays only in the app’s private storage and is replaced by the next one."
 msgstr ""
+"Kamera yalnızca “Fotoğraftan metin” seçeneğini seçtiğinizde kullanılır. Fotoğrafı telefonunuzun kamera uygulaması çeker ya da siz resimlerinizden seçersiniz. Metin telefonda tanınır (Google ML Kit, çevrimdışı) – resim hiçbir yere yüklenmez. Son fotoğraf yalnızca uygulamanın özel depolamasında kalır ve bir sonrakiyle değiştirilir."
 
 #: privacy
 msgid ""
 "Text is read by the speech engine installed on your phone (Android text-to-speech). Anax itself sends nothing; the speech engine follows its own policy."
 msgstr ""
+"Metin, telefonunuzda yüklü konuşma motoru tarafından okunur (Android metin okuma). Anax’ın kendisi hiçbir şey göndermez; konuşma motoru kendi politikasına uyar."
 
 #: privacy
 msgid "Purchases (Anax Pro)"
-msgstr ""
+msgstr "Satın almalar (Anax Pro)"
 
 #: privacy
 msgid ""
 "Anax Pro is bought through Google Play. Payment is handled entirely by Google under its own policy; Anax never sees your payment details. The app only asks Google Play whether Anax Pro has been purchased. The 14-day trial is counted on the phone."
 msgstr ""
+"Anax Pro, Google Play üzerinden satın alınır. Ödeme tamamen Google tarafından kendi politikasına göre yürütülür; Anax ödeme bilgilerinizi asla görmez. Uygulama Google Play’e yalnızca Anax Pro’nun satın alınıp alınmadığını sorar. 14 günlük deneme süresi telefonda sayılır."
 
 #: privacy
 msgid "Export and import"

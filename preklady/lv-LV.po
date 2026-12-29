@@ -69,7 +69,7 @@ msgstr "Valodu pakotnes"
 
 #: index (atribut / attribute)
 msgid "Play video"
-msgstr ""
+msgstr "Atskaņot video"
 
 #: index
 msgid "Features"
@@ -145,19 +145,19 @@ msgstr "Runa par tekstu tieši tavā tālrunī."
 
 #: index privacy
 msgid "Read aloud"
-msgstr ""
+msgstr "Lasīšana skaļi"
 
 #: index
 msgid "Any text read out to you, word by word."
-msgstr ""
+msgstr "Nolasa jebkuru tekstu, vārdu pa vārdam."
 
 #: index privacy
 msgid "Text from a photo"
-msgstr ""
+msgstr "Teksts no fotoattēla"
 
 #: index
 msgid "Snap a sign or a page, get editable text."
-msgstr ""
+msgstr "Nofotografējiet zīmi vai lapu un iegūstiet rediģējamu tekstu."
 
 #: index
 msgid "Clipboard history"
@@ -181,7 +181,7 @@ msgstr "Bez interneta, bez reklāmām, bez izsekošanas."
 
 #: index
 msgid "Typing free forever, Anax Pro 14 days free."
-msgstr ""
+msgstr "Rakstīšana bez maksas uz visiem laikiem, Anax Pro 14 dienas bez maksas."
 
 #: index
 msgid "Screenshots"
@@ -205,7 +205,7 @@ msgstr "Lielais burts"
 
 #: index
 msgid "Join without a space"
-msgstr ""
+msgstr "Savienot bez atstarpes"
 
 #: index
 msgid "Character from the key corner"
@@ -213,7 +213,7 @@ msgstr "Rakstzīme no taustiņa stūra"
 
 #: index
 msgid "Accents and characters"
-msgstr ""
+msgstr "Diakritiskās zīmes un rakstzīmes"
 
 #: index
 msgid "Glide over the keys like a dragonfly."
@@ -246,7 +246,7 @@ msgstr ""
 
 #: index
 msgid "Copy, cut, paste"
-msgstr ""
+msgstr "Kopēt, izgriezt, ielīmēt"
 
 #: index
 msgid "Undo and redo"
@@ -254,7 +254,7 @@ msgstr "Atsaukt un atkārtot"
 
 #: index
 msgid "Selecting a word, line and paragraph"
-msgstr ""
+msgstr "Vārda, rindas un rindkopas atlasīšana"
 
 #: index
 msgid "Select all and deselect"
@@ -262,15 +262,15 @@ msgstr "Atlasīt visu un noņemt atlasi"
 
 #: index
 msgid "Upper and lower case"
-msgstr ""
+msgstr "Lielie un mazie burti"
 
 #: index
 msgid "Case of selected text"
-msgstr ""
+msgstr "Atlasītā teksta burtu lielums"
 
 #: index
 msgid "Shift and CAPS LOCK"
-msgstr ""
+msgstr "Shift un CAPS LOCK"
 
 #: index
 msgid "Deleting words and lines"
@@ -286,19 +286,19 @@ msgstr "Teksta rediģēšana – taustiņš [I]"
 
 #: index
 msgid "Selecting in text editing"
-msgstr ""
+msgstr "Atlase teksta rediģēšanā"
 
 #: index
 msgid "Start and end of line, paragraph and text"
-msgstr ""
+msgstr "Rindas, rindkopas un teksta sākums un beigas"
 
 #: index
 msgid "Find"
-msgstr ""
+msgstr "Meklēt"
 
 #: index
 msgid "Hiding the keyboard"
-msgstr ""
+msgstr "Tastatūras paslēpšana"
 
 #: index
 msgid "Agile in the air, agile in your text."
@@ -352,7 +352,7 @@ msgstr ""
 
 #: index
 msgid "Size and position"
-msgstr ""
+msgstr "Izmērs un novietojums"
 
 #: index
 msgid "Taller"
@@ -360,11 +360,11 @@ msgstr "Augstāka"
 
 #: index
 msgid "One-handed"
-msgstr ""
+msgstr "Ar vienu roku"
 
 #: index
 msgid "Tablet (split)"
-msgstr ""
+msgstr "Planšetdators (sadalīts)"
 
 #: index
 msgid "Spread your wings, or fold them out of the way."
@@ -398,7 +398,7 @@ msgstr ""
 
 #: index
 msgid "Emoji panel"
-msgstr ""
+msgstr "Emocijzīmju panelis"
 
 #: index
 msgid "Catch your emotion mid-air."
@@ -412,7 +412,7 @@ msgstr ""
 
 #: index
 msgid "Typing language"
-msgstr ""
+msgstr "Rakstīšanas valoda"
 
 #: index
 msgid "Two languages at once"
@@ -444,7 +444,7 @@ msgstr "Diktēšana"
 
 #: index
 msgid "Dragonflies are deaf – this one hears you even offline."
-msgstr ""
+msgstr "Spāres ir kurlas – šī jūs dzird pat bezsaistē."
 
 #: index
 msgid ""
@@ -454,21 +454,23 @@ msgstr ""
 
 #: index
 msgid "Give your eyes a rest. It reads even long texts to you."
-msgstr ""
+msgstr "Ļaujiet acīm atpūsties. Tā nolasa pat garus tekstus."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for reading articles and long messages in a conversation, or for checking a message before you send it."
 msgstr ""
+"Turiet nospiestu Anax taustiņu un izvēlieties skaļruni – Anax skaļi nolasa lauka tekstu ar jūsu tālruņa balsi un izceļ lasāmo vārdu. Pieskarieties jebkuram vārdam, lai sāktu no tā, pārlēciet uz priekšu un atpakaļ un iestatiet ātrumu no 0,75× līdz 2×. Noderīgi rakstu un garu sarunas ziņu lasīšanai vai ziņas pārbaudei pirms nosūtīšanas."
 
 #: index
 msgid "Nothing escapes its 30,000 lenses. Not even the text you need to copy."
-msgstr ""
+msgstr "Tās 30 000 lēcām nekas nepaslīd garām. Pat ne teksts, kas jums jānokopē."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the camera: photograph a document, a sign or a screen, or choose a picture. The text is recognised right on your phone, with no internet. Fix what you need, then insert it into the field or copy all of it or just a selection. Another photo adds its text below."
 msgstr ""
+"Turiet nospiestu Anax taustiņu un izvēlieties kameru: nofotografējiet dokumentu, zīmi vai ekrānu vai izvēlieties attēlu. Teksts tiek atpazīts tieši tālrunī, bez interneta. Izlabojiet vajadzīgo un tad ievietojiet to laukā vai nokopējiet visu vai tikai atlasi. Nākamais foto pievieno savu tekstu apakšā."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -508,108 +510,109 @@ msgstr "Privātuma politika →"
 
 #: index
 msgid "There are many kinds of dragonflies. Only one is the emperor."
-msgstr ""
+msgstr "Ir daudz spāru sugu. Tikai viena ir imperators."
 
 #: index
 msgid ""
 "Anax is free at its core. You can try the professional features free for 14 days. If you like them and get used to them, you can buy Anax Pro."
 msgstr ""
+"Anax pamatā ir bezmaksas. Profesionālās funkcijas varat 14 dienas izmēģināt bez maksas. Ja tās jums patīk un pierodat pie tām, varat iegādāties Anax Pro."
 
 #: index
 msgid "Free forever"
-msgstr ""
+msgstr "Bez maksas uz visiem laikiem"
 
 #: index
 msgid "Swipe and tap typing"
-msgstr ""
+msgstr "Rakstīšana velkot un pieskaroties"
 
 #: index
 msgid "Word suggestions"
-msgstr ""
+msgstr "Vārdu ieteikumi"
 
 #: index
 msgid "Automatic learning of your typing style"
-msgstr ""
+msgstr "Tava rakstīšanas stila automātiska apgūšana"
 
 #: index
 msgid "Managing added words and export"
-msgstr ""
+msgstr "Pievienoto vārdu pārvaldība un eksports"
 
 #: index
 msgid "Changing the letter case of a selected word"
-msgstr ""
+msgstr "Atlasītā vārda burtu lieluma maiņa"
 
 #: index
 msgid "Moving the cursor sideways with the space bar"
-msgstr ""
+msgstr "Kursora pārvietošana uz sāniem ar atstarpes taustiņu"
 
 #: index
 msgid "Deleting by words with a swipe from ⌫"
-msgstr ""
+msgstr "Dzēšana pa vārdiem, velkot no ⌫"
 
 #: index
 msgid "The emoji list (hold Enter)"
-msgstr ""
+msgstr "Emocijzīmju saraksts (turi Enter)"
 
 #: index
 msgid "Number pad and symbols"
-msgstr ""
+msgstr "Ciparu tastatūra un simboli"
 
 #: index
 msgid "Keyboard size (tablet, left/right, floating)"
-msgstr ""
+msgstr "Tastatūras izmērs (planšete, pa kreisi/pa labi, peldoša)"
 
 #: index
 msgid "Everything in Anax Free, plus"
-msgstr ""
+msgstr "Viss no Anax Free, un vēl"
 
 #: index
 msgid "Anax gestures (select, copy, formatting, letter case, undo and redo)"
-msgstr ""
+msgstr "Anax žesti (atlasīt, kopēt, formatēt, burtu lielums, atsaukt un atkārtot)"
 
 #: index
 msgid "Advanced text editing (the [I] key)"
-msgstr ""
+msgstr "Paplašināts darbs ar tekstu (taustiņš [I])"
 
 #: index
 msgid "Selecting a line and paragraph with the Anax key"
-msgstr ""
+msgstr "Rindas un rindkopas atlase ar taustiņu Anax"
 
 #: index
 msgid "Moving the cursor up and down"
-msgstr ""
+msgstr "Kursora pārvietošana augšup un lejup"
 
 #: index
 msgid "Deleting and selecting by lines"
-msgstr ""
+msgstr "Dzēšana un atlase pa rindām"
 
 #: index
 msgid "Quick insertion of corner characters by swiping to the space bar"
-msgstr ""
+msgstr "Ātra taustiņu stūru rakstzīmju ievietošana, velkot līdz atstarpei"
 
 #: index
 msgid "Emoji in the bar based on the text and emoji swipe gestures"
-msgstr ""
+msgstr "Emocijzīmes joslā atbilstoši tekstam un emocijzīmju žesti velkot"
 
 #: index
 msgid "A second language and switching languages with the space bar"
-msgstr ""
+msgstr "Otrā valoda un valodas maiņa ar atstarpes taustiņu"
 
 #: index
 msgid "Dictation (Google and offline models)"
-msgstr ""
+msgstr "Diktēšana (Google un bezsaistes modeļi)"
 
 #: index
 msgid "Reading text aloud"
-msgstr ""
+msgstr "Teksta lasīšana skaļi"
 
 #: index
 msgid "Read text from a photo"
-msgstr ""
+msgstr "Nolasīt tekstu no fotoattēla"
 
 #: index
 msgid "Themes and custom colours"
-msgstr ""
+msgstr "Motīvi un savas krāsas"
 
 #: index
 msgid ""
@@ -770,9 +773,8 @@ msgid "Anax Keyboard – Privacy Policy"
 msgstr "Anax Keyboard – privātuma politika"
 
 #: privacy
-#, fuzzy
 msgid "Effective 8 December 2026"
-msgstr "Spēkā no 2026. gada 21. novembra"
+msgstr "Spēkā no 2026. gada 8. decembra"
 
 #: privacy
 msgid ""
@@ -846,20 +848,23 @@ msgstr ""
 msgid ""
 "The camera is used only when you choose “Text from a photo”. The photo is taken by your phone’s camera app or picked by you from your pictures. The text is recognised on the phone (Google ML Kit, offline) – the picture is not uploaded anywhere. The last photo stays only in the app’s private storage and is replaced by the next one."
 msgstr ""
+"Kamera tiek izmantota tikai tad, ja izvēlaties “Teksts no foto”. Foto uzņem tālruņa kameras lietotne vai jūs to izvēlaties no saviem attēliem. Teksts tiek atpazīts tālrunī (Google ML Kit, bezsaistē) – attēls netiek nekur augšupielādēts. Pēdējais foto paliek tikai lietotnes privātajā krātuvē, un to aizstāj nākamais."
 
 #: privacy
 msgid ""
 "Text is read by the speech engine installed on your phone (Android text-to-speech). Anax itself sends nothing; the speech engine follows its own policy."
 msgstr ""
+"Tekstu nolasa tālrunī instalētais runas dzinējs (Android teksta pārvēršana runā). Pats Anax neko nesūta; runas dzinējs ievēro savus noteikumus."
 
 #: privacy
 msgid "Purchases (Anax Pro)"
-msgstr ""
+msgstr "Pirkumi (Anax Pro)"
 
 #: privacy
 msgid ""
 "Anax Pro is bought through Google Play. Payment is handled entirely by Google under its own policy; Anax never sees your payment details. The app only asks Google Play whether Anax Pro has been purchased. The 14-day trial is counted on the phone."
 msgstr ""
+"Anax Pro iegādājas, izmantojot Google Play. Maksājumu pilnībā apstrādā Google saskaņā ar saviem noteikumiem; Anax nekad neredz jūsu maksājumu datus. Lietotne tikai jautā Google Play, vai Anax Pro ir iegādāts. 14 dienu izmēģinājums tiek skaitīts tālrunī."
 
 #: privacy
 msgid "Export and import"

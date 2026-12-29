@@ -70,7 +70,7 @@ msgstr "Nyelvi csomagok"
 
 #: index (atribut / attribute)
 msgid "Play video"
-msgstr ""
+msgstr "Videó lejátszása"
 
 #: index
 msgid "Features"
@@ -146,19 +146,19 @@ msgstr "Beszédből szöveg közvetlenül a telefonodon."
 
 #: index privacy
 msgid "Read aloud"
-msgstr ""
+msgstr "Felolvasás"
 
 #: index
 msgid "Any text read out to you, word by word."
-msgstr ""
+msgstr "Bármilyen szöveget felolvas neked, szóról szóra."
 
 #: index privacy
 msgid "Text from a photo"
-msgstr ""
+msgstr "Szöveg fotóról"
 
 #: index
 msgid "Snap a sign or a page, get editable text."
-msgstr ""
+msgstr "Fényképezz le egy táblát vagy oldalt, és szerkeszthető szöveget kapsz."
 
 #: index
 msgid "Clipboard history"
@@ -182,7 +182,7 @@ msgstr "Nincs internet, nincs reklám, nincs követés."
 
 #: index
 msgid "Typing free forever, Anax Pro 14 days free."
-msgstr ""
+msgstr "Gépelés örökre ingyen, Anax Pro 14 napig ingyen."
 
 #: index
 msgid "Screenshots"
@@ -206,7 +206,7 @@ msgstr "Nagybetű"
 
 #: index
 msgid "Join without a space"
-msgstr ""
+msgstr "Összekapcsolás szóköz nélkül"
 
 #: index
 msgid "Character from the key corner"
@@ -214,7 +214,7 @@ msgstr "Jel a billentyű sarkából"
 
 #: index
 msgid "Accents and characters"
-msgstr ""
+msgstr "Ékezetek és jelek"
 
 #: index
 msgid "Glide over the keys like a dragonfly."
@@ -248,7 +248,7 @@ msgstr ""
 
 #: index
 msgid "Copy, cut, paste"
-msgstr ""
+msgstr "Másolás, kivágás, beillesztés"
 
 #: index
 msgid "Undo and redo"
@@ -256,7 +256,7 @@ msgstr "Visszavonás és újra"
 
 #: index
 msgid "Selecting a word, line and paragraph"
-msgstr ""
+msgstr "Szó, sor és bekezdés kijelölése"
 
 #: index
 msgid "Select all and deselect"
@@ -264,15 +264,15 @@ msgstr "Mind kijelölése és a kijelölés megszüntetése"
 
 #: index
 msgid "Upper and lower case"
-msgstr ""
+msgstr "Kis- és nagybetűk"
 
 #: index
 msgid "Case of selected text"
-msgstr ""
+msgstr "Kijelölt szöveg kis- és nagybetűi"
 
 #: index
 msgid "Shift and CAPS LOCK"
-msgstr ""
+msgstr "Shift és CAPS LOCK"
 
 #: index
 msgid "Deleting words and lines"
@@ -288,19 +288,19 @@ msgstr "Szövegszerkesztés – az [I] billentyű"
 
 #: index
 msgid "Selecting in text editing"
-msgstr ""
+msgstr "Kijelölés szövegszerkesztéskor"
 
 #: index
 msgid "Start and end of line, paragraph and text"
-msgstr ""
+msgstr "Sor, bekezdés és szöveg eleje és vége"
 
 #: index
 msgid "Find"
-msgstr ""
+msgstr "Keresés"
 
 #: index
 msgid "Hiding the keyboard"
-msgstr ""
+msgstr "A billentyűzet elrejtése"
 
 #: index
 msgid "Agile in the air, agile in your text."
@@ -354,7 +354,7 @@ msgstr ""
 
 #: index
 msgid "Size and position"
-msgstr ""
+msgstr "Méret és elhelyezés"
 
 #: index
 msgid "Taller"
@@ -362,11 +362,11 @@ msgstr "Magasabb"
 
 #: index
 msgid "One-handed"
-msgstr ""
+msgstr "Egykezes"
 
 #: index
 msgid "Tablet (split)"
-msgstr ""
+msgstr "Tablet (osztott)"
 
 #: index
 msgid "Spread your wings, or fold them out of the way."
@@ -400,7 +400,7 @@ msgstr ""
 
 #: index
 msgid "Emoji panel"
-msgstr ""
+msgstr "Emodzsipanel"
 
 #: index
 msgid "Catch your emotion mid-air."
@@ -414,7 +414,7 @@ msgstr ""
 
 #: index
 msgid "Typing language"
-msgstr ""
+msgstr "Gépelési nyelv"
 
 #: index
 msgid "Two languages at once"
@@ -446,7 +446,7 @@ msgstr "Diktálás"
 
 #: index
 msgid "Dragonflies are deaf – this one hears you even offline."
-msgstr ""
+msgstr "A szitakötők süketek – ez még offline is meghall."
 
 #: index
 msgid ""
@@ -456,21 +456,23 @@ msgstr ""
 
 #: index
 msgid "Give your eyes a rest. It reads even long texts to you."
-msgstr ""
+msgstr "Pihentesd a szemed. Még a hosszú szövegeket is felolvassa."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for reading articles and long messages in a conversation, or for checking a message before you send it."
 msgstr ""
+"Tartsd lenyomva az Anax billentyűt, és válaszd a hangszórót – az Anax a telefonod hangján felolvassa a mező szövegét, és kiemeli az éppen olvasott szót. Koppints bármelyik szóra, hogy onnan kezdje, ugorj előre és hátra, és állítsd be a sebességet 0,75× és 2× között. Hasznos cikkek és beszélgetések hosszú üzeneteinek olvasásához, vagy egy üzenet ellenőrzéséhez küldés előtt."
 
 #: index
 msgid "Nothing escapes its 30,000 lenses. Not even the text you need to copy."
-msgstr ""
+msgstr "30 000 lencséje elől semmi sem rejtőzhet el. Még a szöveg sem, amit ki kell másolnod."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the camera: photograph a document, a sign or a screen, or choose a picture. The text is recognised right on your phone, with no internet. Fix what you need, then insert it into the field or copy all of it or just a selection. Another photo adds its text below."
 msgstr ""
+"Tartsd lenyomva az Anax billentyűt, és válaszd a kamerát: fényképezz le egy dokumentumot, táblát vagy képernyőt, vagy válassz egy képet. A szöveg felismerése közvetlenül a telefonon történik, internet nélkül. Javítsd, amit kell, majd szúrd be a mezőbe, vagy másold ki az egészet vagy csak egy kijelölést. Egy újabb fotó alá fűzi a saját szövegét."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -510,108 +512,109 @@ msgstr "Adatvédelmi irányelvek →"
 
 #: index
 msgid "There are many kinds of dragonflies. Only one is the emperor."
-msgstr ""
+msgstr "Sokféle szitakötő létezik. Csak egy a császár."
 
 #: index
 msgid ""
 "Anax is free at its core. You can try the professional features free for 14 days. If you like them and get used to them, you can buy Anax Pro."
 msgstr ""
+"Az Anax alapjaiban ingyenes. A professzionális funkciókat 14 napig ingyen kipróbálhatod. Ha tetszenek és megszokod őket, megveheted az Anax Pro-t."
 
 #: index
 msgid "Free forever"
-msgstr ""
+msgstr "Örökre ingyenes"
 
 #: index
 msgid "Swipe and tap typing"
-msgstr ""
+msgstr "Írás húzással és koppintással"
 
 #: index
 msgid "Word suggestions"
-msgstr ""
+msgstr "Szójavaslatok"
 
 #: index
 msgid "Automatic learning of your typing style"
-msgstr ""
+msgstr "Az írásstílusod automatikus megtanulása"
 
 #: index
 msgid "Managing added words and export"
-msgstr ""
+msgstr "A hozzáadott szavak kezelése és exportálása"
 
 #: index
 msgid "Changing the letter case of a selected word"
-msgstr ""
+msgstr "A kijelölt szó kis-/nagybetűinek váltása"
 
 #: index
 msgid "Moving the cursor sideways with the space bar"
-msgstr ""
+msgstr "A kurzor oldalirányú mozgatása a szóköz billentyűvel"
 
 #: index
 msgid "Deleting by words with a swipe from ⌫"
-msgstr ""
+msgstr "Szavankénti törlés húzással a ⌫-től"
 
 #: index
 msgid "The emoji list (hold Enter)"
-msgstr ""
+msgstr "Emojilista (tartsd az Entert)"
 
 #: index
 msgid "Number pad and symbols"
-msgstr ""
+msgstr "Számbillentyűzet és jelek"
 
 #: index
 msgid "Keyboard size (tablet, left/right, floating)"
-msgstr ""
+msgstr "Billentyűzetméret (táblagép, bal/jobb, lebegő)"
 
 #: index
 msgid "Everything in Anax Free, plus"
-msgstr ""
+msgstr "Minden az Anax Free-ből, és még"
 
 #: index
 msgid "Anax gestures (select, copy, formatting, letter case, undo and redo)"
-msgstr ""
+msgstr "Anax-gesztusok (kijelölés, másolás, formázás, kis-/nagybetű, visszavonás és újra)"
 
 #: index
 msgid "Advanced text editing (the [I] key)"
-msgstr ""
+msgstr "Bővített szövegkezelés ([I] billentyű)"
 
 #: index
 msgid "Selecting a line and paragraph with the Anax key"
-msgstr ""
+msgstr "Sor és bekezdés kijelölése az Anax billentyűvel"
 
 #: index
 msgid "Moving the cursor up and down"
-msgstr ""
+msgstr "A kurzor mozgatása fel és le"
 
 #: index
 msgid "Deleting and selecting by lines"
-msgstr ""
+msgstr "Soronkénti törlés és kijelölés"
 
 #: index
 msgid "Quick insertion of corner characters by swiping to the space bar"
-msgstr ""
+msgstr "Billentyűsarkok jeleinek gyors beszúrása húzással a szóközre"
 
 #: index
 msgid "Emoji in the bar based on the text and emoji swipe gestures"
-msgstr ""
+msgstr "Szöveghez illő emojik a sávban és emojigesztusok húzással"
 
 #: index
 msgid "A second language and switching languages with the space bar"
-msgstr ""
+msgstr "Második nyelv és nyelvváltás a szóközzel"
 
 #: index
 msgid "Dictation (Google and offline models)"
-msgstr ""
+msgstr "Diktálás (Google és offline modellek)"
 
 #: index
 msgid "Reading text aloud"
-msgstr ""
+msgstr "Szöveg felolvasása"
 
 #: index
 msgid "Read text from a photo"
-msgstr ""
+msgstr "Szöveg beolvasása fotóról"
 
 #: index
 msgid "Themes and custom colours"
-msgstr ""
+msgstr "Témák és saját színek"
 
 #: index
 msgid ""
@@ -772,9 +775,8 @@ msgid "Anax Keyboard – Privacy Policy"
 msgstr "Anax Keyboard – Adatvédelmi irányelvek"
 
 #: privacy
-#, fuzzy
 msgid "Effective 8 December 2026"
-msgstr "Hatályos: 2026. november 21."
+msgstr "Hatályos 2026. december 8-tól"
 
 #: privacy
 msgid ""
@@ -848,20 +850,23 @@ msgstr ""
 msgid ""
 "The camera is used only when you choose “Text from a photo”. The photo is taken by your phone’s camera app or picked by you from your pictures. The text is recognised on the phone (Google ML Kit, offline) – the picture is not uploaded anywhere. The last photo stays only in the app’s private storage and is replaced by the next one."
 msgstr ""
+"A kamerát csak akkor használja, ha a „Szöveg fotóról” lehetőséget választod. A fotót a telefonod kameraalkalmazása készíti, vagy te választod ki a képeid közül. A szöveg felismerése a telefonon történik (Google ML Kit, offline) – a kép sehová nem kerül feltöltésre. Az utolsó fotó csak az alkalmazás privát tárhelyén marad, és a következő felülírja."
 
 #: privacy
 msgid ""
 "Text is read by the speech engine installed on your phone (Android text-to-speech). Anax itself sends nothing; the speech engine follows its own policy."
 msgstr ""
+"A szöveget a telefonra telepített beszédmotor olvassa fel (Android szövegfelolvasó). Maga az Anax semmit sem küld; a beszédmotor a saját szabályai szerint működik."
 
 #: privacy
 msgid "Purchases (Anax Pro)"
-msgstr ""
+msgstr "Vásárlások (Anax Pro)"
 
 #: privacy
 msgid ""
 "Anax Pro is bought through Google Play. Payment is handled entirely by Google under its own policy; Anax never sees your payment details. The app only asks Google Play whether Anax Pro has been purchased. The 14-day trial is counted on the phone."
 msgstr ""
+"Az Anax Pro a Google Playen keresztül vásárolható meg. A fizetést teljes egészében a Google intézi a saját szabályai szerint; az Anax soha nem látja a fizetési adataidat. Az alkalmazás csak azt kérdezi meg a Google Playtől, hogy megvásárolták-e az Anax Pro-t. A 14 napos próbaidőt a telefon számolja."
 
 #: privacy
 msgid "Export and import"

@@ -69,7 +69,7 @@ msgstr "Jezički paketi"
 
 #: index (atribut / attribute)
 msgid "Play video"
-msgstr ""
+msgstr "Pusti video"
 
 #: index
 msgid "Features"
@@ -145,19 +145,19 @@ msgstr "Govor u tekst direktno na telefonu."
 
 #: index privacy
 msgid "Read aloud"
-msgstr ""
+msgstr "Čitanje naglas"
 
 #: index
 msgid "Any text read out to you, word by word."
-msgstr ""
+msgstr "Pročita ti bilo koji tekst, reč po reč."
 
 #: index privacy
 msgid "Text from a photo"
-msgstr ""
+msgstr "Tekst sa fotografije"
 
 #: index
 msgid "Snap a sign or a page, get editable text."
-msgstr ""
+msgstr "Fotografiši natpis ili stranu i dobij tekst za uređivanje."
 
 #: index
 msgid "Clipboard history"
@@ -181,7 +181,7 @@ msgstr "Bez interneta, bez reklama, bez praćenja."
 
 #: index
 msgid "Typing free forever, Anax Pro 14 days free."
-msgstr ""
+msgstr "Kucanje besplatno zauvek, Anax Pro 14 dana besplatno."
 
 #: index
 msgid "Screenshots"
@@ -205,7 +205,7 @@ msgstr "Veliko slovo"
 
 #: index
 msgid "Join without a space"
-msgstr ""
+msgstr "Spajanje bez razmaka"
 
 #: index
 msgid "Character from the key corner"
@@ -213,7 +213,7 @@ msgstr "Znak iz ugla tastera"
 
 #: index
 msgid "Accents and characters"
-msgstr ""
+msgstr "Dijakritici i znakovi"
 
 #: index
 msgid "Glide over the keys like a dragonfly."
@@ -247,7 +247,7 @@ msgstr ""
 
 #: index
 msgid "Copy, cut, paste"
-msgstr ""
+msgstr "Kopiraj, iseci, nalepi"
 
 #: index
 msgid "Undo and redo"
@@ -255,7 +255,7 @@ msgstr "Opozovi i ponovi"
 
 #: index
 msgid "Selecting a word, line and paragraph"
-msgstr ""
+msgstr "Izbor reči, reda i pasusa"
 
 #: index
 msgid "Select all and deselect"
@@ -263,15 +263,15 @@ msgstr "Izaberi sve i poništi izbor"
 
 #: index
 msgid "Upper and lower case"
-msgstr ""
+msgstr "Velika i mala slova"
 
 #: index
 msgid "Case of selected text"
-msgstr ""
+msgstr "Veličina slova izabranog teksta"
 
 #: index
 msgid "Shift and CAPS LOCK"
-msgstr ""
+msgstr "Shift i CAPS LOCK"
 
 #: index
 msgid "Deleting words and lines"
@@ -287,19 +287,19 @@ msgstr "Uređivanje teksta – taster [I]"
 
 #: index
 msgid "Selecting in text editing"
-msgstr ""
+msgstr "Izbor pri uređivanju teksta"
 
 #: index
 msgid "Start and end of line, paragraph and text"
-msgstr ""
+msgstr "Početak i kraj reda, pasusa i teksta"
 
 #: index
 msgid "Find"
-msgstr ""
+msgstr "Traži"
 
 #: index
 msgid "Hiding the keyboard"
-msgstr ""
+msgstr "Skrivanje tastature"
 
 #: index
 msgid "Agile in the air, agile in your text."
@@ -353,7 +353,7 @@ msgstr ""
 
 #: index
 msgid "Size and position"
-msgstr ""
+msgstr "Veličina i položaj"
 
 #: index
 msgid "Taller"
@@ -361,11 +361,11 @@ msgstr "Viša"
 
 #: index
 msgid "One-handed"
-msgstr ""
+msgstr "Jednom rukom"
 
 #: index
 msgid "Tablet (split)"
-msgstr ""
+msgstr "Tablet (podeljena)"
 
 #: index
 msgid "Spread your wings, or fold them out of the way."
@@ -399,7 +399,7 @@ msgstr ""
 
 #: index
 msgid "Emoji panel"
-msgstr ""
+msgstr "Panel emodžija"
 
 #: index
 msgid "Catch your emotion mid-air."
@@ -413,7 +413,7 @@ msgstr ""
 
 #: index
 msgid "Typing language"
-msgstr ""
+msgstr "Jezik kucanja"
 
 #: index
 msgid "Two languages at once"
@@ -445,7 +445,7 @@ msgstr "Diktiranje"
 
 #: index
 msgid "Dragonflies are deaf – this one hears you even offline."
-msgstr ""
+msgstr "Vilinski konjici su gluvi – ovaj te čuje i oflajn."
 
 #: index
 msgid ""
@@ -455,21 +455,23 @@ msgstr ""
 
 #: index
 msgid "Give your eyes a rest. It reads even long texts to you."
-msgstr ""
+msgstr "Odmori oči. Pročitaće ti i duge tekstove."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for reading articles and long messages in a conversation, or for checking a message before you send it."
 msgstr ""
+"Drži taster Anax i izaberi zvučnik – Anax naglas čita tekst u polju glasom tvog telefona i ističe reč koja se čita. Dodirni bilo koju reč da počne od nje, preskači napred i nazad i podesi brzinu od 0,75× do 2×. Korisno za čitanje članaka i dugih poruka u razgovoru ili za proveru poruke pre slanja."
 
 #: index
 msgid "Nothing escapes its 30,000 lenses. Not even the text you need to copy."
-msgstr ""
+msgstr "Njegovim 30.000 sočiva ništa ne promiče. Čak ni tekst koji treba da kopiraš."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the camera: photograph a document, a sign or a screen, or choose a picture. The text is recognised right on your phone, with no internet. Fix what you need, then insert it into the field or copy all of it or just a selection. Another photo adds its text below."
 msgstr ""
+"Drži taster Anax i izaberi kameru: fotografiši dokument, natpis ili ekran ili izaberi sliku. Tekst se prepoznaje direktno na telefonu, bez interneta. Ispravi šta treba, pa ga ubaci u polje ili kopiraj sve ili samo izbor. Sledeća fotografija dodaje svoj tekst ispod."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -509,108 +511,109 @@ msgstr "Politika privatnosti →"
 
 #: index
 msgid "There are many kinds of dragonflies. Only one is the emperor."
-msgstr ""
+msgstr "Postoji mnogo vrsta vilinskih konjica. Samo je jedan car."
 
 #: index
 msgid ""
 "Anax is free at its core. You can try the professional features free for 14 days. If you like them and get used to them, you can buy Anax Pro."
 msgstr ""
+"Anax je u osnovi besplatan. Profesionalne funkcije možeš besplatno da isprobaš 14 dana. Ako ti se dopadnu i navikneš se na njih, možeš da kupiš Anax Pro."
 
 #: index
 msgid "Free forever"
-msgstr ""
+msgstr "Besplatno zauvek"
 
 #: index
 msgid "Swipe and tap typing"
-msgstr ""
+msgstr "Pisanje prevlačenjem i kucanjem"
 
 #: index
 msgid "Word suggestions"
-msgstr ""
+msgstr "Predlozi reči"
 
 #: index
 msgid "Automatic learning of your typing style"
-msgstr ""
+msgstr "Automatsko učenje tvog stila pisanja"
 
 #: index
 msgid "Managing added words and export"
-msgstr ""
+msgstr "Upravljanje dodatim rečima i izvoz"
 
 #: index
 msgid "Changing the letter case of a selected word"
-msgstr ""
+msgstr "Promena veličine slova označene reči"
 
 #: index
 msgid "Moving the cursor sideways with the space bar"
-msgstr ""
+msgstr "Pomeranje kursora u stranu razmaknicom"
 
 #: index
 msgid "Deleting by words with a swipe from ⌫"
-msgstr ""
+msgstr "Brisanje po rečima prevlačenjem od ⌫"
 
 #: index
 msgid "The emoji list (hold Enter)"
-msgstr ""
+msgstr "Lista emodžija (drži Enter)"
 
 #: index
 msgid "Number pad and symbols"
-msgstr ""
+msgstr "Numerička tastatura i znakovi"
 
 #: index
 msgid "Keyboard size (tablet, left/right, floating)"
-msgstr ""
+msgstr "Veličina tastature (tablet, levo/desno, plutajuća)"
 
 #: index
 msgid "Everything in Anax Free, plus"
-msgstr ""
+msgstr "Sve iz Anax Free, i još"
 
 #: index
 msgid "Anax gestures (select, copy, formatting, letter case, undo and redo)"
-msgstr ""
+msgstr "Anax pokreti (označi, kopiraj, formatiranje, veličina slova, opozovi i ponovi)"
 
 #: index
 msgid "Advanced text editing (the [I] key)"
-msgstr ""
+msgstr "Proširen rad sa tekstom (taster [I])"
 
 #: index
 msgid "Selecting a line and paragraph with the Anax key"
-msgstr ""
+msgstr "Označavanje reda i pasusa tasterom Anax"
 
 #: index
 msgid "Moving the cursor up and down"
-msgstr ""
+msgstr "Pomeranje kursora gore i dole"
 
 #: index
 msgid "Deleting and selecting by lines"
-msgstr ""
+msgstr "Brisanje i označavanje po redovima"
 
 #: index
 msgid "Quick insertion of corner characters by swiping to the space bar"
-msgstr ""
+msgstr "Brzo umetanje znakova iz uglova tastera prevlačenjem do razmaknice"
 
 #: index
 msgid "Emoji in the bar based on the text and emoji swipe gestures"
-msgstr ""
+msgstr "Emodžiji u traci prema tekstu i pokreti emodžija prevlačenjem"
 
 #: index
 msgid "A second language and switching languages with the space bar"
-msgstr ""
+msgstr "Drugi jezik i promena jezika razmaknicom"
 
 #: index
 msgid "Dictation (Google and offline models)"
-msgstr ""
+msgstr "Diktiranje (Google i oflajn modeli)"
 
 #: index
 msgid "Reading text aloud"
-msgstr ""
+msgstr "Čitanje teksta naglas"
 
 #: index
 msgid "Read text from a photo"
-msgstr ""
+msgstr "Učitavanje teksta sa fotografije"
 
 #: index
 msgid "Themes and custom colours"
-msgstr ""
+msgstr "Teme i sopstvene boje"
 
 #: index
 msgid ""
@@ -770,9 +773,8 @@ msgid "Anax Keyboard – Privacy Policy"
 msgstr "Anax Keyboard – Politika privatnosti"
 
 #: privacy
-#, fuzzy
 msgid "Effective 8 December 2026"
-msgstr "Važi od 21. novembra 2026."
+msgstr "Važi od 8. decembra 2026."
 
 #: privacy
 msgid ""
@@ -846,20 +848,23 @@ msgstr ""
 msgid ""
 "The camera is used only when you choose “Text from a photo”. The photo is taken by your phone’s camera app or picked by you from your pictures. The text is recognised on the phone (Google ML Kit, offline) – the picture is not uploaded anywhere. The last photo stays only in the app’s private storage and is replaced by the next one."
 msgstr ""
+"Kamera se koristi samo kad izabereš „Tekst sa fotografije”. Fotografiju snima aplikacija kamere na telefonu ili je ti biraš među slikama. Tekst se prepoznaje na telefonu (Google ML Kit, oflajn) – slika se nigde ne otprema. Poslednja fotografija ostaje samo u privatnom skladištu aplikacije i zamenjuje je sledeća."
 
 #: privacy
 msgid ""
 "Text is read by the speech engine installed on your phone (Android text-to-speech). Anax itself sends nothing; the speech engine follows its own policy."
 msgstr ""
+"Tekst čita govorni mehanizam instaliran na telefonu (Android pretvaranje teksta u govor). Anax sam ništa ne šalje; govorni mehanizam se drži sopstvenih pravila."
 
 #: privacy
 msgid "Purchases (Anax Pro)"
-msgstr ""
+msgstr "Kupovine (Anax Pro)"
 
 #: privacy
 msgid ""
 "Anax Pro is bought through Google Play. Payment is handled entirely by Google under its own policy; Anax never sees your payment details. The app only asks Google Play whether Anax Pro has been purchased. The 14-day trial is counted on the phone."
 msgstr ""
+"Anax Pro se kupuje preko Google Play-a. Plaćanje u potpunosti obavlja Google prema sopstvenim pravilima; Anax nikada ne vidi tvoje podatke o plaćanju. Aplikacija samo pita Google Play da li je Anax Pro kupljen. Probni period od 14 dana broji se na telefonu."
 
 #: privacy
 msgid "Export and import"

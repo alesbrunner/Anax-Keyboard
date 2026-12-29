@@ -69,7 +69,7 @@ msgstr "Sprogpakker"
 
 #: index (atribut / attribute)
 msgid "Play video"
-msgstr ""
+msgstr "Afspil video"
 
 #: index
 msgid "Features"
@@ -145,19 +145,19 @@ msgstr "Tale til tekst direkte på din telefon."
 
 #: index privacy
 msgid "Read aloud"
-msgstr ""
+msgstr "Oplæsning"
 
 #: index
 msgid "Any text read out to you, word by word."
-msgstr ""
+msgstr "Læser enhver tekst op, ord for ord."
 
 #: index privacy
 msgid "Text from a photo"
-msgstr ""
+msgstr "Tekst fra foto"
 
 #: index
 msgid "Snap a sign or a page, get editable text."
-msgstr ""
+msgstr "Tag et billede af et skilt eller en side, og få redigerbar tekst."
 
 #: index
 msgid "Clipboard history"
@@ -181,7 +181,7 @@ msgstr "Intet internet, ingen reklamer, ingen sporing."
 
 #: index
 msgid "Typing free forever, Anax Pro 14 days free."
-msgstr ""
+msgstr "Skriv gratis for altid, Anax Pro 14 dage gratis."
 
 #: index
 msgid "Screenshots"
@@ -205,7 +205,7 @@ msgstr "Stort bogstav"
 
 #: index
 msgid "Join without a space"
-msgstr ""
+msgstr "Sammensæt uden mellemrum"
 
 #: index
 msgid "Character from the key corner"
@@ -213,7 +213,7 @@ msgstr "Tegn fra tastens hjørne"
 
 #: index
 msgid "Accents and characters"
-msgstr ""
+msgstr "Accenter og tegn"
 
 #: index
 msgid "Glide over the keys like a dragonfly."
@@ -247,7 +247,7 @@ msgstr ""
 
 #: index
 msgid "Copy, cut, paste"
-msgstr ""
+msgstr "Kopiér, klip, indsæt"
 
 #: index
 msgid "Undo and redo"
@@ -255,7 +255,7 @@ msgstr "Fortryd og gentag"
 
 #: index
 msgid "Selecting a word, line and paragraph"
-msgstr ""
+msgstr "Markering af ord, linje og afsnit"
 
 #: index
 msgid "Select all and deselect"
@@ -263,15 +263,15 @@ msgstr "Markér alt og fjern markering"
 
 #: index
 msgid "Upper and lower case"
-msgstr ""
+msgstr "Store og små bogstaver"
 
 #: index
 msgid "Case of selected text"
-msgstr ""
+msgstr "Store/små bogstaver i markeret tekst"
 
 #: index
 msgid "Shift and CAPS LOCK"
-msgstr ""
+msgstr "Shift og CAPS LOCK"
 
 #: index
 msgid "Deleting words and lines"
@@ -287,19 +287,19 @@ msgstr "Tekstredigering – tasten [I]"
 
 #: index
 msgid "Selecting in text editing"
-msgstr ""
+msgstr "Markering ved tekstredigering"
 
 #: index
 msgid "Start and end of line, paragraph and text"
-msgstr ""
+msgstr "Start og slutning på linje, afsnit og tekst"
 
 #: index
 msgid "Find"
-msgstr ""
+msgstr "Søg"
 
 #: index
 msgid "Hiding the keyboard"
-msgstr ""
+msgstr "Skjul tastaturet"
 
 #: index
 msgid "Agile in the air, agile in your text."
@@ -353,7 +353,7 @@ msgstr ""
 
 #: index
 msgid "Size and position"
-msgstr ""
+msgstr "Størrelse og placering"
 
 #: index
 msgid "Taller"
@@ -361,11 +361,11 @@ msgstr "Højere"
 
 #: index
 msgid "One-handed"
-msgstr ""
+msgstr "Enhånds"
 
 #: index
 msgid "Tablet (split)"
-msgstr ""
+msgstr "Tablet (delt)"
 
 #: index
 msgid "Spread your wings, or fold them out of the way."
@@ -399,7 +399,7 @@ msgstr ""
 
 #: index
 msgid "Emoji panel"
-msgstr ""
+msgstr "Emojipanel"
 
 #: index
 msgid "Catch your emotion mid-air."
@@ -413,7 +413,7 @@ msgstr ""
 
 #: index
 msgid "Typing language"
-msgstr ""
+msgstr "Skrivesprog"
 
 #: index
 msgid "Two languages at once"
@@ -445,7 +445,7 @@ msgstr "Diktering"
 
 #: index
 msgid "Dragonflies are deaf – this one hears you even offline."
-msgstr ""
+msgstr "Guldsmede er døve – denne hører dig selv offline."
 
 #: index
 msgid ""
@@ -455,21 +455,23 @@ msgstr ""
 
 #: index
 msgid "Give your eyes a rest. It reads even long texts to you."
-msgstr ""
+msgstr "Giv øjnene en pause. Den læser selv lange tekster op."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for reading articles and long messages in a conversation, or for checking a message before you send it."
 msgstr ""
+"Hold Anax-tasten nede og vælg højttaleren – Anax læser teksten i feltet højt med telefonens stemme og fremhæver det ord, der læses. Tryk på et vilkårligt ord for at starte derfra, spring frem og tilbage, og indstil hastigheden fra 0,75× til 2×. Praktisk til at læse artikler og lange beskeder i en samtale eller til at tjekke en besked, før du sender den."
 
 #: index
 msgid "Nothing escapes its 30,000 lenses. Not even the text you need to copy."
-msgstr ""
+msgstr "Intet undslipper dens 30.000 linser. Ikke engang den tekst, du skal kopiere."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the camera: photograph a document, a sign or a screen, or choose a picture. The text is recognised right on your phone, with no internet. Fix what you need, then insert it into the field or copy all of it or just a selection. Another photo adds its text below."
 msgstr ""
+"Hold Anax-tasten nede og vælg kameraet: fotografér et dokument, et skilt eller en skærm, eller vælg et billede. Teksten genkendes direkte på telefonen, uden internet. Ret det nødvendige, og indsæt den derefter i feltet, eller kopiér det hele eller kun en markering. Et nyt foto tilføjer sin tekst nedenunder."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -509,108 +511,109 @@ msgstr "Privatlivspolitik →"
 
 #: index
 msgid "There are many kinds of dragonflies. Only one is the emperor."
-msgstr ""
+msgstr "Der findes mange slags guldsmede. Kun én er kejseren."
 
 #: index
 msgid ""
 "Anax is free at its core. You can try the professional features free for 14 days. If you like them and get used to them, you can buy Anax Pro."
 msgstr ""
+"Anax er gratis i bunden. De professionelle funktioner kan du prøve gratis i 14 dage. Hvis du kan lide dem og vænner dig til dem, kan du købe Anax Pro."
 
 #: index
 msgid "Free forever"
-msgstr ""
+msgstr "Gratis for altid"
 
 #: index
 msgid "Swipe and tap typing"
-msgstr ""
+msgstr "Skrivning med swipe og tryk"
 
 #: index
 msgid "Word suggestions"
-msgstr ""
+msgstr "Ordforslag"
 
 #: index
 msgid "Automatic learning of your typing style"
-msgstr ""
+msgstr "Automatisk læring af din skrivestil"
 
 #: index
 msgid "Managing added words and export"
-msgstr ""
+msgstr "Håndtering af tilføjede ord og eksport"
 
 #: index
 msgid "Changing the letter case of a selected word"
-msgstr ""
+msgstr "Skift mellem store og små bogstaver i det markerede ord"
 
 #: index
 msgid "Moving the cursor sideways with the space bar"
-msgstr ""
+msgstr "Flyt markøren til siden med mellemrumstasten"
 
 #: index
 msgid "Deleting by words with a swipe from ⌫"
-msgstr ""
+msgstr "Slet ord for ord ved at swipe fra ⌫"
 
 #: index
 msgid "The emoji list (hold Enter)"
-msgstr ""
+msgstr "Emojilisten (hold Enter)"
 
 #: index
 msgid "Number pad and symbols"
-msgstr ""
+msgstr "Taltastatur og tegn"
 
 #: index
 msgid "Keyboard size (tablet, left/right, floating)"
-msgstr ""
+msgstr "Tastaturstørrelse (tablet, venstre/højre, flydende)"
 
 #: index
 msgid "Everything in Anax Free, plus"
-msgstr ""
+msgstr "Alt i Anax Free, plus"
 
 #: index
 msgid "Anax gestures (select, copy, formatting, letter case, undo and redo)"
-msgstr ""
+msgstr "Anax-bevægelser (markér, kopiér, formatering, store/små bogstaver, fortryd og gentag)"
 
 #: index
 msgid "Advanced text editing (the [I] key)"
-msgstr ""
+msgstr "Udvidet tekstarbejde ([I]-tasten)"
 
 #: index
 msgid "Selecting a line and paragraph with the Anax key"
-msgstr ""
+msgstr "Markering af linje og afsnit med Anax-tasten"
 
 #: index
 msgid "Moving the cursor up and down"
-msgstr ""
+msgstr "Flyt markøren op og ned"
 
 #: index
 msgid "Deleting and selecting by lines"
-msgstr ""
+msgstr "Slet og markér linje for linje"
 
 #: index
 msgid "Quick insertion of corner characters by swiping to the space bar"
-msgstr ""
+msgstr "Hurtig indsættelse af tegn fra tasternes hjørner ved at swipe til mellemrumstasten"
 
 #: index
 msgid "Emoji in the bar based on the text and emoji swipe gestures"
-msgstr ""
+msgstr "Emoji i bjælken efter teksten og emoji-bevægelser med swipe"
 
 #: index
 msgid "A second language and switching languages with the space bar"
-msgstr ""
+msgstr "Andet sprog og skift af sprog med mellemrumstasten"
 
 #: index
 msgid "Dictation (Google and offline models)"
-msgstr ""
+msgstr "Diktering (Google og offline-modeller)"
 
 #: index
 msgid "Reading text aloud"
-msgstr ""
+msgstr "Oplæsning af tekst"
 
 #: index
 msgid "Read text from a photo"
-msgstr ""
+msgstr "Hent tekst fra et foto"
 
 #: index
 msgid "Themes and custom colours"
-msgstr ""
+msgstr "Temaer og egne farver"
 
 #: index
 msgid ""
@@ -770,9 +773,8 @@ msgid "Anax Keyboard – Privacy Policy"
 msgstr "Anax Keyboard – Privatlivspolitik"
 
 #: privacy
-#, fuzzy
 msgid "Effective 8 December 2026"
-msgstr "Gældende fra 21. november 2026"
+msgstr "Gældende fra 8. december 2026"
 
 #: privacy
 msgid ""
@@ -846,20 +848,23 @@ msgstr ""
 msgid ""
 "The camera is used only when you choose “Text from a photo”. The photo is taken by your phone’s camera app or picked by you from your pictures. The text is recognised on the phone (Google ML Kit, offline) – the picture is not uploaded anywhere. The last photo stays only in the app’s private storage and is replaced by the next one."
 msgstr ""
+"Kameraet bruges kun, når du vælger »Tekst fra foto«. Fotoet tages af telefonens kameraapp eller vælges af dig blandt dine billeder. Teksten genkendes på telefonen (Google ML Kit, offline) – billedet uploades ikke nogen steder. Det seneste foto bliver kun i appens private lager og erstattes af det næste."
 
 #: privacy
 msgid ""
 "Text is read by the speech engine installed on your phone (Android text-to-speech). Anax itself sends nothing; the speech engine follows its own policy."
 msgstr ""
+"Teksten læses af den talemotor, der er installeret på telefonen (Androids tekst-til-tale). Anax selv sender intet; talemotoren følger sin egen politik."
 
 #: privacy
 msgid "Purchases (Anax Pro)"
-msgstr ""
+msgstr "Køb (Anax Pro)"
 
 #: privacy
 msgid ""
 "Anax Pro is bought through Google Play. Payment is handled entirely by Google under its own policy; Anax never sees your payment details. The app only asks Google Play whether Anax Pro has been purchased. The 14-day trial is counted on the phone."
 msgstr ""
+"Anax Pro købes via Google Play. Betalingen håndteres helt af Google efter dens egen politik; Anax ser aldrig dine betalingsoplysninger. Appen spørger kun Google Play, om Anax Pro er købt. Prøveperioden på 14 dage tælles på telefonen."
 
 #: privacy
 msgid "Export and import"

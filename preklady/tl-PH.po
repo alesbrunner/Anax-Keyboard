@@ -70,7 +70,7 @@ msgstr "Mga pack ng wika"
 
 #: index (atribut / attribute)
 msgid "Play video"
-msgstr ""
+msgstr "I-play ang video"
 
 #: index
 msgid "Features"
@@ -146,19 +146,19 @@ msgstr "Pananalitang nagiging teksto mismo sa telepono mo."
 
 #: index privacy
 msgid "Read aloud"
-msgstr ""
+msgstr "Basahin nang malakas"
 
 #: index
 msgid "Any text read out to you, word by word."
-msgstr ""
+msgstr "Binabasa sa iyo ang anumang teksto, salita kada salita."
 
 #: index privacy
 msgid "Text from a photo"
-msgstr ""
+msgstr "Teksto mula sa larawan"
 
 #: index
 msgid "Snap a sign or a page, get editable text."
-msgstr ""
+msgstr "Kunan ang karatula o pahina, makakuha ng nae-edit na teksto."
 
 #: index
 msgid "Clipboard history"
@@ -182,7 +182,7 @@ msgstr "Walang internet, walang ads, walang tracking."
 
 #: index
 msgid "Typing free forever, Anax Pro 14 days free."
-msgstr ""
+msgstr "Pag-type nang libre magpakailanman, Anax Pro libre sa 14 na araw."
 
 #: index
 msgid "Screenshots"
@@ -206,7 +206,7 @@ msgstr "Malaking titik"
 
 #: index
 msgid "Join without a space"
-msgstr ""
+msgstr "Pagdugtong nang walang space"
 
 #: index
 msgid "Character from the key corner"
@@ -214,7 +214,7 @@ msgstr "Character sa sulok ng key"
 
 #: index
 msgid "Accents and characters"
-msgstr ""
+msgstr "Mga tuldik at character"
 
 #: index
 msgid "Glide over the keys like a dragonfly."
@@ -248,7 +248,7 @@ msgstr ""
 
 #: index
 msgid "Copy, cut, paste"
-msgstr ""
+msgstr "Kopyahin, i-cut, i-paste"
 
 #: index
 msgid "Undo and redo"
@@ -256,7 +256,7 @@ msgstr "I-undo at i-redo"
 
 #: index
 msgid "Selecting a word, line and paragraph"
-msgstr ""
+msgstr "Pagpili ng salita, linya at talata"
 
 #: index
 msgid "Select all and deselect"
@@ -264,15 +264,15 @@ msgstr "Piliin lahat at alisin ang pagpili"
 
 #: index
 msgid "Upper and lower case"
-msgstr ""
+msgstr "Malaki at maliit na titik"
 
 #: index
 msgid "Case of selected text"
-msgstr ""
+msgstr "Laki ng titik ng napiling teksto"
 
 #: index
 msgid "Shift and CAPS LOCK"
-msgstr ""
+msgstr "Shift at CAPS LOCK"
 
 #: index
 msgid "Deleting words and lines"
@@ -288,19 +288,19 @@ msgstr "Pag-edit ng teksto – ang [I] key"
 
 #: index
 msgid "Selecting in text editing"
-msgstr ""
+msgstr "Pagpili sa pag-edit ng teksto"
 
 #: index
 msgid "Start and end of line, paragraph and text"
-msgstr ""
+msgstr "Simula at dulo ng linya, talata at teksto"
 
 #: index
 msgid "Find"
-msgstr ""
+msgstr "Hanapin"
 
 #: index
 msgid "Hiding the keyboard"
-msgstr ""
+msgstr "Pagtago ng keyboard"
 
 #: index
 msgid "Agile in the air, agile in your text."
@@ -354,7 +354,7 @@ msgstr ""
 
 #: index
 msgid "Size and position"
-msgstr ""
+msgstr "Laki at posisyon"
 
 #: index
 msgid "Taller"
@@ -362,11 +362,11 @@ msgstr "Mas mataas"
 
 #: index
 msgid "One-handed"
-msgstr ""
+msgstr "Isang kamay"
 
 #: index
 msgid "Tablet (split)"
-msgstr ""
+msgstr "Tablet (hati)"
 
 #: index
 msgid "Spread your wings, or fold them out of the way."
@@ -400,7 +400,7 @@ msgstr ""
 
 #: index
 msgid "Emoji panel"
-msgstr ""
+msgstr "Panel ng emoji"
 
 #: index
 msgid "Catch your emotion mid-air."
@@ -414,7 +414,7 @@ msgstr ""
 
 #: index
 msgid "Typing language"
-msgstr ""
+msgstr "Wika ng pag-type"
 
 #: index
 msgid "Two languages at once"
@@ -446,7 +446,7 @@ msgstr "Pagdidikta"
 
 #: index
 msgid "Dragonflies are deaf – this one hears you even offline."
-msgstr ""
+msgstr "Bingi ang mga tutubi – pero ito ay naririnig ka kahit offline."
 
 #: index
 msgid ""
@@ -456,21 +456,23 @@ msgstr ""
 
 #: index
 msgid "Give your eyes a rest. It reads even long texts to you."
-msgstr ""
+msgstr "Ipahinga ang iyong mga mata. Binabasa nito kahit ang mahahabang teksto."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for reading articles and long messages in a conversation, or for checking a message before you send it."
 msgstr ""
+"Pindutin nang matagal ang Anax key at piliin ang speaker – binabasa nang malakas ng Anax ang teksto sa field gamit ang boses ng iyong telepono at hina-highlight ang salitang binabasa. I-tap ang anumang salita para magsimula roon, lumaktaw pasulong at paatras, at itakda ang bilis mula 0.75× hanggang 2×. Kapaki-pakinabang sa pagbasa ng mga artikulo at mahahabang mensahe sa isang usapan, o sa pagsuri ng mensahe bago ipadala."
 
 #: index
 msgid "Nothing escapes its 30,000 lenses. Not even the text you need to copy."
-msgstr ""
+msgstr "Walang nakakatakas sa 30,000 lente nito. Kahit ang tekstong kailangan mong kopyahin."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the camera: photograph a document, a sign or a screen, or choose a picture. The text is recognised right on your phone, with no internet. Fix what you need, then insert it into the field or copy all of it or just a selection. Another photo adds its text below."
 msgstr ""
+"Pindutin nang matagal ang Anax key at piliin ang camera: kunan ng larawan ang dokumento, karatula o screen, o pumili ng larawan. Kinikilala ang teksto mismo sa telepono, nang walang internet. Ayusin ang kailangan, pagkatapos ay ilagay ito sa field o kopyahin ang lahat o ang napili lang. Ang susunod na larawan ay nagdadagdag ng teksto nito sa ibaba."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -510,108 +512,109 @@ msgstr "Patakaran sa privacy →"
 
 #: index
 msgid "There are many kinds of dragonflies. Only one is the emperor."
-msgstr ""
+msgstr "Maraming uri ng tutubi. Iisa lang ang emperador."
 
 #: index
 msgid ""
 "Anax is free at its core. You can try the professional features free for 14 days. If you like them and get used to them, you can buy Anax Pro."
 msgstr ""
+"Libre ang Anax sa pinakabuod nito. Maaari mong subukan nang libre ang mga propesyonal na feature sa loob ng 14 na araw. Kung magustuhan mo at masanay ka sa mga ito, maaari mong bilhin ang Anax Pro."
 
 #: index
 msgid "Free forever"
-msgstr ""
+msgstr "Libre magpakailanman"
 
 #: index
 msgid "Swipe and tap typing"
-msgstr ""
+msgstr "Pag-type sa swipe at tap"
 
 #: index
 msgid "Word suggestions"
-msgstr ""
+msgstr "Mga mungkahing salita"
 
 #: index
 msgid "Automatic learning of your typing style"
-msgstr ""
+msgstr "Awtomatikong pagkatuto ng istilo mo sa pagsulat"
 
 #: index
 msgid "Managing added words and export"
-msgstr ""
+msgstr "Pamamahala ng mga idinagdag na salita at pag-export"
 
 #: index
 msgid "Changing the letter case of a selected word"
-msgstr ""
+msgstr "Pagpalit ng malaki/maliit na titik ng napiling salita"
 
 #: index
 msgid "Moving the cursor sideways with the space bar"
-msgstr ""
+msgstr "Paggalaw ng cursor pagilid gamit ang space bar"
 
 #: index
 msgid "Deleting by words with a swipe from ⌫"
-msgstr ""
+msgstr "Pagbura bawat salita sa pag-swipe mula sa ⌫"
 
 #: index
 msgid "The emoji list (hold Enter)"
-msgstr ""
+msgstr "Listahan ng emoji (pindutin nang matagal ang Enter)"
 
 #: index
 msgid "Number pad and symbols"
-msgstr ""
+msgstr "Number pad at mga simbolo"
 
 #: index
 msgid "Keyboard size (tablet, left/right, floating)"
-msgstr ""
+msgstr "Laki ng keyboard (tablet, kaliwa/kanan, lumulutang)"
 
 #: index
 msgid "Everything in Anax Free, plus"
-msgstr ""
+msgstr "Lahat ng nasa Anax Free, at dagdag pa"
 
 #: index
 msgid "Anax gestures (select, copy, formatting, letter case, undo and redo)"
-msgstr ""
+msgstr "Mga galaw ng Anax (pumili, kopyahin, pag-format, laki ng titik, i-undo at i-redo)"
 
 #: index
 msgid "Advanced text editing (the [I] key)"
-msgstr ""
+msgstr "Pinalawak na pag-edit ng teksto ([I] key)"
 
 #: index
 msgid "Selecting a line and paragraph with the Anax key"
-msgstr ""
+msgstr "Pagpili ng linya at talata gamit ang Anax key"
 
 #: index
 msgid "Moving the cursor up and down"
-msgstr ""
+msgstr "Paggalaw ng cursor pataas at pababa"
 
 #: index
 msgid "Deleting and selecting by lines"
-msgstr ""
+msgstr "Pagbura at pagpili bawat linya"
 
 #: index
 msgid "Quick insertion of corner characters by swiping to the space bar"
-msgstr ""
+msgstr "Mabilis na paglagay ng titik sa sulok ng key sa pag-swipe sa space bar"
 
 #: index
 msgid "Emoji in the bar based on the text and emoji swipe gestures"
-msgstr ""
+msgstr "Emoji sa bar ayon sa teksto at mga galaw ng emoji sa pag-swipe"
 
 #: index
 msgid "A second language and switching languages with the space bar"
-msgstr ""
+msgstr "Pangalawang wika at pagpapalit ng wika gamit ang space bar"
 
 #: index
 msgid "Dictation (Google and offline models)"
-msgstr ""
+msgstr "Pagdidikta (Google at mga offline na modelo)"
 
 #: index
 msgid "Reading text aloud"
-msgstr ""
+msgstr "Pagbasa nang malakas ng teksto"
 
 #: index
 msgid "Read text from a photo"
-msgstr ""
+msgstr "Kunin ang teksto mula sa larawan"
 
 #: index
 msgid "Themes and custom colours"
-msgstr ""
+msgstr "Mga tema at sariling kulay"
 
 #: index
 msgid ""
@@ -773,9 +776,8 @@ msgid "Anax Keyboard – Privacy Policy"
 msgstr "Anax Keyboard – Patakaran sa Privacy"
 
 #: privacy
-#, fuzzy
 msgid "Effective 8 December 2026"
-msgstr "Epektibo simula 21 Nobyembre 2026"
+msgstr "Epektibo mula Disyembre 8, 2026"
 
 #: privacy
 msgid ""
@@ -850,20 +852,23 @@ msgstr ""
 msgid ""
 "The camera is used only when you choose “Text from a photo”. The photo is taken by your phone’s camera app or picked by you from your pictures. The text is recognised on the phone (Google ML Kit, offline) – the picture is not uploaded anywhere. The last photo stays only in the app’s private storage and is replaced by the next one."
 msgstr ""
+"Ginagamit lang ang camera kapag pinili mo ang “Teksto mula sa larawan”. Ang larawan ay kinukuha ng camera app ng iyong telepono o pinipili mo mula sa iyong mga larawan. Kinikilala ang teksto sa telepono (Google ML Kit, offline) – hindi ina-upload kahit saan ang larawan. Ang huling larawan ay nananatili lang sa pribadong storage ng app at papalitan ng susunod."
 
 #: privacy
 msgid ""
 "Text is read by the speech engine installed on your phone (Android text-to-speech). Anax itself sends nothing; the speech engine follows its own policy."
 msgstr ""
+"Ang teksto ay binabasa ng speech engine na naka-install sa iyong telepono (text-to-speech ng Android). Walang ipinapadala ang Anax mismo; sinusunod ng speech engine ang sarili nitong patakaran."
 
 #: privacy
 msgid "Purchases (Anax Pro)"
-msgstr ""
+msgstr "Mga pagbili (Anax Pro)"
 
 #: privacy
 msgid ""
 "Anax Pro is bought through Google Play. Payment is handled entirely by Google under its own policy; Anax never sees your payment details. The app only asks Google Play whether Anax Pro has been purchased. The 14-day trial is counted on the phone."
 msgstr ""
+"Ang Anax Pro ay binibili sa Google Play. Ang bayad ay buong hinahawakan ng Google ayon sa sarili nitong patakaran; hindi kailanman nakikita ng Anax ang iyong mga detalye sa pagbabayad. Tinatanong lang ng app sa Google Play kung nabili na ang Anax Pro. Ang 14-araw na trial ay binibilang sa telepono."
 
 #: privacy
 msgid "Export and import"

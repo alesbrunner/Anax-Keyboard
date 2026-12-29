@@ -70,7 +70,7 @@ msgstr "Hizkuntza-paketeak"
 
 #: index (atribut / attribute)
 msgid "Play video"
-msgstr ""
+msgstr "Erreproduzitu bideoa"
 
 #: index
 msgid "Features"
@@ -146,19 +146,19 @@ msgstr "Ahotsetik testura, zuzenean zure telefonoan."
 
 #: index privacy
 msgid "Read aloud"
-msgstr ""
+msgstr "Ozen irakurtzea"
 
 #: index
 msgid "Any text read out to you, word by word."
-msgstr ""
+msgstr "Edozein testu irakurtzen dizu, hitzez hitz."
 
 #: index privacy
 msgid "Text from a photo"
-msgstr ""
+msgstr "Testua argazkitik"
 
 #: index
 msgid "Snap a sign or a page, get editable text."
-msgstr ""
+msgstr "Atera kartel edo orri baten argazkia eta lortu testu editagarria."
 
 #: index
 msgid "Clipboard history"
@@ -182,7 +182,7 @@ msgstr "Internetik gabe, iragarkirik gabe, jarraipenik gabe."
 
 #: index
 msgid "Typing free forever, Anax Pro 14 days free."
-msgstr ""
+msgstr "Idaztea doan betiko, Anax Pro 14 egunez doan."
 
 #: index
 msgid "Screenshots"
@@ -206,7 +206,7 @@ msgstr "Letra larria"
 
 #: index
 msgid "Join without a space"
-msgstr ""
+msgstr "Lotu zuriunerik gabe"
 
 #: index
 msgid "Character from the key corner"
@@ -214,7 +214,7 @@ msgstr "Teklaren izkinako karakterea"
 
 #: index
 msgid "Accents and characters"
-msgstr ""
+msgstr "Azentuak eta karaktereak"
 
 #: index
 msgid "Glide over the keys like a dragonfly."
@@ -248,7 +248,7 @@ msgstr ""
 
 #: index
 msgid "Copy, cut, paste"
-msgstr ""
+msgstr "Kopiatu, ebaki, itsatsi"
 
 #: index
 msgid "Undo and redo"
@@ -256,7 +256,7 @@ msgstr "Desegin eta berregin"
 
 #: index
 msgid "Selecting a word, line and paragraph"
-msgstr ""
+msgstr "Hitza, lerroa eta paragrafoa hautatzea"
 
 #: index
 msgid "Select all and deselect"
@@ -264,15 +264,15 @@ msgstr "Hautatu guztia eta kendu hautapena"
 
 #: index
 msgid "Upper and lower case"
-msgstr ""
+msgstr "Maiuskulak eta minuskulak"
 
 #: index
 msgid "Case of selected text"
-msgstr ""
+msgstr "Hautatutako testuaren maiuskulak/minuskulak"
 
 #: index
 msgid "Shift and CAPS LOCK"
-msgstr ""
+msgstr "Shift eta CAPS LOCK"
 
 #: index
 msgid "Deleting words and lines"
@@ -288,19 +288,19 @@ msgstr "Testu-edizioa – [I] tekla"
 
 #: index
 msgid "Selecting in text editing"
-msgstr ""
+msgstr "Hautapena testua editatzean"
 
 #: index
 msgid "Start and end of line, paragraph and text"
-msgstr ""
+msgstr "Lerroaren, paragrafoaren eta testuaren hasiera eta amaiera"
 
 #: index
 msgid "Find"
-msgstr ""
+msgstr "Bilatu"
 
 #: index
 msgid "Hiding the keyboard"
-msgstr ""
+msgstr "Teklatua ezkutatzea"
 
 #: index
 msgid "Agile in the air, agile in your text."
@@ -354,7 +354,7 @@ msgstr ""
 
 #: index
 msgid "Size and position"
-msgstr ""
+msgstr "Tamaina eta kokapena"
 
 #: index
 msgid "Taller"
@@ -362,11 +362,11 @@ msgstr "Altuagoa"
 
 #: index
 msgid "One-handed"
-msgstr ""
+msgstr "Esku bakarrarekin"
 
 #: index
 msgid "Tablet (split)"
-msgstr ""
+msgstr "Tableta (zatitua)"
 
 #: index
 msgid "Spread your wings, or fold them out of the way."
@@ -400,7 +400,7 @@ msgstr ""
 
 #: index
 msgid "Emoji panel"
-msgstr ""
+msgstr "Emojien panela"
 
 #: index
 msgid "Catch your emotion mid-air."
@@ -414,7 +414,7 @@ msgstr ""
 
 #: index
 msgid "Typing language"
-msgstr ""
+msgstr "Idazketa-hizkuntza"
 
 #: index
 msgid "Two languages at once"
@@ -446,7 +446,7 @@ msgstr "Diktatzea"
 
 #: index
 msgid "Dragonflies are deaf – this one hears you even offline."
-msgstr ""
+msgstr "Burruntziak gorrak dira – honek lineaz kanpo ere entzuten zaitu."
 
 #: index
 msgid ""
@@ -456,21 +456,23 @@ msgstr ""
 
 #: index
 msgid "Give your eyes a rest. It reads even long texts to you."
-msgstr ""
+msgstr "Eman atseden begiei. Testu luzeak ere irakurtzen dizkizu."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for reading articles and long messages in a conversation, or for checking a message before you send it."
 msgstr ""
+"Eduki sakatuta Anax tekla eta aukeratu bozgorailua – Anaxek ozen irakurtzen du eremuko testua zure telefonoaren ahotsarekin eta irakurtzen ari den hitza nabarmentzen du. Ukitu edozein hitz handik hasteko, egin jauzi aurrera eta atzera eta ezarri abiadura 0,75×tik 2×ra. Erabilgarria artikuluak eta elkarrizketa bateko mezu luzeak irakurtzeko edo mezu bat bidali aurretik egiaztatzeko."
 
 #: index
 msgid "Nothing escapes its 30,000 lenses. Not even the text you need to copy."
-msgstr ""
+msgstr "Haren 30.000 lenteei ez zaie ezer ihes egiten. Ezta kopiatu behar duzun testua ere."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the camera: photograph a document, a sign or a screen, or choose a picture. The text is recognised right on your phone, with no internet. Fix what you need, then insert it into the field or copy all of it or just a selection. Another photo adds its text below."
 msgstr ""
+"Eduki sakatuta Anax tekla eta aukeratu kamera: atera dokumentu, kartel edo pantaila baten argazkia, edo aukeratu irudi bat. Testua telefonoan bertan ezagutzen da, internetik gabe. Zuzendu behar dena eta txertatu eremuan, edo kopiatu dena edo hautapen bat soilik. Beste argazki batek bere testua azpian gehitzen du."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -510,108 +512,109 @@ msgstr "Pribatutasun-gidalerroak →"
 
 #: index
 msgid "There are many kinds of dragonflies. Only one is the emperor."
-msgstr ""
+msgstr "Burruntzi espezie asko daude. Bakarra da enperadorea."
 
 #: index
 msgid ""
 "Anax is free at its core. You can try the professional features free for 14 days. If you like them and get used to them, you can buy Anax Pro."
 msgstr ""
+"Anax doakoa da oinarrian. Funtzio profesionalak 14 egunez doan proba ditzakezu. Gustatzen bazaizkizu eta haietara ohitzen bazara, Anax Pro eros dezakezu."
 
 #: index
 msgid "Free forever"
-msgstr ""
+msgstr "Doan betiko"
 
 #: index
 msgid "Swipe and tap typing"
-msgstr ""
+msgstr "Irristatuz eta sakatuz idaztea"
 
 #: index
 msgid "Word suggestions"
-msgstr ""
+msgstr "Hitz-iradokizunak"
 
 #: index
 msgid "Automatic learning of your typing style"
-msgstr ""
+msgstr "Zure idazteko estiloaren ikasketa automatikoa"
 
 #: index
 msgid "Managing added words and export"
-msgstr ""
+msgstr "Gehitutako hitzen kudeaketa eta esportazioa"
 
 #: index
 msgid "Changing the letter case of a selected word"
-msgstr ""
+msgstr "Hautatutako hitzaren maiuskula/minuskula aldaketa"
 
 #: index
 msgid "Moving the cursor sideways with the space bar"
-msgstr ""
+msgstr "Kurtsorea alboetara mugitzea zuriune-teklarekin"
 
 #: index
 msgid "Deleting by words with a swipe from ⌫"
-msgstr ""
+msgstr "Hitzez hitz ezabatzea ⌫-tik irristatuz"
 
 #: index
 msgid "The emoji list (hold Enter)"
-msgstr ""
+msgstr "Emojien zerrenda (eutsi Sartu)"
 
 #: index
 msgid "Number pad and symbols"
-msgstr ""
+msgstr "Zenbaki-teklatua eta ikurrak"
 
 #: index
 msgid "Keyboard size (tablet, left/right, floating)"
-msgstr ""
+msgstr "Teklatuaren tamaina (tableta, ezkerra/eskuina, flotatzailea)"
 
 #: index
 msgid "Everything in Anax Free, plus"
-msgstr ""
+msgstr "Anax Freeko guztia, eta gainera"
 
 #: index
 msgid "Anax gestures (select, copy, formatting, letter case, undo and redo)"
-msgstr ""
+msgstr "Anax keinuak (hautatu, kopiatu, formatua, maiuskulak, desegin eta berregin)"
 
 #: index
 msgid "Advanced text editing (the [I] key)"
-msgstr ""
+msgstr "Testuarekin lan aurreratua ([I] tekla)"
 
 #: index
 msgid "Selecting a line and paragraph with the Anax key"
-msgstr ""
+msgstr "Lerroa eta paragrafoa Anax teklarekin hautatzea"
 
 #: index
 msgid "Moving the cursor up and down"
-msgstr ""
+msgstr "Kurtsorea gora eta behera mugitzea"
 
 #: index
 msgid "Deleting and selecting by lines"
-msgstr ""
+msgstr "Lerroka ezabatzea eta hautatzea"
 
 #: index
 msgid "Quick insertion of corner characters by swiping to the space bar"
-msgstr ""
+msgstr "Teklen izkinako karaktereak azkar txertatzea zuriune-teklara irristatuz"
 
 #: index
 msgid "Emoji in the bar based on the text and emoji swipe gestures"
-msgstr ""
+msgstr "Testuaren araberako emojiak barran eta emoji-keinuak irristatuz"
 
 #: index
 msgid "A second language and switching languages with the space bar"
-msgstr ""
+msgstr "Bigarren hizkuntza eta hizkuntza-aldaketa zuriune-teklarekin"
 
 #: index
 msgid "Dictation (Google and offline models)"
-msgstr ""
+msgstr "Diktaketa (Google eta lineaz kanpoko ereduak)"
 
 #: index
 msgid "Reading text aloud"
-msgstr ""
+msgstr "Testua ozen irakurtzea"
 
 #: index
 msgid "Read text from a photo"
-msgstr ""
+msgstr "Argazki bateko testua irakurri"
 
 #: index
 msgid "Themes and custom colours"
-msgstr ""
+msgstr "Gaiak eta kolore pertsonalizatuak"
 
 #: index
 msgid ""
@@ -774,9 +777,8 @@ msgid "Anax Keyboard – Privacy Policy"
 msgstr "Anax Keyboard – Pribatutasun-gidalerroak"
 
 #: privacy
-#, fuzzy
 msgid "Effective 8 December 2026"
-msgstr "2026ko azaroaren 21etik aurrera indarrean"
+msgstr "2026ko abenduaren 8tik aurrera indarrean"
 
 #: privacy
 msgid ""
@@ -851,20 +853,23 @@ msgstr ""
 msgid ""
 "The camera is used only when you choose “Text from a photo”. The photo is taken by your phone’s camera app or picked by you from your pictures. The text is recognised on the phone (Google ML Kit, offline) – the picture is not uploaded anywhere. The last photo stays only in the app’s private storage and is replaced by the next one."
 msgstr ""
+"Kamera «Testua argazkitik» aukeratzen duzunean soilik erabiltzen da. Argazkia telefonoaren kamera-aplikazioak ateratzen du edo zuk aukeratzen duzu zure irudien artean. Testua telefonoan ezagutzen da (Google ML Kit, lineaz kanpo) – irudia ez da inora igotzen. Azken argazkia aplikazioaren biltegi pribatuan soilik geratzen da eta hurrengoak ordezkatzen du."
 
 #: privacy
 msgid ""
 "Text is read by the speech engine installed on your phone (Android text-to-speech). Anax itself sends nothing; the speech engine follows its own policy."
 msgstr ""
+"Testua telefonoan instalatutako ahots-motorrak irakurtzen du (Androiden testutik ahotsera). Anaxek berak ez du ezer bidaltzen; ahots-motorrak bere arauak jarraitzen ditu."
 
 #: privacy
 msgid "Purchases (Anax Pro)"
-msgstr ""
+msgstr "Erosketak (Anax Pro)"
 
 #: privacy
 msgid ""
 "Anax Pro is bought through Google Play. Payment is handled entirely by Google under its own policy; Anax never sees your payment details. The app only asks Google Play whether Anax Pro has been purchased. The 14-day trial is counted on the phone."
 msgstr ""
+"Anax Pro Google Play bidez erosten da. Ordainketa Googlek kudeatzen du osorik, bere arauen arabera; Anaxek ez ditu inoiz zure ordainketa-datuak ikusten. Aplikazioak Google Playri galdetzen dio soilik Anax Pro erosi den. 14 eguneko proba telefonoan zenbatzen da."
 
 #: privacy
 msgid "Export and import"

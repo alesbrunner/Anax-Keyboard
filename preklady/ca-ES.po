@@ -69,7 +69,7 @@ msgstr "Paquets d'idioma"
 
 #: index (atribut / attribute)
 msgid "Play video"
-msgstr ""
+msgstr "Reprodueix el vídeo"
 
 #: index
 msgid "Features"
@@ -145,19 +145,19 @@ msgstr "De la veu al text directament al telèfon."
 
 #: index privacy
 msgid "Read aloud"
-msgstr ""
+msgstr "Lectura en veu alta"
 
 #: index
 msgid "Any text read out to you, word by word."
-msgstr ""
+msgstr "Et llegeix qualsevol text, paraula per paraula."
 
 #: index privacy
 msgid "Text from a photo"
-msgstr ""
+msgstr "Text d'una foto"
 
 #: index
 msgid "Snap a sign or a page, get editable text."
-msgstr ""
+msgstr "Fotografia un rètol o una pàgina i obtén text editable."
 
 #: index
 msgid "Clipboard history"
@@ -181,7 +181,7 @@ msgstr "Sense internet, sense anuncis, sense seguiment."
 
 #: index
 msgid "Typing free forever, Anax Pro 14 days free."
-msgstr ""
+msgstr "Escriure gratis per sempre, Anax Pro 14 dies gratis."
 
 #: index
 msgid "Screenshots"
@@ -205,7 +205,7 @@ msgstr "Majúscula"
 
 #: index
 msgid "Join without a space"
-msgstr ""
+msgstr "Unir sense espai"
 
 #: index
 msgid "Character from the key corner"
@@ -213,7 +213,7 @@ msgstr "Caràcter de la cantonada de la tecla"
 
 #: index
 msgid "Accents and characters"
-msgstr ""
+msgstr "Accents i caràcters"
 
 #: index
 msgid "Glide over the keys like a dragonfly."
@@ -247,7 +247,7 @@ msgstr ""
 
 #: index
 msgid "Copy, cut, paste"
-msgstr ""
+msgstr "Copia, retalla, enganxa"
 
 #: index
 msgid "Undo and redo"
@@ -255,7 +255,7 @@ msgstr "Desfer i refer"
 
 #: index
 msgid "Selecting a word, line and paragraph"
-msgstr ""
+msgstr "Seleccionar una paraula, una línia i un paràgraf"
 
 #: index
 msgid "Select all and deselect"
@@ -263,15 +263,15 @@ msgstr "Seleccionar-ho tot i desseleccionar"
 
 #: index
 msgid "Upper and lower case"
-msgstr ""
+msgstr "Majúscules i minúscules"
 
 #: index
 msgid "Case of selected text"
-msgstr ""
+msgstr "Majúscules del text seleccionat"
 
 #: index
 msgid "Shift and CAPS LOCK"
-msgstr ""
+msgstr "Shift i CAPS LOCK"
 
 #: index
 msgid "Deleting words and lines"
@@ -287,19 +287,19 @@ msgstr "Edició de text – la tecla [I]"
 
 #: index
 msgid "Selecting in text editing"
-msgstr ""
+msgstr "Selecció en l’edició de text"
 
 #: index
 msgid "Start and end of line, paragraph and text"
-msgstr ""
+msgstr "Inici i final de línia, paràgraf i text"
 
 #: index
 msgid "Find"
-msgstr ""
+msgstr "Cerca"
 
 #: index
 msgid "Hiding the keyboard"
-msgstr ""
+msgstr "Amagar el teclat"
 
 #: index
 msgid "Agile in the air, agile in your text."
@@ -353,7 +353,7 @@ msgstr ""
 
 #: index
 msgid "Size and position"
-msgstr ""
+msgstr "Mida i posició"
 
 #: index
 msgid "Taller"
@@ -361,11 +361,11 @@ msgstr "Més alt"
 
 #: index
 msgid "One-handed"
-msgstr ""
+msgstr "Amb una mà"
 
 #: index
 msgid "Tablet (split)"
-msgstr ""
+msgstr "Tauleta (dividit)"
 
 #: index
 msgid "Spread your wings, or fold them out of the way."
@@ -399,7 +399,7 @@ msgstr ""
 
 #: index
 msgid "Emoji panel"
-msgstr ""
+msgstr "Tauler d'emojis"
 
 #: index
 msgid "Catch your emotion mid-air."
@@ -413,7 +413,7 @@ msgstr ""
 
 #: index
 msgid "Typing language"
-msgstr ""
+msgstr "Idioma d'escriptura"
 
 #: index
 msgid "Two languages at once"
@@ -445,7 +445,7 @@ msgstr "Dictat"
 
 #: index
 msgid "Dragonflies are deaf – this one hears you even offline."
-msgstr ""
+msgstr "Les libèl·lules són sordes – aquesta et sent fins i tot fora de línia."
 
 #: index
 msgid ""
@@ -455,21 +455,23 @@ msgstr ""
 
 #: index
 msgid "Give your eyes a rest. It reads even long texts to you."
-msgstr ""
+msgstr "Dona un respir als ulls. Et llegeix fins i tot textos llargs."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for reading articles and long messages in a conversation, or for checking a message before you send it."
 msgstr ""
+"Mantén premuda la tecla Anax i tria l’altaveu – Anax llegeix en veu alta el text del camp amb la veu del teu telèfon i ressalta la paraula que llegeix. Toca qualsevol paraula per començar d’allà, avança i retrocedeix i ajusta la velocitat de 0,75× a 2×. Útil per llegir articles i missatges llargs en una conversa o per revisar un missatge abans d’enviar-lo."
 
 #: index
 msgid "Nothing escapes its 30,000 lenses. Not even the text you need to copy."
-msgstr ""
+msgstr "No se li escapa res amb les seves 30.000 lents. Ni tan sols el text que has de copiar."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the camera: photograph a document, a sign or a screen, or choose a picture. The text is recognised right on your phone, with no internet. Fix what you need, then insert it into the field or copy all of it or just a selection. Another photo adds its text below."
 msgstr ""
+"Mantén premuda la tecla Anax i tria la càmera: fotografia un document, un rètol o una pantalla, o tria una imatge. El text es reconeix al mateix telèfon, sense internet. Corregeix el que calgui i després insereix-lo al camp o copia-ho tot o només una selecció. Una altra foto afegeix el seu text a sota."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -509,108 +511,109 @@ msgstr "Política de privadesa →"
 
 #: index
 msgid "There are many kinds of dragonflies. Only one is the emperor."
-msgstr ""
+msgstr "Hi ha moltes espècies de libèl·lules. Només una és l’emperador."
 
 #: index
 msgid ""
 "Anax is free at its core. You can try the professional features free for 14 days. If you like them and get used to them, you can buy Anax Pro."
 msgstr ""
+"Anax és gratuït en la base. Pots provar gratis les funcions professionals durant 14 dies. Si t’agraden i t’hi acostumes, pots comprar Anax Pro."
 
 #: index
 msgid "Free forever"
-msgstr ""
+msgstr "Gratis per sempre"
 
 #: index
 msgid "Swipe and tap typing"
-msgstr ""
+msgstr "Escriptura lliscant i tocant"
 
 #: index
 msgid "Word suggestions"
-msgstr ""
+msgstr "Suggeriments de paraules"
 
 #: index
 msgid "Automatic learning of your typing style"
-msgstr ""
+msgstr "Aprenentatge automàtic del teu estil d'escriptura"
 
 #: index
 msgid "Managing added words and export"
-msgstr ""
+msgstr "Gestió de les paraules afegides i exportació"
 
 #: index
 msgid "Changing the letter case of a selected word"
-msgstr ""
+msgstr "Canvi de majúscules/minúscules de la paraula seleccionada"
 
 #: index
 msgid "Moving the cursor sideways with the space bar"
-msgstr ""
+msgstr "Moure el cursor als costats amb la barra d'espai"
 
 #: index
 msgid "Deleting by words with a swipe from ⌫"
-msgstr ""
+msgstr "Esborrar per paraules lliscant des de ⌫"
 
 #: index
 msgid "The emoji list (hold Enter)"
-msgstr ""
+msgstr "La llista d'emojis (mantén Intro)"
 
 #: index
 msgid "Number pad and symbols"
-msgstr ""
+msgstr "Teclat numèric i símbols"
 
 #: index
 msgid "Keyboard size (tablet, left/right, floating)"
-msgstr ""
+msgstr "Mida del teclat (tauleta, esquerra/dreta, flotant)"
 
 #: index
 msgid "Everything in Anax Free, plus"
-msgstr ""
+msgstr "Tot el d’Anax Free, i a més"
 
 #: index
 msgid "Anax gestures (select, copy, formatting, letter case, undo and redo)"
-msgstr ""
+msgstr "Gestos Anax (seleccionar, copiar, format, majúscules, desfer i refer)"
 
 #: index
 msgid "Advanced text editing (the [I] key)"
-msgstr ""
+msgstr "Treball ampliat amb el text (tecla [I])"
 
 #: index
 msgid "Selecting a line and paragraph with the Anax key"
-msgstr ""
+msgstr "Selecció de línia i paràgraf amb la tecla Anax"
 
 #: index
 msgid "Moving the cursor up and down"
-msgstr ""
+msgstr "Moure el cursor amunt i avall"
 
 #: index
 msgid "Deleting and selecting by lines"
-msgstr ""
+msgstr "Esborrar i seleccionar per línies"
 
 #: index
 msgid "Quick insertion of corner characters by swiping to the space bar"
-msgstr ""
+msgstr "Inserció ràpida dels caràcters de la cantonada lliscant fins a l'espai"
 
 #: index
 msgid "Emoji in the bar based on the text and emoji swipe gestures"
-msgstr ""
+msgstr "Emojis a la barra segons el text i gestos d'emojis lliscant"
 
 #: index
 msgid "A second language and switching languages with the space bar"
-msgstr ""
+msgstr "Segon idioma i canvi d'idioma amb la barra d'espai"
 
 #: index
 msgid "Dictation (Google and offline models)"
-msgstr ""
+msgstr "Dictat (Google i models fora de línia)"
 
 #: index
 msgid "Reading text aloud"
-msgstr ""
+msgstr "Lectura del text en veu alta"
 
 #: index
 msgid "Read text from a photo"
-msgstr ""
+msgstr "Llegir text d'una foto"
 
 #: index
 msgid "Themes and custom colours"
-msgstr ""
+msgstr "Temes i colors personalitzats"
 
 #: index
 msgid ""
@@ -770,9 +773,8 @@ msgid "Anax Keyboard – Privacy Policy"
 msgstr "Anax Keyboard – Política de privadesa"
 
 #: privacy
-#, fuzzy
 msgid "Effective 8 December 2026"
-msgstr "En vigor des del 21 de novembre de 2026"
+msgstr "Vigent des del 8 de desembre de 2026"
 
 #: privacy
 msgid ""
@@ -846,20 +848,23 @@ msgstr ""
 msgid ""
 "The camera is used only when you choose “Text from a photo”. The photo is taken by your phone’s camera app or picked by you from your pictures. The text is recognised on the phone (Google ML Kit, offline) – the picture is not uploaded anywhere. The last photo stays only in the app’s private storage and is replaced by the next one."
 msgstr ""
+"La càmera només s’utilitza quan tries «Text d’una foto». La foto la fa l’app de càmera del telèfon o la tries tu entre les teves imatges. El text es reconeix al telèfon (Google ML Kit, fora de línia) – la imatge no es puja enlloc. L’última foto només es queda a l’emmagatzematge privat de l’app i la substitueix la següent."
 
 #: privacy
 msgid ""
 "Text is read by the speech engine installed on your phone (Android text-to-speech). Anax itself sends nothing; the speech engine follows its own policy."
 msgstr ""
+"El text el llegeix el motor de veu instal·lat al telèfon (text a veu d’Android). Anax no envia res; el motor de veu segueix la seva pròpia política."
 
 #: privacy
 msgid "Purchases (Anax Pro)"
-msgstr ""
+msgstr "Compres (Anax Pro)"
 
 #: privacy
 msgid ""
 "Anax Pro is bought through Google Play. Payment is handled entirely by Google under its own policy; Anax never sees your payment details. The app only asks Google Play whether Anax Pro has been purchased. The 14-day trial is counted on the phone."
 msgstr ""
+"Anax Pro es compra a través de Google Play. El pagament el gestiona íntegrament Google segons la seva pròpia política; Anax mai no veu les teves dades de pagament. L’app només pregunta a Google Play si s’ha comprat Anax Pro. La prova de 14 dies es compta al telèfon."
 
 #: privacy
 msgid "Export and import"

@@ -69,7 +69,7 @@ msgstr "भाषा पैक"
 
 #: index (atribut / attribute)
 msgid "Play video"
-msgstr ""
+msgstr "वीडियो चलाएँ"
 
 #: index
 msgid "Features"
@@ -145,19 +145,19 @@ msgstr "सीधे आपके फ़ोन पर बोली से टे
 
 #: index privacy
 msgid "Read aloud"
-msgstr ""
+msgstr "पढ़कर सुनाना"
 
 #: index
 msgid "Any text read out to you, word by word."
-msgstr ""
+msgstr "कोई भी टेक्स्ट आपको शब्द-दर-शब्द पढ़कर सुनाता है।"
 
 #: index privacy
 msgid "Text from a photo"
-msgstr ""
+msgstr "फ़ोटो से टेक्स्ट"
 
 #: index
 msgid "Snap a sign or a page, get editable text."
-msgstr ""
+msgstr "साइनबोर्ड या पेज की फ़ोटो लें, संपादन योग्य टेक्स्ट पाएँ।"
 
 #: index
 msgid "Clipboard history"
@@ -181,7 +181,7 @@ msgstr "न इंटरनेट, न विज्ञापन, न ट्र�
 
 #: index
 msgid "Typing free forever, Anax Pro 14 days free."
-msgstr ""
+msgstr "टाइपिंग हमेशा मुफ़्त, Anax Pro 14 दिन मुफ़्त।"
 
 #: index
 msgid "Screenshots"
@@ -205,7 +205,7 @@ msgstr "बड़ा अक्षर"
 
 #: index
 msgid "Join without a space"
-msgstr ""
+msgstr "बिना स्पेस के जोड़ना"
 
 #: index
 msgid "Character from the key corner"
@@ -213,7 +213,7 @@ msgstr "कुंजी के कोने का चिह्न"
 
 #: index
 msgid "Accents and characters"
-msgstr ""
+msgstr "एक्सेंट और चिह्न"
 
 #: index
 msgid "Glide over the keys like a dragonfly."
@@ -247,7 +247,7 @@ msgstr ""
 
 #: index
 msgid "Copy, cut, paste"
-msgstr ""
+msgstr "कॉपी करें, काटें, चिपकाएँ"
 
 #: index
 msgid "Undo and redo"
@@ -255,7 +255,7 @@ msgstr "पूर्ववत करें और दोहराएँ"
 
 #: index
 msgid "Selecting a word, line and paragraph"
-msgstr ""
+msgstr "शब्द, पंक्ति और पैराग्राफ़ चुनना"
 
 #: index
 msgid "Select all and deselect"
@@ -263,15 +263,15 @@ msgstr "सभी चुनें और चयन हटाएँ"
 
 #: index
 msgid "Upper and lower case"
-msgstr ""
+msgstr "बड़े और छोटे अक्षर"
 
 #: index
 msgid "Case of selected text"
-msgstr ""
+msgstr "चुने हुए टेक्स्ट के बड़े-छोटे अक्षर"
 
 #: index
 msgid "Shift and CAPS LOCK"
-msgstr ""
+msgstr "Shift और CAPS LOCK"
 
 #: index
 msgid "Deleting words and lines"
@@ -287,19 +287,19 @@ msgstr "टेक्स्ट संपादन – [I] कुंजी"
 
 #: index
 msgid "Selecting in text editing"
-msgstr ""
+msgstr "टेक्स्ट संपादन में चुनना"
 
 #: index
 msgid "Start and end of line, paragraph and text"
-msgstr ""
+msgstr "पंक्ति, अनुच्छेद और टेक्स्ट की शुरुआत और अंत"
 
 #: index
 msgid "Find"
-msgstr ""
+msgstr "खोजें"
 
 #: index
 msgid "Hiding the keyboard"
-msgstr ""
+msgstr "कीबोर्ड छिपाना"
 
 #: index
 msgid "Agile in the air, agile in your text."
@@ -353,7 +353,7 @@ msgstr ""
 
 #: index
 msgid "Size and position"
-msgstr ""
+msgstr "आकार और स्थिति"
 
 #: index
 msgid "Taller"
@@ -361,11 +361,11 @@ msgstr "ज़्यादा ऊँचा"
 
 #: index
 msgid "One-handed"
-msgstr ""
+msgstr "एक हाथ से"
 
 #: index
 msgid "Tablet (split)"
-msgstr ""
+msgstr "टैबलेट (विभाजित)"
 
 #: index
 msgid "Spread your wings, or fold them out of the way."
@@ -399,7 +399,7 @@ msgstr ""
 
 #: index
 msgid "Emoji panel"
-msgstr ""
+msgstr "इमोजी पैनल"
 
 #: index
 msgid "Catch your emotion mid-air."
@@ -413,7 +413,7 @@ msgstr ""
 
 #: index
 msgid "Typing language"
-msgstr ""
+msgstr "टाइपिंग की भाषा"
 
 #: index
 msgid "Two languages at once"
@@ -445,7 +445,7 @@ msgstr "बोलकर लिखना"
 
 #: index
 msgid "Dragonflies are deaf – this one hears you even offline."
-msgstr ""
+msgstr "ड्रैगनफ़्लाई बहरी होती हैं – यह वाली आपको ऑफ़लाइन भी सुनती है।"
 
 #: index
 msgid ""
@@ -455,21 +455,23 @@ msgstr ""
 
 #: index
 msgid "Give your eyes a rest. It reads even long texts to you."
-msgstr ""
+msgstr "अपनी आँखों को आराम दें। यह लंबे टेक्स्ट भी पढ़कर सुनाती है।"
 
 #: index
 msgid ""
 "Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for reading articles and long messages in a conversation, or for checking a message before you send it."
 msgstr ""
+"Anax कुंजी दबाए रखें और स्पीकर चुनें – Anax फ़ील्ड का टेक्स्ट आपके फ़ोन की आवाज़ में पढ़ता है और पढ़े जा रहे शब्द को हाइलाइट करता है। किसी भी शब्द पर टैप करें ताकि वहीं से शुरू हो, आगे-पीछे जाएँ और गति 0.75× से 2× तक सेट करें। लेख और बातचीत के लंबे संदेश पढ़ने या भेजने से पहले संदेश जाँचने के लिए उपयोगी।"
 
 #: index
 msgid "Nothing escapes its 30,000 lenses. Not even the text you need to copy."
-msgstr ""
+msgstr "इसके 30,000 लेंसों से कुछ नहीं छिपता। वह टेक्स्ट भी नहीं जिसे आपको कॉपी करना है।"
 
 #: index
 msgid ""
 "Hold the Anax key and pick the camera: photograph a document, a sign or a screen, or choose a picture. The text is recognised right on your phone, with no internet. Fix what you need, then insert it into the field or copy all of it or just a selection. Another photo adds its text below."
 msgstr ""
+"Anax कुंजी दबाए रखें और कैमरा चुनें: किसी दस्तावेज़, साइनबोर्ड या स्क्रीन की फ़ोटो लें, या कोई तस्वीर चुनें। टेक्स्ट सीधे फ़ोन पर पहचाना जाता है, बिना इंटरनेट के। जो ज़रूरी हो सुधारें, फिर उसे फ़ील्ड में डालें या पूरा या सिर्फ़ चुना हुआ हिस्सा कॉपी करें। अगली फ़ोटो अपना टेक्स्ट नीचे जोड़ देती है।"
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -509,108 +511,109 @@ msgstr "निजता नीति →"
 
 #: index
 msgid "There are many kinds of dragonflies. Only one is the emperor."
-msgstr ""
+msgstr "ड्रैगनफ़्लाई की कई प्रजातियाँ हैं। सम्राट सिर्फ़ एक है।"
 
 #: index
 msgid ""
 "Anax is free at its core. You can try the professional features free for 14 days. If you like them and get used to them, you can buy Anax Pro."
 msgstr ""
+"Anax मूल रूप से मुफ़्त है। प्रोफ़ेशनल सुविधाएँ आप 14 दिन मुफ़्त आज़मा सकते हैं। अगर वे पसंद आएँ और आदत हो जाए, तो आप Anax Pro खरीद सकते हैं।"
 
 #: index
 msgid "Free forever"
-msgstr ""
+msgstr "हमेशा मुफ़्त"
 
 #: index
 msgid "Swipe and tap typing"
-msgstr ""
+msgstr "स्वाइप और टैप से लिखना"
 
 #: index
 msgid "Word suggestions"
-msgstr ""
+msgstr "शब्द सुझाव"
 
 #: index
 msgid "Automatic learning of your typing style"
-msgstr ""
+msgstr "तुम्हारे लिखने के ढंग को अपने आप सीखना"
 
 #: index
 msgid "Managing added words and export"
-msgstr ""
+msgstr "जोड़े गए शब्दों का प्रबंधन और एक्सपोर्ट"
 
 #: index
 msgid "Changing the letter case of a selected word"
-msgstr ""
+msgstr "चुने हुए शब्द के अक्षरों का आकार बदलना"
 
 #: index
 msgid "Moving the cursor sideways with the space bar"
-msgstr ""
+msgstr "स्पेस बार से कर्सर को बगल में खिसकाना"
 
 #: index
 msgid "Deleting by words with a swipe from ⌫"
-msgstr ""
+msgstr "⌫ से स्वाइप करके शब्द-दर-शब्द मिटाना"
 
 #: index
 msgid "The emoji list (hold Enter)"
-msgstr ""
+msgstr "इमोजी सूची (Enter दबाए रखो)"
 
 #: index
 msgid "Number pad and symbols"
-msgstr ""
+msgstr "नंबर पैड और चिह्न"
 
 #: index
 msgid "Keyboard size (tablet, left/right, floating)"
-msgstr ""
+msgstr "कीबोर्ड का आकार (टैबलेट, बाएँ/दाएँ, तैरता)"
 
 #: index
 msgid "Everything in Anax Free, plus"
-msgstr ""
+msgstr "Anax Free की सब चीज़ें, और साथ में"
 
 #: index
 msgid "Anax gestures (select, copy, formatting, letter case, undo and redo)"
-msgstr ""
+msgstr "Anax जेस्चर (चुनना, कॉपी, फ़ॉर्मैटिंग, अक्षरों का आकार, पहले जैसा और दोबारा)"
 
 #: index
 msgid "Advanced text editing (the [I] key)"
-msgstr ""
+msgstr "टेक्स्ट पर विस्तृत काम ([I] की)"
 
 #: index
 msgid "Selecting a line and paragraph with the Anax key"
-msgstr ""
+msgstr "Anax की से लाइन और पैराग्राफ़ चुनना"
 
 #: index
 msgid "Moving the cursor up and down"
-msgstr ""
+msgstr "कर्सर ऊपर-नीचे खिसकाना"
 
 #: index
 msgid "Deleting and selecting by lines"
-msgstr ""
+msgstr "लाइन-दर-लाइन मिटाना और चुनना"
 
 #: index
 msgid "Quick insertion of corner characters by swiping to the space bar"
-msgstr ""
+msgstr "की के कोने वाले अक्षर स्पेस बार तक स्वाइप करके जल्दी डालना"
 
 #: index
 msgid "Emoji in the bar based on the text and emoji swipe gestures"
-msgstr ""
+msgstr "टेक्स्ट के हिसाब से बार में इमोजी और स्वाइप से इमोजी जेस्चर"
 
 #: index
 msgid "A second language and switching languages with the space bar"
-msgstr ""
+msgstr "दूसरी भाषा और स्पेस बार से भाषा बदलना"
 
 #: index
 msgid "Dictation (Google and offline models)"
-msgstr ""
+msgstr "डिक्टेशन (Google और ऑफ़लाइन मॉडल)"
 
 #: index
 msgid "Reading text aloud"
-msgstr ""
+msgstr "टेक्स्ट ज़ोर से पढ़ना"
 
 #: index
 msgid "Read text from a photo"
-msgstr ""
+msgstr "फ़ोटो से टेक्स्ट पढ़ना"
 
 #: index
 msgid "Themes and custom colours"
-msgstr ""
+msgstr "थीम और अपने रंग"
 
 #: index
 msgid ""
@@ -771,9 +774,8 @@ msgid "Anax Keyboard – Privacy Policy"
 msgstr "Anax Keyboard – निजता नीति"
 
 #: privacy
-#, fuzzy
 msgid "Effective 8 December 2026"
-msgstr "21 नवंबर 2026 से लागू"
+msgstr "8 दिसंबर 2026 से प्रभावी"
 
 #: privacy
 msgid ""
@@ -848,20 +850,23 @@ msgstr ""
 msgid ""
 "The camera is used only when you choose “Text from a photo”. The photo is taken by your phone’s camera app or picked by you from your pictures. The text is recognised on the phone (Google ML Kit, offline) – the picture is not uploaded anywhere. The last photo stays only in the app’s private storage and is replaced by the next one."
 msgstr ""
+"कैमरा सिर्फ़ तब इस्तेमाल होता है जब आप “फ़ोटो से टेक्स्ट” चुनते हैं। फ़ोटो आपके फ़ोन का कैमरा ऐप लेता है या आप अपनी तस्वीरों में से चुनते हैं। टेक्स्ट फ़ोन पर ही पहचाना जाता है (Google ML Kit, ऑफ़लाइन) – तस्वीर कहीं अपलोड नहीं होती। आख़िरी फ़ोटो सिर्फ़ ऐप के निजी स्टोरेज में रहती है और अगली फ़ोटो उसकी जगह ले लेती है।"
 
 #: privacy
 msgid ""
 "Text is read by the speech engine installed on your phone (Android text-to-speech). Anax itself sends nothing; the speech engine follows its own policy."
 msgstr ""
+"टेक्स्ट आपके फ़ोन पर इंस्टॉल स्पीच इंजन पढ़ता है (Android टेक्स्ट-टू-स्पीच)। Anax ख़ुद कुछ नहीं भेजता; स्पीच इंजन अपनी नीति का पालन करता है।"
 
 #: privacy
 msgid "Purchases (Anax Pro)"
-msgstr ""
+msgstr "खरीदारी (Anax Pro)"
 
 #: privacy
 msgid ""
 "Anax Pro is bought through Google Play. Payment is handled entirely by Google under its own policy; Anax never sees your payment details. The app only asks Google Play whether Anax Pro has been purchased. The 14-day trial is counted on the phone."
 msgstr ""
+"Anax Pro Google Play के ज़रिए खरीदा जाता है। भुगतान पूरी तरह Google अपनी नीति के अनुसार संभालता है; Anax आपकी भुगतान जानकारी कभी नहीं देखता। ऐप Google Play से सिर्फ़ यह पूछता है कि Anax Pro खरीदा गया है या नहीं। 14 दिन का ट्रायल फ़ोन पर गिना जाता है।"
 
 #: privacy
 msgid "Export and import"

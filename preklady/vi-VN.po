@@ -70,7 +70,7 @@ msgstr "Gói ngôn ngữ"
 
 #: index (atribut / attribute)
 msgid "Play video"
-msgstr ""
+msgstr "Phát video"
 
 #: index
 msgid "Features"
@@ -146,19 +146,19 @@ msgstr "Chuyển giọng nói thành văn bản ngay trên điện thoại."
 
 #: index privacy
 msgid "Read aloud"
-msgstr ""
+msgstr "Đọc to"
 
 #: index
 msgid "Any text read out to you, word by word."
-msgstr ""
+msgstr "Đọc cho bạn bất kỳ văn bản nào, từng từ một."
 
 #: index privacy
 msgid "Text from a photo"
-msgstr ""
+msgstr "Văn bản từ ảnh"
 
 #: index
 msgid "Snap a sign or a page, get editable text."
-msgstr ""
+msgstr "Chụp biển hiệu hoặc trang giấy, nhận văn bản có thể chỉnh sửa."
 
 #: index
 msgid "Clipboard history"
@@ -182,7 +182,7 @@ msgstr "Không Internet, không quảng cáo, không theo dõi."
 
 #: index
 msgid "Typing free forever, Anax Pro 14 days free."
-msgstr ""
+msgstr "Gõ miễn phí mãi mãi, Anax Pro miễn phí 14 ngày."
 
 #: index
 msgid "Screenshots"
@@ -206,7 +206,7 @@ msgstr "Chữ hoa"
 
 #: index
 msgid "Join without a space"
-msgstr ""
+msgstr "Nối liền không dấu cách"
 
 #: index
 msgid "Character from the key corner"
@@ -214,7 +214,7 @@ msgstr "Ký tự ở góc phím"
 
 #: index
 msgid "Accents and characters"
-msgstr ""
+msgstr "Dấu và ký tự"
 
 #: index
 msgid "Glide over the keys like a dragonfly."
@@ -248,7 +248,7 @@ msgstr ""
 
 #: index
 msgid "Copy, cut, paste"
-msgstr ""
+msgstr "Sao chép, cắt, dán"
 
 #: index
 msgid "Undo and redo"
@@ -256,7 +256,7 @@ msgstr "Hoàn tác và làm lại"
 
 #: index
 msgid "Selecting a word, line and paragraph"
-msgstr ""
+msgstr "Chọn từ, dòng và đoạn"
 
 #: index
 msgid "Select all and deselect"
@@ -264,15 +264,15 @@ msgstr "Chọn tất cả và bỏ chọn"
 
 #: index
 msgid "Upper and lower case"
-msgstr ""
+msgstr "Chữ hoa và chữ thường"
 
 #: index
 msgid "Case of selected text"
-msgstr ""
+msgstr "Kiểu chữ của văn bản đã chọn"
 
 #: index
 msgid "Shift and CAPS LOCK"
-msgstr ""
+msgstr "Shift và CAPS LOCK"
 
 #: index
 msgid "Deleting words and lines"
@@ -288,19 +288,19 @@ msgstr "Chỉnh sửa văn bản – phím [I]"
 
 #: index
 msgid "Selecting in text editing"
-msgstr ""
+msgstr "Chọn khi chỉnh sửa văn bản"
 
 #: index
 msgid "Start and end of line, paragraph and text"
-msgstr ""
+msgstr "Đầu và cuối dòng, đoạn và văn bản"
 
 #: index
 msgid "Find"
-msgstr ""
+msgstr "Tìm"
 
 #: index
 msgid "Hiding the keyboard"
-msgstr ""
+msgstr "Ẩn bàn phím"
 
 #: index
 msgid "Agile in the air, agile in your text."
@@ -354,7 +354,7 @@ msgstr ""
 
 #: index
 msgid "Size and position"
-msgstr ""
+msgstr "Kích thước và vị trí"
 
 #: index
 msgid "Taller"
@@ -362,11 +362,11 @@ msgstr "Cao hơn"
 
 #: index
 msgid "One-handed"
-msgstr ""
+msgstr "Một tay"
 
 #: index
 msgid "Tablet (split)"
-msgstr ""
+msgstr "Máy tính bảng (chia đôi)"
 
 #: index
 msgid "Spread your wings, or fold them out of the way."
@@ -400,7 +400,7 @@ msgstr ""
 
 #: index
 msgid "Emoji panel"
-msgstr ""
+msgstr "Bảng emoji"
 
 #: index
 msgid "Catch your emotion mid-air."
@@ -414,7 +414,7 @@ msgstr ""
 
 #: index
 msgid "Typing language"
-msgstr ""
+msgstr "Ngôn ngữ gõ"
 
 #: index
 msgid "Two languages at once"
@@ -446,7 +446,7 @@ msgstr "Đọc chính tả"
 
 #: index
 msgid "Dragonflies are deaf – this one hears you even offline."
-msgstr ""
+msgstr "Chuồn chuồn bị điếc – nhưng con này nghe được bạn cả khi ngoại tuyến."
 
 #: index
 msgid ""
@@ -456,21 +456,23 @@ msgstr ""
 
 #: index
 msgid "Give your eyes a rest. It reads even long texts to you."
-msgstr ""
+msgstr "Hãy cho mắt nghỉ ngơi. Nó đọc cho bạn cả những văn bản dài."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for reading articles and long messages in a conversation, or for checking a message before you send it."
 msgstr ""
+"Giữ phím Anax và chọn loa – Anax đọc to văn bản trong ô nhập bằng giọng của điện thoại và tô sáng từ đang được đọc. Chạm vào bất kỳ từ nào để bắt đầu từ đó, tua tới lui và đặt tốc độ từ 0,75× đến 2×. Tiện để đọc bài báo và tin nhắn dài trong cuộc trò chuyện, hoặc để kiểm tra tin nhắn trước khi gửi."
 
 #: index
 msgid "Nothing escapes its 30,000 lenses. Not even the text you need to copy."
-msgstr ""
+msgstr "Không gì thoát khỏi 30.000 mắt kính của nó. Kể cả văn bản bạn cần sao chép."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the camera: photograph a document, a sign or a screen, or choose a picture. The text is recognised right on your phone, with no internet. Fix what you need, then insert it into the field or copy all of it or just a selection. Another photo adds its text below."
 msgstr ""
+"Giữ phím Anax và chọn máy ảnh: chụp tài liệu, biển hiệu hoặc màn hình, hoặc chọn một ảnh. Văn bản được nhận dạng ngay trên điện thoại, không cần internet. Sửa những gì cần, rồi chèn vào ô nhập hoặc sao chép tất cả hay chỉ phần đã chọn. Ảnh tiếp theo thêm văn bản của nó vào bên dưới."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -510,108 +512,109 @@ msgstr "Chính sách quyền riêng tư →"
 
 #: index
 msgid "There are many kinds of dragonflies. Only one is the emperor."
-msgstr ""
+msgstr "Có nhiều loài chuồn chuồn. Chỉ một loài là hoàng đế."
 
 #: index
 msgid ""
 "Anax is free at its core. You can try the professional features free for 14 days. If you like them and get used to them, you can buy Anax Pro."
 msgstr ""
+"Anax về cơ bản là miễn phí. Bạn có thể dùng thử miễn phí các tính năng chuyên nghiệp trong 14 ngày. Nếu bạn thích và quen với chúng, bạn có thể mua Anax Pro."
 
 #: index
 msgid "Free forever"
-msgstr ""
+msgstr "Miễn phí mãi mãi"
 
 #: index
 msgid "Swipe and tap typing"
-msgstr ""
+msgstr "Gõ bằng vuốt và chạm"
 
 #: index
 msgid "Word suggestions"
-msgstr ""
+msgstr "Gợi ý từ"
 
 #: index
 msgid "Automatic learning of your typing style"
-msgstr ""
+msgstr "Tự động học phong cách gõ của bạn"
 
 #: index
 msgid "Managing added words and export"
-msgstr ""
+msgstr "Quản lý từ đã thêm và xuất"
 
 #: index
 msgid "Changing the letter case of a selected word"
-msgstr ""
+msgstr "Đổi chữ hoa/thường của từ đã chọn"
 
 #: index
 msgid "Moving the cursor sideways with the space bar"
-msgstr ""
+msgstr "Di chuyển con trỏ sang ngang bằng phím cách"
 
 #: index
 msgid "Deleting by words with a swipe from ⌫"
-msgstr ""
+msgstr "Xóa theo từ bằng cách vuốt từ ⌫"
 
 #: index
 msgid "The emoji list (hold Enter)"
-msgstr ""
+msgstr "Danh sách biểu tượng cảm xúc (giữ Enter)"
 
 #: index
 msgid "Number pad and symbols"
-msgstr ""
+msgstr "Bàn phím số và ký hiệu"
 
 #: index
 msgid "Keyboard size (tablet, left/right, floating)"
-msgstr ""
+msgstr "Kích thước bàn phím (máy tính bảng, trái/phải, nổi)"
 
 #: index
 msgid "Everything in Anax Free, plus"
-msgstr ""
+msgstr "Mọi thứ trong Anax Free, cộng thêm"
 
 #: index
 msgid "Anax gestures (select, copy, formatting, letter case, undo and redo)"
-msgstr ""
+msgstr "Cử chỉ Anax (chọn, sao chép, định dạng, chữ hoa/thường, hoàn tác và làm lại)"
 
 #: index
 msgid "Advanced text editing (the [I] key)"
-msgstr ""
+msgstr "Làm việc nâng cao với văn bản (phím [I])"
 
 #: index
 msgid "Selecting a line and paragraph with the Anax key"
-msgstr ""
+msgstr "Chọn dòng và đoạn văn bằng phím Anax"
 
 #: index
 msgid "Moving the cursor up and down"
-msgstr ""
+msgstr "Di chuyển con trỏ lên và xuống"
 
 #: index
 msgid "Deleting and selecting by lines"
-msgstr ""
+msgstr "Xóa và chọn theo dòng"
 
 #: index
 msgid "Quick insertion of corner characters by swiping to the space bar"
-msgstr ""
+msgstr "Chèn nhanh ký tự ở góc phím bằng cách vuốt đến phím cách"
 
 #: index
 msgid "Emoji in the bar based on the text and emoji swipe gestures"
-msgstr ""
+msgstr "Biểu tượng cảm xúc trên thanh theo văn bản và cử chỉ vuốt"
 
 #: index
 msgid "A second language and switching languages with the space bar"
-msgstr ""
+msgstr "Ngôn ngữ thứ hai và đổi ngôn ngữ bằng phím cách"
 
 #: index
 msgid "Dictation (Google and offline models)"
-msgstr ""
+msgstr "Đọc chính tả (Google và mô hình ngoại tuyến)"
 
 #: index
 msgid "Reading text aloud"
-msgstr ""
+msgstr "Đọc to văn bản"
 
 #: index
 msgid "Read text from a photo"
-msgstr ""
+msgstr "Đọc văn bản từ ảnh"
 
 #: index
 msgid "Themes and custom colours"
-msgstr ""
+msgstr "Chủ đề và màu tùy chỉnh"
 
 #: index
 msgid ""
@@ -771,9 +774,8 @@ msgid "Anax Keyboard – Privacy Policy"
 msgstr "Anax Keyboard – Chính sách quyền riêng tư"
 
 #: privacy
-#, fuzzy
 msgid "Effective 8 December 2026"
-msgstr "Có hiệu lực từ ngày 21 tháng 11 năm 2026"
+msgstr "Có hiệu lực từ ngày 8 tháng 12 năm 2026"
 
 #: privacy
 msgid ""
@@ -847,20 +849,23 @@ msgstr ""
 msgid ""
 "The camera is used only when you choose “Text from a photo”. The photo is taken by your phone’s camera app or picked by you from your pictures. The text is recognised on the phone (Google ML Kit, offline) – the picture is not uploaded anywhere. The last photo stays only in the app’s private storage and is replaced by the next one."
 msgstr ""
+"Máy ảnh chỉ được dùng khi bạn chọn “Văn bản từ ảnh”. Ảnh do ứng dụng máy ảnh của điện thoại chụp hoặc do bạn chọn từ ảnh của mình. Văn bản được nhận dạng trên điện thoại (Google ML Kit, ngoại tuyến) – ảnh không được tải lên đâu cả. Ảnh cuối cùng chỉ ở lại trong bộ nhớ riêng của ứng dụng và được thay bằng ảnh tiếp theo."
 
 #: privacy
 msgid ""
 "Text is read by the speech engine installed on your phone (Android text-to-speech). Anax itself sends nothing; the speech engine follows its own policy."
 msgstr ""
+"Văn bản được đọc bởi công cụ giọng nói cài trên điện thoại (chuyển văn bản thành giọng nói của Android). Bản thân Anax không gửi gì; công cụ giọng nói tuân theo chính sách riêng."
 
 #: privacy
 msgid "Purchases (Anax Pro)"
-msgstr ""
+msgstr "Mua hàng (Anax Pro)"
 
 #: privacy
 msgid ""
 "Anax Pro is bought through Google Play. Payment is handled entirely by Google under its own policy; Anax never sees your payment details. The app only asks Google Play whether Anax Pro has been purchased. The 14-day trial is counted on the phone."
 msgstr ""
+"Anax Pro được mua qua Google Play. Việc thanh toán do Google xử lý hoàn toàn theo chính sách riêng; Anax không bao giờ thấy thông tin thanh toán của bạn. Ứng dụng chỉ hỏi Google Play xem Anax Pro đã được mua chưa. Thời gian dùng thử 14 ngày được tính trên điện thoại."
 
 #: privacy
 msgid "Export and import"

@@ -69,7 +69,7 @@ msgstr "Keelepaketid"
 
 #: index (atribut / attribute)
 msgid "Play video"
-msgstr ""
+msgstr "Esita video"
 
 #: index
 msgid "Features"
@@ -145,19 +145,19 @@ msgstr "Kõnest tekstiks otse sinu telefonis."
 
 #: index privacy
 msgid "Read aloud"
-msgstr ""
+msgstr "Ettelugemine"
 
 #: index
 msgid "Any text read out to you, word by word."
-msgstr ""
+msgstr "Loeb sulle ette mis tahes teksti, sõna haaval."
 
 #: index privacy
 msgid "Text from a photo"
-msgstr ""
+msgstr "Tekst fotolt"
 
 #: index
 msgid "Snap a sign or a page, get editable text."
-msgstr ""
+msgstr "Pildista silti või lehte ja saad muudetava teksti."
 
 #: index
 msgid "Clipboard history"
@@ -181,7 +181,7 @@ msgstr "Ilma internetita, ilma reklaamide ja jälgimiseta."
 
 #: index
 msgid "Typing free forever, Anax Pro 14 days free."
-msgstr ""
+msgstr "Tippimine igavesti tasuta, Anax Pro 14 päeva tasuta."
 
 #: index
 msgid "Screenshots"
@@ -205,7 +205,7 @@ msgstr "Suur täht"
 
 #: index
 msgid "Join without a space"
-msgstr ""
+msgstr "Liitmine ilma tühikuta"
 
 #: index
 msgid "Character from the key corner"
@@ -213,7 +213,7 @@ msgstr "Märk klahvi nurgast"
 
 #: index
 msgid "Accents and characters"
-msgstr ""
+msgstr "Diakriitikud ja märgid"
 
 #: index
 msgid "Glide over the keys like a dragonfly."
@@ -247,7 +247,7 @@ msgstr ""
 
 #: index
 msgid "Copy, cut, paste"
-msgstr ""
+msgstr "Kopeeri, lõika, kleebi"
 
 #: index
 msgid "Undo and redo"
@@ -255,7 +255,7 @@ msgstr "Tagasivõtmine ja uuesti tegemine"
 
 #: index
 msgid "Selecting a word, line and paragraph"
-msgstr ""
+msgstr "Sõna, rea ja lõigu valimine"
 
 #: index
 msgid "Select all and deselect"
@@ -263,15 +263,15 @@ msgstr "Kõik valimine ja valiku tühistamine"
 
 #: index
 msgid "Upper and lower case"
-msgstr ""
+msgstr "Suur- ja väiketähed"
 
 #: index
 msgid "Case of selected text"
-msgstr ""
+msgstr "Valitud teksti tähesuurus"
 
 #: index
 msgid "Shift and CAPS LOCK"
-msgstr ""
+msgstr "Shift ja CAPS LOCK"
 
 #: index
 msgid "Deleting words and lines"
@@ -287,19 +287,19 @@ msgstr "Teksti muutmine – klahv [I]"
 
 #: index
 msgid "Selecting in text editing"
-msgstr ""
+msgstr "Valimine teksti muutmisel"
 
 #: index
 msgid "Start and end of line, paragraph and text"
-msgstr ""
+msgstr "Rea, lõigu ja teksti algus ja lõpp"
 
 #: index
 msgid "Find"
-msgstr ""
+msgstr "Otsi"
 
 #: index
 msgid "Hiding the keyboard"
-msgstr ""
+msgstr "Klaviatuuri peitmine"
 
 #: index
 msgid "Agile in the air, agile in your text."
@@ -353,7 +353,7 @@ msgstr ""
 
 #: index
 msgid "Size and position"
-msgstr ""
+msgstr "Suurus ja asukoht"
 
 #: index
 msgid "Taller"
@@ -361,11 +361,11 @@ msgstr "Kõrgem"
 
 #: index
 msgid "One-handed"
-msgstr ""
+msgstr "Ühe käega"
 
 #: index
 msgid "Tablet (split)"
-msgstr ""
+msgstr "Tahvelarvuti (jagatud)"
 
 #: index
 msgid "Spread your wings, or fold them out of the way."
@@ -399,7 +399,7 @@ msgstr ""
 
 #: index
 msgid "Emoji panel"
-msgstr ""
+msgstr "Emojipaneel"
 
 #: index
 msgid "Catch your emotion mid-air."
@@ -413,7 +413,7 @@ msgstr ""
 
 #: index
 msgid "Typing language"
-msgstr ""
+msgstr "Kirjutamise keel"
 
 #: index
 msgid "Two languages at once"
@@ -445,7 +445,7 @@ msgstr "Dikteerimine"
 
 #: index
 msgid "Dragonflies are deaf – this one hears you even offline."
-msgstr ""
+msgstr "Kiilid on kurdid – see kuuleb sind ka võrguühenduseta."
 
 #: index
 msgid ""
@@ -455,21 +455,23 @@ msgstr ""
 
 #: index
 msgid "Give your eyes a rest. It reads even long texts to you."
-msgstr ""
+msgstr "Anna silmadele puhkust. See loeb ette ka pikad tekstid."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for reading articles and long messages in a conversation, or for checking a message before you send it."
 msgstr ""
+"Hoia Anax-klahvi all ja vali kõlar – Anax loeb välja teksti telefoni häälega ette ja tõstab esile loetava sõna. Puuduta mis tahes sõna, et alustada sealt, hüppa edasi ja tagasi ning sea kiirus vahemikus 0,75×–2×. Kasulik artiklite ja vestluse pikkade sõnumite lugemiseks või sõnumi kontrollimiseks enne saatmist."
 
 #: index
 msgid "Nothing escapes its 30,000 lenses. Not even the text you need to copy."
-msgstr ""
+msgstr "Tema 30 000 läätse eest ei pääse miski. Isegi mitte tekst, mida pead kopeerima."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the camera: photograph a document, a sign or a screen, or choose a picture. The text is recognised right on your phone, with no internet. Fix what you need, then insert it into the field or copy all of it or just a selection. Another photo adds its text below."
 msgstr ""
+"Hoia Anax-klahvi all ja vali kaamera: pildista dokumenti, silti või ekraani või vali pilt. Tekst tuvastatakse otse telefonis, ilma internetita. Paranda vajalik ja lisa see siis välja või kopeeri kõik või ainult valik. Järgmine foto lisab oma teksti allapoole."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -509,108 +511,109 @@ msgstr "Privaatsuspoliitika →"
 
 #: index
 msgid "There are many kinds of dragonflies. Only one is the emperor."
-msgstr ""
+msgstr "Kiile on palju liike. Ainult üks on keiser."
 
 #: index
 msgid ""
 "Anax is free at its core. You can try the professional features free for 14 days. If you like them and get used to them, you can buy Anax Pro."
 msgstr ""
+"Anax on põhiosas tasuta. Professionaalseid funktsioone saad 14 päeva tasuta proovida. Kui need meeldivad ja harjud nendega, saad osta Anax Pro."
 
 #: index
 msgid "Free forever"
-msgstr ""
+msgstr "Igavesti tasuta"
 
 #: index
 msgid "Swipe and tap typing"
-msgstr ""
+msgstr "Kirjutamine libistades ja toksides"
 
 #: index
 msgid "Word suggestions"
-msgstr ""
+msgstr "Sõnasoovitused"
 
 #: index
 msgid "Automatic learning of your typing style"
-msgstr ""
+msgstr "Sinu kirjutamisstiili automaatne õppimine"
 
 #: index
 msgid "Managing added words and export"
-msgstr ""
+msgstr "Lisatud sõnade haldus ja eksport"
 
 #: index
 msgid "Changing the letter case of a selected word"
-msgstr ""
+msgstr "Valitud sõna tähesuuruse muutmine"
 
 #: index
 msgid "Moving the cursor sideways with the space bar"
-msgstr ""
+msgstr "Kursori liigutamine tühikuklahviga külgsuunas"
 
 #: index
 msgid "Deleting by words with a swipe from ⌫"
-msgstr ""
+msgstr "Sõnade kaupa kustutamine ⌫-lt libistades"
 
 #: index
 msgid "The emoji list (hold Enter)"
-msgstr ""
+msgstr "Emojide loend (hoia Enterit)"
 
 #: index
 msgid "Number pad and symbols"
-msgstr ""
+msgstr "Numbriklaviatuur ja märgid"
 
 #: index
 msgid "Keyboard size (tablet, left/right, floating)"
-msgstr ""
+msgstr "Klaviatuuri suurus (tahvel, vasak/parem, ujuv)"
 
 #: index
 msgid "Everything in Anax Free, plus"
-msgstr ""
+msgstr "Kõik Anax Free'st ja lisaks"
 
 #: index
 msgid "Anax gestures (select, copy, formatting, letter case, undo and redo)"
-msgstr ""
+msgstr "Anaxi žestid (vali, kopeeri, vorminda, tähesuurus, võta tagasi ja tee uuesti)"
 
 #: index
 msgid "Advanced text editing (the [I] key)"
-msgstr ""
+msgstr "Laiendatud tekstitöö (klahv [I])"
 
 #: index
 msgid "Selecting a line and paragraph with the Anax key"
-msgstr ""
+msgstr "Rea ja lõigu valimine Anaxi klahviga"
 
 #: index
 msgid "Moving the cursor up and down"
-msgstr ""
+msgstr "Kursori liigutamine üles ja alla"
 
 #: index
 msgid "Deleting and selecting by lines"
-msgstr ""
+msgstr "Kustutamine ja valimine ridade kaupa"
 
 #: index
 msgid "Quick insertion of corner characters by swiping to the space bar"
-msgstr ""
+msgstr "Klahvide nurgamärkide kiire lisamine libistades tühikuklahvile"
 
 #: index
 msgid "Emoji in the bar based on the text and emoji swipe gestures"
-msgstr ""
+msgstr "Teksti järgi emojid ribal ja emoji-žestid libistades"
 
 #: index
 msgid "A second language and switching languages with the space bar"
-msgstr ""
+msgstr "Teine keel ja keele vahetamine tühikuklahviga"
 
 #: index
 msgid "Dictation (Google and offline models)"
-msgstr ""
+msgstr "Dikteerimine (Google ja võrguühenduseta mudelid)"
 
 #: index
 msgid "Reading text aloud"
-msgstr ""
+msgstr "Teksti ettelugemine"
 
 #: index
 msgid "Read text from a photo"
-msgstr ""
+msgstr "Loe tekst fotolt"
 
 #: index
 msgid "Themes and custom colours"
-msgstr ""
+msgstr "Teemad ja oma värvid"
 
 #: index
 msgid ""
@@ -771,9 +774,8 @@ msgid "Anax Keyboard – Privacy Policy"
 msgstr "Anax Keyboard – privaatsuspoliitika"
 
 #: privacy
-#, fuzzy
 msgid "Effective 8 December 2026"
-msgstr "Kehtib alates 21.11.2026"
+msgstr "Kehtib alates 8. detsembrist 2026"
 
 #: privacy
 msgid ""
@@ -847,20 +849,23 @@ msgstr ""
 msgid ""
 "The camera is used only when you choose “Text from a photo”. The photo is taken by your phone’s camera app or picked by you from your pictures. The text is recognised on the phone (Google ML Kit, offline) – the picture is not uploaded anywhere. The last photo stays only in the app’s private storage and is replaced by the next one."
 msgstr ""
+"Kaamerat kasutatakse ainult siis, kui valid „Tekst fotolt”. Foto teeb telefoni kaamerarakendus või valid selle oma piltide hulgast. Tekst tuvastatakse telefonis (Google ML Kit, võrguühenduseta) – pilti ei laadita kuhugi üles. Viimane foto jääb ainult rakenduse privaatsesse salvestusruumi ja järgmine asendab selle."
 
 #: privacy
 msgid ""
 "Text is read by the speech engine installed on your phone (Android text-to-speech). Anax itself sends nothing; the speech engine follows its own policy."
 msgstr ""
+"Teksti loeb telefoni installitud kõnemootor (Androidi tekst kõneks). Anax ise ei saada midagi; kõnemootor järgib oma reegleid."
 
 #: privacy
 msgid "Purchases (Anax Pro)"
-msgstr ""
+msgstr "Ostud (Anax Pro)"
 
 #: privacy
 msgid ""
 "Anax Pro is bought through Google Play. Payment is handled entirely by Google under its own policy; Anax never sees your payment details. The app only asks Google Play whether Anax Pro has been purchased. The 14-day trial is counted on the phone."
 msgstr ""
+"Anax Pro ostetakse Google Play kaudu. Makse käsitleb täielikult Google oma reeglite järgi; Anax ei näe kunagi sinu makseandmeid. Rakendus küsib Google Playlt ainult, kas Anax Pro on ostetud. 14-päevast prooviperioodi loetakse telefonis."
 
 #: privacy
 msgid "Export and import"

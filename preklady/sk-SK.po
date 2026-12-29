@@ -69,7 +69,7 @@ msgstr "Jazykové balíčky"
 
 #: index (atribut / attribute)
 msgid "Play video"
-msgstr ""
+msgstr "Prehrať video"
 
 #: index
 msgid "Features"
@@ -145,19 +145,19 @@ msgstr "Prevod reči na text priamo v telefóne."
 
 #: index privacy
 msgid "Read aloud"
-msgstr ""
+msgstr "Čítanie nahlas"
 
 #: index
 msgid "Any text read out to you, word by word."
-msgstr ""
+msgstr "Prečíta ti akýkoľvek text, slovo po slove."
 
 #: index privacy
 msgid "Text from a photo"
-msgstr ""
+msgstr "Text z fotky"
 
 #: index
 msgid "Snap a sign or a page, get editable text."
-msgstr ""
+msgstr "Odfoť tabuľu alebo stránku a máš text na úpravu."
 
 #: index
 msgid "Clipboard history"
@@ -181,7 +181,7 @@ msgstr "Bez internetu, bez reklám a sledovania."
 
 #: index
 msgid "Typing free forever, Anax Pro 14 days free."
-msgstr ""
+msgstr "Písanie zadarmo navždy, Anax Pro 14 dní zadarmo."
 
 #: index
 msgid "Screenshots"
@@ -205,7 +205,7 @@ msgstr "Veľké písmeno"
 
 #: index
 msgid "Join without a space"
-msgstr ""
+msgstr "Spojenie bez medzery"
 
 #: index
 msgid "Character from the key corner"
@@ -213,7 +213,7 @@ msgstr "Znak z rohu klávesu"
 
 #: index
 msgid "Accents and characters"
-msgstr ""
+msgstr "Diakritika a znaky"
 
 #: index
 msgid "Glide over the keys like a dragonfly."
@@ -246,7 +246,7 @@ msgstr ""
 
 #: index
 msgid "Copy, cut, paste"
-msgstr ""
+msgstr "Kopírovať, vystrihnúť, vložiť"
 
 #: index
 msgid "Undo and redo"
@@ -254,7 +254,7 @@ msgstr "Späť a znova"
 
 #: index
 msgid "Selecting a word, line and paragraph"
-msgstr ""
+msgstr "Označenie slova, riadka a odseku"
 
 #: index
 msgid "Select all and deselect"
@@ -262,15 +262,15 @@ msgstr "Označiť všetko a zrušiť označenie"
 
 #: index
 msgid "Upper and lower case"
-msgstr ""
+msgstr "Veľké a malé písmená"
 
 #: index
 msgid "Case of selected text"
-msgstr ""
+msgstr "Veľkosť písmen v označenom texte"
 
 #: index
 msgid "Shift and CAPS LOCK"
-msgstr ""
+msgstr "Shift a CAPS LOCK"
 
 #: index
 msgid "Deleting words and lines"
@@ -286,19 +286,19 @@ msgstr "Úpravy textu – kláves [I]"
 
 #: index
 msgid "Selecting in text editing"
-msgstr ""
+msgstr "Označovanie pri úpravách textu"
 
 #: index
 msgid "Start and end of line, paragraph and text"
-msgstr ""
+msgstr "Začiatok a koniec riadku, odseku a textu"
 
 #: index
 msgid "Find"
-msgstr ""
+msgstr "Hľadať"
 
 #: index
 msgid "Hiding the keyboard"
-msgstr ""
+msgstr "Skrytie klávesnice"
 
 #: index
 msgid "Agile in the air, agile in your text."
@@ -352,7 +352,7 @@ msgstr ""
 
 #: index
 msgid "Size and position"
-msgstr ""
+msgstr "Veľkosť a poloha"
 
 #: index
 msgid "Taller"
@@ -360,11 +360,11 @@ msgstr "Vyššia"
 
 #: index
 msgid "One-handed"
-msgstr ""
+msgstr "Pre jednu ruku"
 
 #: index
 msgid "Tablet (split)"
-msgstr ""
+msgstr "Tablet (rozdelená)"
 
 #: index
 msgid "Spread your wings, or fold them out of the way."
@@ -398,7 +398,7 @@ msgstr ""
 
 #: index
 msgid "Emoji panel"
-msgstr ""
+msgstr "Panel smajlíkov"
 
 #: index
 msgid "Catch your emotion mid-air."
@@ -412,7 +412,7 @@ msgstr ""
 
 #: index
 msgid "Typing language"
-msgstr ""
+msgstr "Jazyk písania"
 
 #: index
 msgid "Two languages at once"
@@ -444,7 +444,7 @@ msgstr "Diktovanie"
 
 #: index
 msgid "Dragonflies are deaf – this one hears you even offline."
-msgstr ""
+msgstr "Hoci sú vážky hluché, táto ťa počuje aj bez pripojenia."
 
 #: index
 msgid ""
@@ -454,21 +454,23 @@ msgstr ""
 
 #: index
 msgid "Give your eyes a rest. It reads even long texts to you."
-msgstr ""
+msgstr "Dopraj očiam oddych. Prečíta ti aj dlhé texty."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for reading articles and long messages in a conversation, or for checking a message before you send it."
 msgstr ""
+"Podrž kláves Anax a vyber reproduktor – Anax prečíta text v poli nahlas hlasom tvojho telefónu a zvýrazní práve čítané slovo. Ťukni na ľubovoľné slovo a začne odtiaľ, preskakuj dopredu a dozadu a nastav rýchlosť od 0,75× do 2×. Šikovné na čítanie článkov a dlhých správ v konverzácii alebo na kontrolu správy pred odoslaním."
 
 #: index
 msgid "Nothing escapes its 30,000 lenses. Not even the text you need to copy."
-msgstr ""
+msgstr "Jej 30 000 šošovkám nič neunikne. Ani text, ktorý potrebuješ skopírovať."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the camera: photograph a document, a sign or a screen, or choose a picture. The text is recognised right on your phone, with no internet. Fix what you need, then insert it into the field or copy all of it or just a selection. Another photo adds its text below."
 msgstr ""
+"Podrž kláves Anax a vyber fotoaparát: odfoť dokument, tabuľu alebo obrazovku, alebo vyber obrázok. Text sa rozpozná priamo v telefóne, bez internetu. Oprav, čo treba, a potom ho vlož do poľa alebo skopíruj celý či len výber. Ďalšia fotka pridá svoj text pod neho."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -508,108 +510,109 @@ msgstr "Zásady ochrany súkromia →"
 
 #: index
 msgid "There are many kinds of dragonflies. Only one is the emperor."
-msgstr ""
+msgstr "Je veľa druhov vážok, kráľom je len jedna."
 
 #: index
 msgid ""
 "Anax is free at its core. You can try the professional features free for 14 days. If you like them and get used to them, you can buy Anax Pro."
 msgstr ""
+"Anax je v základe zadarmo. Profesionálne funkcie si môžeš 14 dní vyskúšať zadarmo. Ak sa ti zapáčia a zvykneš si na ne, môžeš si kúpiť Anax Pro."
 
 #: index
 msgid "Free forever"
-msgstr ""
+msgstr "Zadarmo navždy"
 
 #: index
 msgid "Swipe and tap typing"
-msgstr ""
+msgstr "Písanie ťahom aj ťukaním"
 
 #: index
 msgid "Word suggestions"
-msgstr ""
+msgstr "Návrhy slov"
 
 #: index
 msgid "Automatic learning of your typing style"
-msgstr ""
+msgstr "Automatické učenie štýlu písania"
 
 #: index
 msgid "Managing added words and export"
-msgstr ""
+msgstr "Správa pridaných slov a export"
 
 #: index
 msgid "Changing the letter case of a selected word"
-msgstr ""
+msgstr "Zmena veľkosti písmen označeného slova"
 
 #: index
 msgid "Moving the cursor sideways with the space bar"
-msgstr ""
+msgstr "Posun kurzora medzerníkom do strán"
 
 #: index
 msgid "Deleting by words with a swipe from ⌫"
-msgstr ""
+msgstr "Mazanie po slovách ťahom z ⌫"
 
 #: index
 msgid "The emoji list (hold Enter)"
-msgstr ""
+msgstr "Zoznam smajlíkov (podržanie Enteru)"
 
 #: index
 msgid "Number pad and symbols"
-msgstr ""
+msgstr "Numerická klávesnica a znaky"
 
 #: index
 msgid "Keyboard size (tablet, left/right, floating)"
-msgstr ""
+msgstr "Veľkosť klávesnice (tablet, vľavo/vpravo, plávajúca)"
 
 #: index
 msgid "Everything in Anax Free, plus"
-msgstr ""
+msgstr "Všetko z Anax Free a k tomu"
 
 #: index
 msgid "Anax gestures (select, copy, formatting, letter case, undo and redo)"
-msgstr ""
+msgstr "Gestá Anax (označiť, kopírovať, formátovanie, veľkosť písmen, späť a znova)"
 
 #: index
 msgid "Advanced text editing (the [I] key)"
-msgstr ""
+msgstr "Rozšírená práca s textom (kláves [I])"
 
 #: index
 msgid "Selecting a line and paragraph with the Anax key"
-msgstr ""
+msgstr "Označenie riadku a odseku klávesom Anax"
 
 #: index
 msgid "Moving the cursor up and down"
-msgstr ""
+msgstr "Posun kurzora hore a dole"
 
 #: index
 msgid "Deleting and selecting by lines"
-msgstr ""
+msgstr "Mazanie a označovanie po riadkoch"
 
 #: index
 msgid "Quick insertion of corner characters by swiping to the space bar"
-msgstr ""
+msgstr "Rýchle vloženie znakov z rohu klávesov ťahom na medzerník"
 
 #: index
 msgid "Emoji in the bar based on the text and emoji swipe gestures"
-msgstr ""
+msgstr "Smajlíky v lište podľa textu a gestá smajlíkov ťahom"
 
 #: index
 msgid "A second language and switching languages with the space bar"
-msgstr ""
+msgstr "Druhý jazyk a prepínanie jazykov medzerníkom"
 
 #: index
 msgid "Dictation (Google and offline models)"
-msgstr ""
+msgstr "Diktovanie (Google aj offline modely)"
 
 #: index
 msgid "Reading text aloud"
-msgstr ""
+msgstr "Čítanie textu nahlas"
 
 #: index
 msgid "Read text from a photo"
-msgstr ""
+msgstr "Načítať text z fotky"
 
 #: index
 msgid "Themes and custom colours"
-msgstr ""
+msgstr "Motívy a vlastné farby"
 
 #: index
 msgid ""
@@ -769,9 +772,8 @@ msgid "Anax Keyboard – Privacy Policy"
 msgstr "Anax Keyboard – Zásady ochrany súkromia"
 
 #: privacy
-#, fuzzy
 msgid "Effective 8 December 2026"
-msgstr "Platné od 21. 11. 2026"
+msgstr "Platné od 8. 12. 2026"
 
 #: privacy
 msgid ""
@@ -845,20 +847,23 @@ msgstr ""
 msgid ""
 "The camera is used only when you choose “Text from a photo”. The photo is taken by your phone’s camera app or picked by you from your pictures. The text is recognised on the phone (Google ML Kit, offline) – the picture is not uploaded anywhere. The last photo stays only in the app’s private storage and is replaced by the next one."
 msgstr ""
+"Fotoaparát sa použije, len keď zvolíš „Text z fotky“. Fotku urobí aplikácia fotoaparátu v telefóne alebo ju vyberieš z obrázkov. Text sa rozpozná v telefóne (Google ML Kit, offline) – obrázok sa nikam neodosiela. Posledná fotka zostáva len v súkromnom úložisku aplikácie a nahradí ju ďalšia."
 
 #: privacy
 msgid ""
 "Text is read by the speech engine installed on your phone (Android text-to-speech). Anax itself sends nothing; the speech engine follows its own policy."
 msgstr ""
+"Text číta hlasový modul nainštalovaný v telefóne (prevod textu na reč v Androide). Anax sám nič neodosiela; hlasový modul sa riadi vlastnými pravidlami."
 
 #: privacy
 msgid "Purchases (Anax Pro)"
-msgstr ""
+msgstr "Nákupy (Anax Pro)"
 
 #: privacy
 msgid ""
 "Anax Pro is bought through Google Play. Payment is handled entirely by Google under its own policy; Anax never sees your payment details. The app only asks Google Play whether Anax Pro has been purchased. The 14-day trial is counted on the phone."
 msgstr ""
+"Anax Pro sa kupuje cez Google Play. Platbu celú zabezpečuje Google podľa vlastných pravidiel; Anax tvoje platobné údaje nikdy nevidí. Aplikácia sa Google Play pýta len na to, či je Anax Pro kúpený. 14-dňová skúška sa počíta v telefóne."
 
 #: privacy
 msgid "Export and import"

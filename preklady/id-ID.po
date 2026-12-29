@@ -69,7 +69,7 @@ msgstr "Paket bahasa"
 
 #: index (atribut / attribute)
 msgid "Play video"
-msgstr ""
+msgstr "Putar video"
 
 #: index
 msgid "Features"
@@ -145,19 +145,19 @@ msgstr "Ucapan jadi teks langsung di ponselmu."
 
 #: index privacy
 msgid "Read aloud"
-msgstr ""
+msgstr "Bacakan"
 
 #: index
 msgid "Any text read out to you, word by word."
-msgstr ""
+msgstr "Membacakan teks apa pun untuk Anda, kata demi kata."
 
 #: index privacy
 msgid "Text from a photo"
-msgstr ""
+msgstr "Teks dari foto"
 
 #: index
 msgid "Snap a sign or a page, get editable text."
-msgstr ""
+msgstr "Foto papan tanda atau halaman, dapatkan teks yang bisa diedit."
 
 #: index
 msgid "Clipboard history"
@@ -181,7 +181,7 @@ msgstr "Tanpa internet, tanpa iklan, tanpa pelacakan."
 
 #: index
 msgid "Typing free forever, Anax Pro 14 days free."
-msgstr ""
+msgstr "Mengetik gratis selamanya, Anax Pro gratis 14 hari."
 
 #: index
 msgid "Screenshots"
@@ -205,7 +205,7 @@ msgstr "Huruf kapital"
 
 #: index
 msgid "Join without a space"
-msgstr ""
+msgstr "Sambung tanpa spasi"
 
 #: index
 msgid "Character from the key corner"
@@ -213,7 +213,7 @@ msgstr "Karakter dari sudut tombol"
 
 #: index
 msgid "Accents and characters"
-msgstr ""
+msgstr "Aksen dan karakter"
 
 #: index
 msgid "Glide over the keys like a dragonfly."
@@ -247,7 +247,7 @@ msgstr ""
 
 #: index
 msgid "Copy, cut, paste"
-msgstr ""
+msgstr "Salin, potong, tempel"
 
 #: index
 msgid "Undo and redo"
@@ -255,7 +255,7 @@ msgstr "Urungkan dan ulangi"
 
 #: index
 msgid "Selecting a word, line and paragraph"
-msgstr ""
+msgstr "Memilih kata, baris, dan paragraf"
 
 #: index
 msgid "Select all and deselect"
@@ -263,15 +263,15 @@ msgstr "Pilih semua dan batal pilih"
 
 #: index
 msgid "Upper and lower case"
-msgstr ""
+msgstr "Huruf besar dan kecil"
 
 #: index
 msgid "Case of selected text"
-msgstr ""
+msgstr "Huruf pada teks yang dipilih"
 
 #: index
 msgid "Shift and CAPS LOCK"
-msgstr ""
+msgstr "Shift dan CAPS LOCK"
 
 #: index
 msgid "Deleting words and lines"
@@ -287,19 +287,19 @@ msgstr "Edit teks – tombol [I]"
 
 #: index
 msgid "Selecting in text editing"
-msgstr ""
+msgstr "Memilih saat mengedit teks"
 
 #: index
 msgid "Start and end of line, paragraph and text"
-msgstr ""
+msgstr "Awal dan akhir baris, paragraf, dan teks"
 
 #: index
 msgid "Find"
-msgstr ""
+msgstr "Cari"
 
 #: index
 msgid "Hiding the keyboard"
-msgstr ""
+msgstr "Menyembunyikan keyboard"
 
 #: index
 msgid "Agile in the air, agile in your text."
@@ -353,7 +353,7 @@ msgstr ""
 
 #: index
 msgid "Size and position"
-msgstr ""
+msgstr "Ukuran dan posisi"
 
 #: index
 msgid "Taller"
@@ -361,11 +361,11 @@ msgstr "Lebih tinggi"
 
 #: index
 msgid "One-handed"
-msgstr ""
+msgstr "Satu tangan"
 
 #: index
 msgid "Tablet (split)"
-msgstr ""
+msgstr "Tablet (terbagi)"
 
 #: index
 msgid "Spread your wings, or fold them out of the way."
@@ -399,7 +399,7 @@ msgstr ""
 
 #: index
 msgid "Emoji panel"
-msgstr ""
+msgstr "Panel emoji"
 
 #: index
 msgid "Catch your emotion mid-air."
@@ -413,7 +413,7 @@ msgstr ""
 
 #: index
 msgid "Typing language"
-msgstr ""
+msgstr "Bahasa ketik"
 
 #: index
 msgid "Two languages at once"
@@ -445,7 +445,7 @@ msgstr "Dikte"
 
 #: index
 msgid "Dragonflies are deaf – this one hears you even offline."
-msgstr ""
+msgstr "Capung itu tuli – yang ini mendengar Anda bahkan saat offline."
 
 #: index
 msgid ""
@@ -455,21 +455,23 @@ msgstr ""
 
 #: index
 msgid "Give your eyes a rest. It reads even long texts to you."
-msgstr ""
+msgstr "Istirahatkan mata Anda. Ia membacakan teks panjang sekalipun."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for reading articles and long messages in a conversation, or for checking a message before you send it."
 msgstr ""
+"Tahan tombol Anax dan pilih speaker – Anax membacakan teks di kolom dengan suara ponsel Anda dan menyorot kata yang sedang dibaca. Ketuk kata mana saja untuk mulai dari sana, lompat maju dan mundur, dan atur kecepatan dari 0,75× hingga 2×. Berguna untuk membaca artikel dan pesan panjang dalam percakapan, atau memeriksa pesan sebelum dikirim."
 
 #: index
 msgid "Nothing escapes its 30,000 lenses. Not even the text you need to copy."
-msgstr ""
+msgstr "Tak ada yang lolos dari 30.000 lensanya. Bahkan teks yang perlu Anda salin."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the camera: photograph a document, a sign or a screen, or choose a picture. The text is recognised right on your phone, with no internet. Fix what you need, then insert it into the field or copy all of it or just a selection. Another photo adds its text below."
 msgstr ""
+"Tahan tombol Anax dan pilih kamera: foto dokumen, papan tanda, atau layar, atau pilih gambar. Teks dikenali langsung di ponsel, tanpa internet. Perbaiki yang perlu, lalu sisipkan ke kolom atau salin semuanya atau hanya pilihan. Foto berikutnya menambahkan teksnya di bawah."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -509,108 +511,109 @@ msgstr "Kebijakan privasi →"
 
 #: index
 msgid "There are many kinds of dragonflies. Only one is the emperor."
-msgstr ""
+msgstr "Ada banyak jenis capung. Hanya satu yang menjadi kaisar."
 
 #: index
 msgid ""
 "Anax is free at its core. You can try the professional features free for 14 days. If you like them and get used to them, you can buy Anax Pro."
 msgstr ""
+"Anax pada dasarnya gratis. Fitur profesional bisa Anda coba gratis selama 14 hari. Jika Anda menyukainya dan terbiasa, Anda bisa membeli Anax Pro."
 
 #: index
 msgid "Free forever"
-msgstr ""
+msgstr "Gratis selamanya"
 
 #: index
 msgid "Swipe and tap typing"
-msgstr ""
+msgstr "Mengetik dengan geser dan ketuk"
 
 #: index
 msgid "Word suggestions"
-msgstr ""
+msgstr "Saran kata"
 
 #: index
 msgid "Automatic learning of your typing style"
-msgstr ""
+msgstr "Pembelajaran otomatis gaya mengetikmu"
 
 #: index
 msgid "Managing added words and export"
-msgstr ""
+msgstr "Kelola kata tambahan dan ekspor"
 
 #: index
 msgid "Changing the letter case of a selected word"
-msgstr ""
+msgstr "Ubah huruf besar/kecil kata yang dipilih"
 
 #: index
 msgid "Moving the cursor sideways with the space bar"
-msgstr ""
+msgstr "Memindah kursor ke samping dengan spasi"
 
 #: index
 msgid "Deleting by words with a swipe from ⌫"
-msgstr ""
+msgstr "Menghapus per kata dengan menggeser dari ⌫"
 
 #: index
 msgid "The emoji list (hold Enter)"
-msgstr ""
+msgstr "Daftar emoji (tahan Enter)"
 
 #: index
 msgid "Number pad and symbols"
-msgstr ""
+msgstr "Papan angka dan simbol"
 
 #: index
 msgid "Keyboard size (tablet, left/right, floating)"
-msgstr ""
+msgstr "Ukuran keyboard (tablet, kiri/kanan, mengambang)"
 
 #: index
 msgid "Everything in Anax Free, plus"
-msgstr ""
+msgstr "Semua yang ada di Anax Free, plus"
 
 #: index
 msgid "Anax gestures (select, copy, formatting, letter case, undo and redo)"
-msgstr ""
+msgstr "Gestur Anax (pilih, salin, format, huruf besar/kecil, urungkan dan ulangi)"
 
 #: index
 msgid "Advanced text editing (the [I] key)"
-msgstr ""
+msgstr "Kerja teks lanjutan (tombol [I])"
 
 #: index
 msgid "Selecting a line and paragraph with the Anax key"
-msgstr ""
+msgstr "Memilih baris dan paragraf dengan tombol Anax"
 
 #: index
 msgid "Moving the cursor up and down"
-msgstr ""
+msgstr "Memindah kursor ke atas dan ke bawah"
 
 #: index
 msgid "Deleting and selecting by lines"
-msgstr ""
+msgstr "Menghapus dan memilih per baris"
 
 #: index
 msgid "Quick insertion of corner characters by swiping to the space bar"
-msgstr ""
+msgstr "Sisip cepat karakter di sudut tombol dengan menggeser ke spasi"
 
 #: index
 msgid "Emoji in the bar based on the text and emoji swipe gestures"
-msgstr ""
+msgstr "Emoji di bilah sesuai teks dan gestur emoji dengan geser"
 
 #: index
 msgid "A second language and switching languages with the space bar"
-msgstr ""
+msgstr "Bahasa kedua dan ganti bahasa dengan spasi"
 
 #: index
 msgid "Dictation (Google and offline models)"
-msgstr ""
+msgstr "Dikte (Google dan model offline)"
 
 #: index
 msgid "Reading text aloud"
-msgstr ""
+msgstr "Membacakan teks"
 
 #: index
 msgid "Read text from a photo"
-msgstr ""
+msgstr "Ambil teks dari foto"
 
 #: index
 msgid "Themes and custom colours"
-msgstr ""
+msgstr "Tema dan warna sendiri"
 
 #: index
 msgid ""
@@ -770,9 +773,8 @@ msgid "Anax Keyboard – Privacy Policy"
 msgstr "Anax Keyboard – Kebijakan Privasi"
 
 #: privacy
-#, fuzzy
 msgid "Effective 8 December 2026"
-msgstr "Berlaku sejak 21 November 2026"
+msgstr "Berlaku mulai 8 Desember 2026"
 
 #: privacy
 msgid ""
@@ -846,20 +848,23 @@ msgstr ""
 msgid ""
 "The camera is used only when you choose “Text from a photo”. The photo is taken by your phone’s camera app or picked by you from your pictures. The text is recognised on the phone (Google ML Kit, offline) – the picture is not uploaded anywhere. The last photo stays only in the app’s private storage and is replaced by the next one."
 msgstr ""
+"Kamera hanya digunakan saat Anda memilih “Teks dari foto”. Foto diambil oleh aplikasi kamera ponsel Anda atau Anda pilih dari gambar Anda. Teks dikenali di ponsel (Google ML Kit, offline) – gambar tidak diunggah ke mana pun. Foto terakhir hanya tersimpan di penyimpanan pribadi aplikasi dan digantikan oleh foto berikutnya."
 
 #: privacy
 msgid ""
 "Text is read by the speech engine installed on your phone (Android text-to-speech). Anax itself sends nothing; the speech engine follows its own policy."
 msgstr ""
+"Teks dibacakan oleh mesin suara yang terpasang di ponsel Anda (teks-ke-ucapan Android). Anax sendiri tidak mengirim apa pun; mesin suara mengikuti kebijakannya sendiri."
 
 #: privacy
 msgid "Purchases (Anax Pro)"
-msgstr ""
+msgstr "Pembelian (Anax Pro)"
 
 #: privacy
 msgid ""
 "Anax Pro is bought through Google Play. Payment is handled entirely by Google under its own policy; Anax never sees your payment details. The app only asks Google Play whether Anax Pro has been purchased. The 14-day trial is counted on the phone."
 msgstr ""
+"Anax Pro dibeli melalui Google Play. Pembayaran sepenuhnya ditangani Google sesuai kebijakannya sendiri; Anax tidak pernah melihat detail pembayaran Anda. Aplikasi hanya menanyakan ke Google Play apakah Anax Pro sudah dibeli. Masa uji coba 14 hari dihitung di ponsel."
 
 #: privacy
 msgid "Export and import"

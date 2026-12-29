@@ -69,7 +69,7 @@ msgstr "Paketat gjuhësore"
 
 #: index (atribut / attribute)
 msgid "Play video"
-msgstr ""
+msgstr "Luaj videon"
 
 #: index
 msgid "Features"
@@ -145,19 +145,19 @@ msgstr "Nga e folura në tekst, drejtpërdrejt në telefon."
 
 #: index privacy
 msgid "Read aloud"
-msgstr ""
+msgstr "Lexim me zë"
 
 #: index
 msgid "Any text read out to you, word by word."
-msgstr ""
+msgstr "Të lexon çdo tekst, fjalë për fjalë."
 
 #: index privacy
 msgid "Text from a photo"
-msgstr ""
+msgstr "Tekst nga fotoja"
 
 #: index
 msgid "Snap a sign or a page, get editable text."
-msgstr ""
+msgstr "Fotografo një tabelë ose faqe dhe merr tekst të redaktueshëm."
 
 #: index
 msgid "Clipboard history"
@@ -181,7 +181,7 @@ msgstr "Pa internet, pa reklama, pa gjurmim."
 
 #: index
 msgid "Typing free forever, Anax Pro 14 days free."
-msgstr ""
+msgstr "Shkrim falas përgjithmonë, Anax Pro 14 ditë falas."
 
 #: index
 msgid "Screenshots"
@@ -205,7 +205,7 @@ msgstr "Shkronjë e madhe"
 
 #: index
 msgid "Join without a space"
-msgstr ""
+msgstr "Bashkim pa hapësirë"
 
 #: index
 msgid "Character from the key corner"
@@ -213,7 +213,7 @@ msgstr "Karakteri nga këndi i tastit"
 
 #: index
 msgid "Accents and characters"
-msgstr ""
+msgstr "Shenjat diakritike dhe karakteret"
 
 #: index
 msgid "Glide over the keys like a dragonfly."
@@ -247,7 +247,7 @@ msgstr ""
 
 #: index
 msgid "Copy, cut, paste"
-msgstr ""
+msgstr "Kopjo, prit, ngjit"
 
 #: index
 msgid "Undo and redo"
@@ -255,7 +255,7 @@ msgstr "Zhbëj dhe ribëj"
 
 #: index
 msgid "Selecting a word, line and paragraph"
-msgstr ""
+msgstr "Zgjedhja e fjalës, rreshtit dhe paragrafit"
 
 #: index
 msgid "Select all and deselect"
@@ -263,15 +263,15 @@ msgstr "Zgjidh të gjitha dhe anulo përzgjedhjen"
 
 #: index
 msgid "Upper and lower case"
-msgstr ""
+msgstr "Shkronjat e mëdha dhe të vogla"
 
 #: index
 msgid "Case of selected text"
-msgstr ""
+msgstr "Shkronjat e mëdha/të vogla në tekstin e zgjedhur"
 
 #: index
 msgid "Shift and CAPS LOCK"
-msgstr ""
+msgstr "Shift dhe CAPS LOCK"
 
 #: index
 msgid "Deleting words and lines"
@@ -287,19 +287,19 @@ msgstr "Modifikimi i tekstit – tasti [I]"
 
 #: index
 msgid "Selecting in text editing"
-msgstr ""
+msgstr "Përzgjedhja gjatë redaktimit të tekstit"
 
 #: index
 msgid "Start and end of line, paragraph and text"
-msgstr ""
+msgstr "Fillimi dhe fundi i rreshtit, paragrafit dhe tekstit"
 
 #: index
 msgid "Find"
-msgstr ""
+msgstr "Gjej"
 
 #: index
 msgid "Hiding the keyboard"
-msgstr ""
+msgstr "Fshehja e tastierës"
 
 #: index
 msgid "Agile in the air, agile in your text."
@@ -353,7 +353,7 @@ msgstr ""
 
 #: index
 msgid "Size and position"
-msgstr ""
+msgstr "Madhësia dhe pozicioni"
 
 #: index
 msgid "Taller"
@@ -361,11 +361,11 @@ msgstr "Më e lartë"
 
 #: index
 msgid "One-handed"
-msgstr ""
+msgstr "Me një dorë"
 
 #: index
 msgid "Tablet (split)"
-msgstr ""
+msgstr "Tablet (e ndarë)"
 
 #: index
 msgid "Spread your wings, or fold them out of the way."
@@ -399,7 +399,7 @@ msgstr ""
 
 #: index
 msgid "Emoji panel"
-msgstr ""
+msgstr "Paneli i emoji-ve"
 
 #: index
 msgid "Catch your emotion mid-air."
@@ -413,7 +413,7 @@ msgstr ""
 
 #: index
 msgid "Typing language"
-msgstr ""
+msgstr "Gjuha e shkrimit"
 
 #: index
 msgid "Two languages at once"
@@ -445,7 +445,7 @@ msgstr "Diktimi"
 
 #: index
 msgid "Dragonflies are deaf – this one hears you even offline."
-msgstr ""
+msgstr "Pilivesat janë të shurdhra – kjo të dëgjon edhe jashtë linje."
 
 #: index
 msgid ""
@@ -455,21 +455,23 @@ msgstr ""
 
 #: index
 msgid "Give your eyes a rest. It reads even long texts to you."
-msgstr ""
+msgstr "Jepu sytë një pushim. Të lexon edhe tekste të gjata."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for reading articles and long messages in a conversation, or for checking a message before you send it."
 msgstr ""
+"Mbaj shtypur tastin Anax dhe zgjidh altoparlantin – Anax e lexon me zë tekstin në fushë me zërin e telefonit tënd dhe thekson fjalën që po lexohet. Prek çdo fjalë për të filluar prej andej, kalo përpara e prapa dhe cakto shpejtësinë nga 0,75× në 2×. E dobishme për të lexuar artikuj dhe mesazhe të gjata në një bisedë, ose për të kontrolluar një mesazh para se ta dërgosh."
 
 #: index
 msgid "Nothing escapes its 30,000 lenses. Not even the text you need to copy."
-msgstr ""
+msgstr "Asgjë nuk u shpëton 30 000 lenteve të saj. As teksti që duhet të kopjosh."
 
 #: index
 msgid ""
 "Hold the Anax key and pick the camera: photograph a document, a sign or a screen, or choose a picture. The text is recognised right on your phone, with no internet. Fix what you need, then insert it into the field or copy all of it or just a selection. Another photo adds its text below."
 msgstr ""
+"Mbaj shtypur tastin Anax dhe zgjidh kamerën: fotografo një dokument, një tabelë ose një ekran, ose zgjidh një figurë. Teksti njihet drejtpërdrejt në telefon, pa internet. Korrigjo ç’duhet, pastaj fute në fushë ose kopjo të gjithë ose vetëm një përzgjedhje. Një foto tjetër e shton tekstin e vet poshtë."
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -509,108 +511,109 @@ msgstr "Politika e privatësisë →"
 
 #: index
 msgid "There are many kinds of dragonflies. Only one is the emperor."
-msgstr ""
+msgstr "Ka shumë lloje pilivesash. Vetëm njëra është perandori."
 
 #: index
 msgid ""
 "Anax is free at its core. You can try the professional features free for 14 days. If you like them and get used to them, you can buy Anax Pro."
 msgstr ""
+"Anax është falas në bazë. Funksionet profesionale mund t’i provosh falas për 14 ditë. Nëse të pëlqejnë dhe mësohesh me to, mund të blesh Anax Pro."
 
 #: index
 msgid "Free forever"
-msgstr ""
+msgstr "Falas përgjithmonë"
 
 #: index
 msgid "Swipe and tap typing"
-msgstr ""
+msgstr "Shkrim me rrëshqitje dhe prekje"
 
 #: index
 msgid "Word suggestions"
-msgstr ""
+msgstr "Sugjerime fjalësh"
 
 #: index
 msgid "Automatic learning of your typing style"
-msgstr ""
+msgstr "Mësim automatik i stilit tënd të shkrimit"
 
 #: index
 msgid "Managing added words and export"
-msgstr ""
+msgstr "Menaxhimi i fjalëve të shtuara dhe eksporti"
 
 #: index
 msgid "Changing the letter case of a selected word"
-msgstr ""
+msgstr "Ndryshimi i shkronjave të mëdha/vogla të fjalës së përzgjedhur"
 
 #: index
 msgid "Moving the cursor sideways with the space bar"
-msgstr ""
+msgstr "Lëvizja e kursorit anash me hapësirën"
 
 #: index
 msgid "Deleting by words with a swipe from ⌫"
-msgstr ""
+msgstr "Fshirje fjalë pas fjale duke rrëshqitur nga ⌫"
 
 #: index
 msgid "The emoji list (hold Enter)"
-msgstr ""
+msgstr "Lista e emoji (mbaj Enter)"
 
 #: index
 msgid "Number pad and symbols"
-msgstr ""
+msgstr "Tastiera numerike dhe simbolet"
 
 #: index
 msgid "Keyboard size (tablet, left/right, floating)"
-msgstr ""
+msgstr "Madhësia e tastierës (tablet, majtas/djathtas, lundruese)"
 
 #: index
 msgid "Everything in Anax Free, plus"
-msgstr ""
+msgstr "Gjithçka nga Anax Free, plus"
 
 #: index
 msgid "Anax gestures (select, copy, formatting, letter case, undo and redo)"
-msgstr ""
+msgstr "Gjestet Anax (përzgjidh, kopjo, formatim, shkronja të mëdha/vogla, zhbëj dhe ribëj)"
 
 #: index
 msgid "Advanced text editing (the [I] key)"
-msgstr ""
+msgstr "Punë e zgjeruar me tekstin (tasti [I])"
 
 #: index
 msgid "Selecting a line and paragraph with the Anax key"
-msgstr ""
+msgstr "Përzgjedhja e rreshtit dhe paragrafit me tastin Anax"
 
 #: index
 msgid "Moving the cursor up and down"
-msgstr ""
+msgstr "Lëvizja e kursorit lart e poshtë"
 
 #: index
 msgid "Deleting and selecting by lines"
-msgstr ""
+msgstr "Fshirja dhe përzgjedhja sipas rreshtave"
 
 #: index
 msgid "Quick insertion of corner characters by swiping to the space bar"
-msgstr ""
+msgstr "Futja e shpejtë e shenjave të qosheve duke rrëshqitur te hapësira"
 
 #: index
 msgid "Emoji in the bar based on the text and emoji swipe gestures"
-msgstr ""
+msgstr "Emoji në shirit sipas tekstit dhe gjeste emoji me rrëshqitje"
 
 #: index
 msgid "A second language and switching languages with the space bar"
-msgstr ""
+msgstr "Gjuha e dytë dhe ndërrimi i gjuhës me hapësirën"
 
 #: index
 msgid "Dictation (Google and offline models)"
-msgstr ""
+msgstr "Diktim (Google dhe modele jashtë linje)"
 
 #: index
 msgid "Reading text aloud"
-msgstr ""
+msgstr "Leximi i tekstit me zë"
 
 #: index
 msgid "Read text from a photo"
-msgstr ""
+msgstr "Lexo tekstin nga një foto"
 
 #: index
 msgid "Themes and custom colours"
-msgstr ""
+msgstr "Tema dhe ngjyra të tuat"
 
 #: index
 msgid ""
@@ -771,9 +774,8 @@ msgid "Anax Keyboard – Privacy Policy"
 msgstr "Anax Keyboard – Politika e privatësisë"
 
 #: privacy
-#, fuzzy
 msgid "Effective 8 December 2026"
-msgstr "Në fuqi nga 21 nëntori 2026"
+msgstr "Në fuqi nga 8 dhjetori 2026"
 
 #: privacy
 msgid ""
@@ -847,20 +849,23 @@ msgstr ""
 msgid ""
 "The camera is used only when you choose “Text from a photo”. The photo is taken by your phone’s camera app or picked by you from your pictures. The text is recognised on the phone (Google ML Kit, offline) – the picture is not uploaded anywhere. The last photo stays only in the app’s private storage and is replaced by the next one."
 msgstr ""
+"Kamera përdoret vetëm kur zgjedh “Tekst nga foto”. Foton e bën aplikacioni i kamerës së telefonit ose e zgjedh ti nga figurat e tua. Teksti njihet në telefon (Google ML Kit, jashtë linje) – figura nuk ngarkohet askund. Foto e fundit mbetet vetëm në hapësirën private të aplikacionit dhe zëvendësohet nga e radhës."
 
 #: privacy
 msgid ""
 "Text is read by the speech engine installed on your phone (Android text-to-speech). Anax itself sends nothing; the speech engine follows its own policy."
 msgstr ""
+"Tekstin e lexon motori i të folurit i instaluar në telefon (konvertimi tekst-në-zë i Android). Vetë Anax nuk dërgon asgjë; motori i të folurit ndjek politikën e vet."
 
 #: privacy
 msgid "Purchases (Anax Pro)"
-msgstr ""
+msgstr "Blerjet (Anax Pro)"
 
 #: privacy
 msgid ""
 "Anax Pro is bought through Google Play. Payment is handled entirely by Google under its own policy; Anax never sees your payment details. The app only asks Google Play whether Anax Pro has been purchased. The 14-day trial is counted on the phone."
 msgstr ""
+"Anax Pro blihet përmes Google Play. Pagesën e trajton tërësisht Google sipas politikës së vet; Anax nuk i sheh kurrë të dhënat e tua të pagesës. Aplikacioni e pyet Google Play vetëm nëse Anax Pro është blerë. Prova 14-ditore numërohet në telefon."
 
 #: privacy
 msgid "Export and import"
