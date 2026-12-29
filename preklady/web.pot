@@ -180,6 +180,10 @@ msgstr ""
 msgid "Typing free forever, Anax Pro 14 days free."
 msgstr ""
 
+#: index
+msgid "Screenshots"
+msgstr ""
+
 #: index (atribut / attribute)
 msgid "Previous"
 msgstr ""

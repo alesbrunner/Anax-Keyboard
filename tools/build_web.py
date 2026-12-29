@@ -57,7 +57,10 @@ def hero(html, lang):
     def rep(m):
         f = f'media/hero/{lang}{m.group(1) or ""}.webp'
         return '../' + f if os.path.exists(os.path.join(SITE, f)) else m.group(0)
-    return re.sub(r'\.\./media/hero/en-US(-light)?\.webp', rep, html)
+    html = re.sub(r'\.\./media/hero/en-US(-light)?\.webp', rep, html)
+    # snímky obrazovky: media/shots/<jazyk>/N.webp, když jsou (zatím čeština); jinak anglické
+    if os.path.isdir(os.path.join(SITE, f'media/shots/{lang}')): html = html.replace('../media/shots/en-US/', f'../media/shots/{lang}/')
+    return html
 def keep_set():
     f = os.path.join(PO_DIR, 'neprekladat.txt')
     return {l.rstrip('\n') for l in open(f, encoding='utf-8') if l.strip() and not l.startswith('#')} if os.path.exists(f) else set()

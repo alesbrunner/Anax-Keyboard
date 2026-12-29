@@ -68,6 +68,10 @@ msgstr "Abrir Google Play"
 msgid "Language packs"
 msgstr "Paquetes de idioma"
 
+#: index (atribut / attribute)
+msgid "Play video"
+msgstr ""
+
 #: index
 msgid "Features"
 msgstr "Funcións"
@@ -140,6 +144,22 @@ msgstr "Ditado sen conexión"
 msgid "Speech to text right on your phone."
 msgstr "De voz a texto directamente no teu teléfono."
 
+#: index privacy
+msgid "Read aloud"
+msgstr ""
+
+#: index
+msgid "Any text read out to you, word by word."
+msgstr ""
+
+#: index privacy
+msgid "Text from a photo"
+msgstr ""
+
+#: index
+msgid "Snap a sign or a page, get editable text."
+msgstr ""
+
 #: index
 msgid "Clipboard history"
 msgstr "Historial do portapapeis"
@@ -160,6 +180,14 @@ msgstr "Leva as túas palabras aprendidas ao teu teléfono novo."
 msgid "No internet, no ads, no tracking."
 msgstr "Sen internet, sen anuncios, sen rastrexo."
 
+#: index
+msgid "Typing free forever, Anax Pro 14 days free."
+msgstr ""
+
+#: index
+msgid "Screenshots"
+msgstr "Capturas de pantalla"
+
 #: index (atribut / attribute)
 msgid "Previous"
 msgstr "Anterior"
@@ -177,8 +205,16 @@ msgid "Capital letter"
 msgstr "Maiúscula"
 
 #: index
+msgid "Join without a space"
+msgstr ""
+
+#: index
 msgid "Character from the key corner"
 msgstr "Carácter da esquina da tecla"
+
+#: index
+msgid "Accents and characters"
+msgstr ""
 
 #: index
 msgid "Glide over the keys like a dragonfly."
@@ -211,20 +247,32 @@ msgstr ""
 "A partir das palabras anteriores, suxire o que probablemente escribirás despois – tras un espazo, só tes que tocala. Usa o contexto para distinguir palabras parecidas e aprende as palabras que realmente usas. Se ao teclear unha palabra cometes unha gralla, a barra amosa o que escribiches xunto á corrección, e a barra espazadora insire a corrección resaltada."
 
 #: index
-msgid "Copy and paste"
-msgstr "Copiar e pegar"
+msgid "Copy, cut, paste"
+msgstr ""
 
 #: index
 msgid "Undo and redo"
 msgstr "Desfacer e refacer"
 
 #: index
+msgid "Selecting a word, line and paragraph"
+msgstr ""
+
+#: index
 msgid "Select all and deselect"
 msgstr "Seleccionar todo e anular a selección"
 
 #: index
-msgid "UPPER / lower case"
-msgstr "MAIÚSCULAS / minúsculas"
+msgid "Upper and lower case"
+msgstr ""
+
+#: index
+msgid "Case of selected text"
+msgstr ""
+
+#: index
+msgid "Shift and CAPS LOCK"
+msgstr ""
 
 #: index
 msgid "Deleting words and lines"
@@ -239,12 +287,20 @@ msgid "Text editing – the [I] key"
 msgstr "Edición de texto – a tecla [I]"
 
 #: index
-msgid "Selecting several lines"
-msgstr "Seleccionar varias liñas"
+msgid "Selecting in text editing"
+msgstr ""
 
 #: index
-msgid "Start and end"
-msgstr "Inicio e final"
+msgid "Start and end of line, paragraph and text"
+msgstr ""
+
+#: index
+msgid "Find"
+msgstr ""
+
+#: index
+msgid "Hiding the keyboard"
+msgstr ""
 
 #: index
 msgid "Agile in the air, agile in your text."
@@ -297,24 +353,20 @@ msgstr ""
 "Escolle un tema predefinido ou define as túas propias cores para o resalte, as teclas, as teclas especiais, o fondo e o texto. Tamén podes axustar o tamaño da letra na barra de suxestións, a vibración e o son das teclas."
 
 #: index
-msgid "Full"
-msgstr "Completo"
+msgid "Size and position"
+msgstr ""
 
 #: index
 msgid "Taller"
 msgstr "Máis alto"
 
 #: index
-msgid "Smaller and lifted"
-msgstr "Máis pequeno e elevado"
+msgid "One-handed"
+msgstr ""
 
 #: index
-msgid "Tablet"
-msgstr "Tableta"
-
-#: index
-msgid "Floating"
-msgstr "Flotante"
+msgid "Tablet (split)"
+msgstr ""
 
 #: index
 msgid "Spread your wings, or fold them out of the way."
@@ -335,14 +387,6 @@ msgid "Calculator"
 msgstr "Calculadora"
 
 #: index
-msgid "Percent and brackets"
-msgstr "Porcentaxe e parénteses"
-
-#: index
-msgid "Scientific calculator"
-msgstr "Calculadora científica"
-
-#: index
 msgid ""
 "A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
@@ -355,8 +399,8 @@ msgstr ""
 "Mantén premida a tecla [I] para o teclado numérico: números grandes para introducir rapidamente teléfonos e importes. A calculadora calcula directamente na barra de suxestións e insire o resultado no texto. Manexa porcentaxes (200 + 10 % = 220) e parénteses, e o modo científico engade funcións, potencias, graos e radiáns – sen cambiar de aplicación."
 
 #: index
-msgid "Emoji from a word"
-msgstr "Emoji a partir dunha palabra"
+msgid "Emoji panel"
+msgstr ""
 
 #: index
 msgid "Catch your emotion mid-air."
@@ -369,12 +413,12 @@ msgstr ""
 "Desliza ou escribe unha palabra – como «heart», «beer» ou «sad» – e Anax ofréceche o emoji na barra de suxestións. Tamén funciona o atallo :) ou, simplemente, escolle un da lista."
 
 #: index
-msgid "Two languages at once"
-msgstr "Dous idiomas á vez"
+msgid "Typing language"
+msgstr ""
 
 #: index
-msgid "A new word for the dictionary"
-msgstr "Unha palabra nova para o dicionario"
+msgid "Two languages at once"
+msgstr "Dous idiomas á vez"
 
 #: index
 msgid "Hindi"
@@ -401,14 +445,32 @@ msgid "Dictation"
 msgstr "Ditado"
 
 #: index
-msgid "Hears you. Tells no one."
-msgstr "Escóitate. Non llo conta a ninguén."
+msgid "Dragonflies are deaf – this one hears you even offline."
+msgstr ""
 
 #: index
 msgid ""
 "Hold the Anax key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
 msgstr ""
 "Mantén premida a tecla Anax e escolle o micrófono – o texto aparece mentres falas. A voz convértese en texto directamente no teu teléfono (modelos Parakeet e Omnilingual), sen internet. Se queres, tamén podes usar o recoñecemento de Google. As palabras recoñecidas compróbanse co dicionario."
+
+#: index
+msgid "Give your eyes a rest. It reads even long texts to you."
+msgstr ""
+
+#: index
+msgid ""
+"Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for reading articles and long messages in a conversation, or for checking a message before you send it."
+msgstr ""
+
+#: index
+msgid "Nothing escapes its 30,000 lenses. Not even the text you need to copy."
+msgstr ""
+
+#: index
+msgid ""
+"Hold the Anax key and pick the camera: photograph a document, a sign or a screen, or choose a picture. The text is recognised right on your phone, with no internet. Fix what you need, then insert it into the field or copy all of it or just a selection. Another photo adds its text below."
+msgstr ""
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -447,14 +509,115 @@ msgid "Privacy policy →"
 msgstr "Política de privacidade →"
 
 #: index
+msgid "There are many kinds of dragonflies. Only one is the emperor."
+msgstr ""
+
+#: index
+msgid ""
+"Anax is free at its core. You can try the professional features free for 14 days. If you like them and get used to them, you can buy Anax Pro."
+msgstr ""
+
+#: index
+msgid "Free forever"
+msgstr ""
+
+#: index
+msgid "Swipe and tap typing"
+msgstr ""
+
+#: index
+msgid "Word suggestions"
+msgstr ""
+
+#: index
+msgid "Automatic learning of your typing style"
+msgstr ""
+
+#: index
+msgid "Managing added words and export"
+msgstr ""
+
+#: index
+msgid "Changing the letter case of a selected word"
+msgstr ""
+
+#: index
+msgid "Moving the cursor sideways with the space bar"
+msgstr ""
+
+#: index
+msgid "Deleting by words with a swipe from ⌫"
+msgstr ""
+
+#: index
+msgid "The emoji list (hold Enter)"
+msgstr ""
+
+#: index
+msgid "Number pad and symbols"
+msgstr ""
+
+#: index
+msgid "Keyboard size (tablet, left/right, floating)"
+msgstr ""
+
+#: index
+msgid "Everything in Anax Free, plus"
+msgstr ""
+
+#: index
+msgid "Anax gestures (select, copy, formatting, letter case, undo and redo)"
+msgstr ""
+
+#: index
+msgid "Advanced text editing (the [I] key)"
+msgstr ""
+
+#: index
+msgid "Selecting a line and paragraph with the Anax key"
+msgstr ""
+
+#: index
+msgid "Moving the cursor up and down"
+msgstr ""
+
+#: index
+msgid "Deleting and selecting by lines"
+msgstr ""
+
+#: index
+msgid "Quick insertion of corner characters by swiping to the space bar"
+msgstr ""
+
+#: index
+msgid "Emoji in the bar based on the text and emoji swipe gestures"
+msgstr ""
+
+#: index
+msgid "A second language and switching languages with the space bar"
+msgstr ""
+
+#: index
+msgid "Dictation (Google and offline models)"
+msgstr ""
+
+#: index
+msgid "Reading text aloud"
+msgstr ""
+
+#: index
+msgid "Read text from a photo"
+msgstr ""
+
+#: index
+msgid "Themes and custom colours"
+msgstr ""
+
+#: index
 msgid ""
 "<span class=\"o1\">They say when a dragonfly lands on you, change is coming into your life.</span>Let this one land on your fingertips."
 msgstr ""
 "<span class=\"o1\">Din que, cando unha libélula pousa en ti, chega un cambio á túa vida.</span>Deixa que esta pouse na punta dos teus dedos."
-
-#: index (lišta klávesnice – slova oddělená mezerou / keyboard suggestion words, space-separated)
-msgid "is fast smart private and yours"
-msgstr "é rápido listo privado e teu"
 
 #: languages
 msgid "Anax Keyboard – language packs"
@@ -608,7 +771,8 @@ msgid "Anax Keyboard – Privacy Policy"
 msgstr "Anax Keyboard – Política de privacidade"
 
 #: privacy
-msgid "Effective 21 November 2026"
+#, fuzzy
+msgid "Effective 8 December 2026"
 msgstr "En vigor desde o 21 de novembro de 2026"
 
 #: privacy
@@ -678,6 +842,25 @@ msgid ""
 "You download voice models yourself in your browser; the app does not need the internet for that."
 msgstr ""
 "Os modelos de voz descárgalos ti mesmo no navegador; a aplicación non precisa internet para iso."
+
+#: privacy
+msgid ""
+"The camera is used only when you choose “Text from a photo”. The photo is taken by your phone’s camera app or picked by you from your pictures. The text is recognised on the phone (Google ML Kit, offline) – the picture is not uploaded anywhere. The last photo stays only in the app’s private storage and is replaced by the next one."
+msgstr ""
+
+#: privacy
+msgid ""
+"Text is read by the speech engine installed on your phone (Android text-to-speech). Anax itself sends nothing; the speech engine follows its own policy."
+msgstr ""
+
+#: privacy
+msgid "Purchases (Anax Pro)"
+msgstr ""
+
+#: privacy
+msgid ""
+"Anax Pro is bought through Google Play. Payment is handled entirely by Google under its own policy; Anax never sees your payment details. The app only asks Google Play whether Anax Pro has been purchased. The 14-day trial is counted on the phone."
+msgstr ""
 
 #: privacy
 msgid "Export and import"

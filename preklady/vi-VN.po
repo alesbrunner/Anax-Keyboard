@@ -68,6 +68,10 @@ msgstr "Mở Google Play"
 msgid "Language packs"
 msgstr "Gói ngôn ngữ"
 
+#: index (atribut / attribute)
+msgid "Play video"
+msgstr ""
+
 #: index
 msgid "Features"
 msgstr "Tính năng"
@@ -140,6 +144,22 @@ msgstr "Đọc chính tả ngoại tuyến"
 msgid "Speech to text right on your phone."
 msgstr "Chuyển giọng nói thành văn bản ngay trên điện thoại."
 
+#: index privacy
+msgid "Read aloud"
+msgstr ""
+
+#: index
+msgid "Any text read out to you, word by word."
+msgstr ""
+
+#: index privacy
+msgid "Text from a photo"
+msgstr ""
+
+#: index
+msgid "Snap a sign or a page, get editable text."
+msgstr ""
+
 #: index
 msgid "Clipboard history"
 msgstr "Lịch sử bảng nhớ tạm"
@@ -160,6 +180,14 @@ msgstr "Mang các từ đã học sang điện thoại mới."
 msgid "No internet, no ads, no tracking."
 msgstr "Không Internet, không quảng cáo, không theo dõi."
 
+#: index
+msgid "Typing free forever, Anax Pro 14 days free."
+msgstr ""
+
+#: index
+msgid "Screenshots"
+msgstr "Ảnh chụp màn hình"
+
 #: index (atribut / attribute)
 msgid "Previous"
 msgstr "Trước"
@@ -177,8 +205,16 @@ msgid "Capital letter"
 msgstr "Chữ hoa"
 
 #: index
+msgid "Join without a space"
+msgstr ""
+
+#: index
 msgid "Character from the key corner"
 msgstr "Ký tự ở góc phím"
+
+#: index
+msgid "Accents and characters"
+msgstr ""
 
 #: index
 msgid "Glide over the keys like a dragonfly."
@@ -211,20 +247,32 @@ msgstr ""
 "Dựa vào các từ phía trước, bàn phím gợi ý từ bạn có thể sẽ gõ tiếp – sau dấu cách, chỉ cần chạm vào. Nó dựa vào ngữ cảnh để phân biệt các từ giống nhau và học những từ bạn thực sự dùng. Khi bạn gõ nhầm một từ, thanh gợi ý hiển thị từ bạn đã gõ bên cạnh từ sửa, và phím cách sẽ chèn từ sửa được tô sáng."
 
 #: index
-msgid "Copy and paste"
-msgstr "Sao chép và dán"
+msgid "Copy, cut, paste"
+msgstr ""
 
 #: index
 msgid "Undo and redo"
 msgstr "Hoàn tác và làm lại"
 
 #: index
+msgid "Selecting a word, line and paragraph"
+msgstr ""
+
+#: index
 msgid "Select all and deselect"
 msgstr "Chọn tất cả và bỏ chọn"
 
 #: index
-msgid "UPPER / lower case"
-msgstr "CHỮ HOA / chữ thường"
+msgid "Upper and lower case"
+msgstr ""
+
+#: index
+msgid "Case of selected text"
+msgstr ""
+
+#: index
+msgid "Shift and CAPS LOCK"
+msgstr ""
 
 #: index
 msgid "Deleting words and lines"
@@ -239,12 +287,20 @@ msgid "Text editing – the [I] key"
 msgstr "Chỉnh sửa văn bản – phím [I]"
 
 #: index
-msgid "Selecting several lines"
-msgstr "Chọn nhiều dòng"
+msgid "Selecting in text editing"
+msgstr ""
 
 #: index
-msgid "Start and end"
-msgstr "Đầu và cuối"
+msgid "Start and end of line, paragraph and text"
+msgstr ""
+
+#: index
+msgid "Find"
+msgstr ""
+
+#: index
+msgid "Hiding the keyboard"
+msgstr ""
 
 #: index
 msgid "Agile in the air, agile in your text."
@@ -297,24 +353,20 @@ msgstr ""
 "Chọn một chủ đề có sẵn hoặc tự đặt màu cho phần tô sáng, phím, phím đặc biệt, nền và chữ. Bạn cũng có thể điều chỉnh cỡ chữ trên thanh gợi ý, độ rung và âm thanh phím."
 
 #: index
-msgid "Full"
-msgstr "Đầy đủ"
+msgid "Size and position"
+msgstr ""
 
 #: index
 msgid "Taller"
 msgstr "Cao hơn"
 
 #: index
-msgid "Smaller and lifted"
-msgstr "Nhỏ hơn và nâng lên"
+msgid "One-handed"
+msgstr ""
 
 #: index
-msgid "Tablet"
-msgstr "Máy tính bảng"
-
-#: index
-msgid "Floating"
-msgstr "Nổi"
+msgid "Tablet (split)"
+msgstr ""
 
 #: index
 msgid "Spread your wings, or fold them out of the way."
@@ -335,14 +387,6 @@ msgid "Calculator"
 msgstr "Máy tính"
 
 #: index
-msgid "Percent and brackets"
-msgstr "Phần trăm và dấu ngoặc"
-
-#: index
-msgid "Scientific calculator"
-msgstr "Máy tính khoa học"
-
-#: index
 msgid ""
 "A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
@@ -355,8 +399,8 @@ msgstr ""
 "Nhấn giữ phím [I] để mở bàn phím số: chữ số lớn giúp nhập nhanh số điện thoại và số tiền. Máy tính tính toán ngay trên thanh gợi ý và chèn kết quả vào văn bản. Máy tính xử lý được phần trăm (200 + 10% = 220) và dấu ngoặc, còn chế độ khoa học bổ sung hàm số, lũy thừa, độ và radian – không cần chuyển ứng dụng."
 
 #: index
-msgid "Emoji from a word"
-msgstr "Emoji từ một từ"
+msgid "Emoji panel"
+msgstr ""
 
 #: index
 msgid "Catch your emotion mid-air."
@@ -369,12 +413,12 @@ msgstr ""
 "Vuốt hoặc gõ một từ – như “heart”, “beer” hay “sad” – và Anax sẽ đề xuất emoji ngay trên thanh gợi ý. Ký hiệu tắt :) cũng dùng được, hoặc bạn chỉ cần chọn từ danh sách."
 
 #: index
-msgid "Two languages at once"
-msgstr "Hai ngôn ngữ cùng lúc"
+msgid "Typing language"
+msgstr ""
 
 #: index
-msgid "A new word for the dictionary"
-msgstr "Từ mới cho từ điển"
+msgid "Two languages at once"
+msgstr "Hai ngôn ngữ cùng lúc"
 
 #: index
 msgid "Hindi"
@@ -401,14 +445,32 @@ msgid "Dictation"
 msgstr "Đọc chính tả"
 
 #: index
-msgid "Hears you. Tells no one."
-msgstr "Nghe bạn nói. Không kể với ai."
+msgid "Dragonflies are deaf – this one hears you even offline."
+msgstr ""
 
 #: index
 msgid ""
 "Hold the Anax key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
 msgstr ""
 "Nhấn giữ phím Anax và chọn micrô – văn bản hiện ra ngay khi bạn nói. Giọng nói được chuyển thành văn bản ngay trên điện thoại (mô hình Parakeet và Omnilingual), không cần Internet. Nếu muốn, bạn cũng có thể dùng tính năng nhận dạng của Google. Các từ nhận dạng được sẽ được đối chiếu với từ điển."
+
+#: index
+msgid "Give your eyes a rest. It reads even long texts to you."
+msgstr ""
+
+#: index
+msgid ""
+"Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for reading articles and long messages in a conversation, or for checking a message before you send it."
+msgstr ""
+
+#: index
+msgid "Nothing escapes its 30,000 lenses. Not even the text you need to copy."
+msgstr ""
+
+#: index
+msgid ""
+"Hold the Anax key and pick the camera: photograph a document, a sign or a screen, or choose a picture. The text is recognised right on your phone, with no internet. Fix what you need, then insert it into the field or copy all of it or just a selection. Another photo adds its text below."
+msgstr ""
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -447,14 +509,115 @@ msgid "Privacy policy →"
 msgstr "Chính sách quyền riêng tư →"
 
 #: index
+msgid "There are many kinds of dragonflies. Only one is the emperor."
+msgstr ""
+
+#: index
+msgid ""
+"Anax is free at its core. You can try the professional features free for 14 days. If you like them and get used to them, you can buy Anax Pro."
+msgstr ""
+
+#: index
+msgid "Free forever"
+msgstr ""
+
+#: index
+msgid "Swipe and tap typing"
+msgstr ""
+
+#: index
+msgid "Word suggestions"
+msgstr ""
+
+#: index
+msgid "Automatic learning of your typing style"
+msgstr ""
+
+#: index
+msgid "Managing added words and export"
+msgstr ""
+
+#: index
+msgid "Changing the letter case of a selected word"
+msgstr ""
+
+#: index
+msgid "Moving the cursor sideways with the space bar"
+msgstr ""
+
+#: index
+msgid "Deleting by words with a swipe from ⌫"
+msgstr ""
+
+#: index
+msgid "The emoji list (hold Enter)"
+msgstr ""
+
+#: index
+msgid "Number pad and symbols"
+msgstr ""
+
+#: index
+msgid "Keyboard size (tablet, left/right, floating)"
+msgstr ""
+
+#: index
+msgid "Everything in Anax Free, plus"
+msgstr ""
+
+#: index
+msgid "Anax gestures (select, copy, formatting, letter case, undo and redo)"
+msgstr ""
+
+#: index
+msgid "Advanced text editing (the [I] key)"
+msgstr ""
+
+#: index
+msgid "Selecting a line and paragraph with the Anax key"
+msgstr ""
+
+#: index
+msgid "Moving the cursor up and down"
+msgstr ""
+
+#: index
+msgid "Deleting and selecting by lines"
+msgstr ""
+
+#: index
+msgid "Quick insertion of corner characters by swiping to the space bar"
+msgstr ""
+
+#: index
+msgid "Emoji in the bar based on the text and emoji swipe gestures"
+msgstr ""
+
+#: index
+msgid "A second language and switching languages with the space bar"
+msgstr ""
+
+#: index
+msgid "Dictation (Google and offline models)"
+msgstr ""
+
+#: index
+msgid "Reading text aloud"
+msgstr ""
+
+#: index
+msgid "Read text from a photo"
+msgstr ""
+
+#: index
+msgid "Themes and custom colours"
+msgstr ""
+
+#: index
 msgid ""
 "<span class=\"o1\">They say when a dragonfly lands on you, change is coming into your life.</span>Let this one land on your fingertips."
 msgstr ""
 "<span class=\"o1\">Người ta nói rằng khi chuồn chuồn đậu lên người bạn, cuộc đời bạn sắp có đổi thay.</span>Hãy để chú chuồn chuồn này đậu trên đầu ngón tay bạn."
-
-#: index (lišta klávesnice – slova oddělená mezerou / keyboard suggestion words, space-separated)
-msgid "is fast smart private and yours"
-msgstr "nhanh thông minh riêng tư và của bạn"
 
 #: languages
 msgid "Anax Keyboard – language packs"
@@ -608,7 +771,8 @@ msgid "Anax Keyboard – Privacy Policy"
 msgstr "Anax Keyboard – Chính sách quyền riêng tư"
 
 #: privacy
-msgid "Effective 21 November 2026"
+#, fuzzy
+msgid "Effective 8 December 2026"
 msgstr "Có hiệu lực từ ngày 21 tháng 11 năm 2026"
 
 #: privacy
@@ -678,6 +842,25 @@ msgid ""
 "You download voice models yourself in your browser; the app does not need the internet for that."
 msgstr ""
 "Bạn tự tải mô hình giọng nói về bằng trình duyệt; ứng dụng không cần Internet cho việc đó."
+
+#: privacy
+msgid ""
+"The camera is used only when you choose “Text from a photo”. The photo is taken by your phone’s camera app or picked by you from your pictures. The text is recognised on the phone (Google ML Kit, offline) – the picture is not uploaded anywhere. The last photo stays only in the app’s private storage and is replaced by the next one."
+msgstr ""
+
+#: privacy
+msgid ""
+"Text is read by the speech engine installed on your phone (Android text-to-speech). Anax itself sends nothing; the speech engine follows its own policy."
+msgstr ""
+
+#: privacy
+msgid "Purchases (Anax Pro)"
+msgstr ""
+
+#: privacy
+msgid ""
+"Anax Pro is bought through Google Play. Payment is handled entirely by Google under its own policy; Anax never sees your payment details. The app only asks Google Play whether Anax Pro has been purchased. The 14-day trial is counted on the phone."
+msgstr ""
 
 #: privacy
 msgid "Export and import"

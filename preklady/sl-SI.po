@@ -68,6 +68,10 @@ msgstr "Odpri Google Play"
 msgid "Language packs"
 msgstr "Jezikovni paketi"
 
+#: index (atribut / attribute)
+msgid "Play video"
+msgstr ""
+
 #: index
 msgid "Features"
 msgstr "Funkcije"
@@ -140,6 +144,22 @@ msgstr "Narekovanje brez povezave"
 msgid "Speech to text right on your phone."
 msgstr "Govor v besedilo kar v telefonu."
 
+#: index privacy
+msgid "Read aloud"
+msgstr ""
+
+#: index
+msgid "Any text read out to you, word by word."
+msgstr ""
+
+#: index privacy
+msgid "Text from a photo"
+msgstr ""
+
+#: index
+msgid "Snap a sign or a page, get editable text."
+msgstr ""
+
 #: index
 msgid "Clipboard history"
 msgstr "Zgodovina odložišča"
@@ -160,6 +180,14 @@ msgstr "Naučene besede preneseš v nov telefon."
 msgid "No internet, no ads, no tracking."
 msgstr "Brez interneta, brez oglasov, brez sledenja."
 
+#: index
+msgid "Typing free forever, Anax Pro 14 days free."
+msgstr ""
+
+#: index
+msgid "Screenshots"
+msgstr "Posnetki zaslona"
+
 #: index (atribut / attribute)
 msgid "Previous"
 msgstr "Prejšnji"
@@ -177,8 +205,16 @@ msgid "Capital letter"
 msgstr "Velika začetnica"
 
 #: index
+msgid "Join without a space"
+msgstr ""
+
+#: index
 msgid "Character from the key corner"
 msgstr "Znak iz kota tipke"
+
+#: index
+msgid "Accents and characters"
+msgstr ""
 
 #: index
 msgid "Glide over the keys like a dragonfly."
@@ -211,20 +247,32 @@ msgstr ""
 "Glede na prejšnje besede ponudi besedo, ki bo verjetno sledila – po presledku se je samo dotakni. Iz konteksta loči podobne besede in se uči besed, ki jih res uporabljaš. Ko pri tipkanju narediš napako, vrstica pokaže napisano poleg popravka, preslednica pa vstavi označeni popravek."
 
 #: index
-msgid "Copy and paste"
-msgstr "Kopiraj in prilepi"
+msgid "Copy, cut, paste"
+msgstr ""
 
 #: index
 msgid "Undo and redo"
 msgstr "Razveljavi in ponovi"
 
 #: index
+msgid "Selecting a word, line and paragraph"
+msgstr ""
+
+#: index
 msgid "Select all and deselect"
 msgstr "Izberi vse in prekliči izbor"
 
 #: index
-msgid "UPPER / lower case"
-msgstr "VELIKE / male črke"
+msgid "Upper and lower case"
+msgstr ""
+
+#: index
+msgid "Case of selected text"
+msgstr ""
+
+#: index
+msgid "Shift and CAPS LOCK"
+msgstr ""
 
 #: index
 msgid "Deleting words and lines"
@@ -239,12 +287,20 @@ msgid "Text editing – the [I] key"
 msgstr "Urejanje besedila – tipka [I]"
 
 #: index
-msgid "Selecting several lines"
-msgstr "Označevanje več vrstic"
+msgid "Selecting in text editing"
+msgstr ""
 
 #: index
-msgid "Start and end"
-msgstr "Začetek in konec"
+msgid "Start and end of line, paragraph and text"
+msgstr ""
+
+#: index
+msgid "Find"
+msgstr ""
+
+#: index
+msgid "Hiding the keyboard"
+msgstr ""
 
 #: index
 msgid "Agile in the air, agile in your text."
@@ -297,24 +353,20 @@ msgstr ""
 "Izberi pripravljeno temo ali nastavi lastne barve za poudarke, tipke, posebne tipke, ozadje in besedilo. Prilagodiš lahko tudi velikost pisave v vrstici predlogov, vibriranje in zvoke tipk."
 
 #: index
-msgid "Full"
-msgstr "Cela"
+msgid "Size and position"
+msgstr ""
 
 #: index
 msgid "Taller"
 msgstr "Višja"
 
 #: index
-msgid "Smaller and lifted"
-msgstr "Manjša in dvignjena"
+msgid "One-handed"
+msgstr ""
 
 #: index
-msgid "Tablet"
-msgstr "Tablica"
-
-#: index
-msgid "Floating"
-msgstr "Plavajoča"
+msgid "Tablet (split)"
+msgstr ""
 
 #: index
 msgid "Spread your wings, or fold them out of the way."
@@ -335,14 +387,6 @@ msgid "Calculator"
 msgstr "Kalkulator"
 
 #: index
-msgid "Percent and brackets"
-msgstr "Odstotki in oklepaji"
-
-#: index
-msgid "Scientific calculator"
-msgstr "Znanstveni kalkulator"
-
-#: index
 msgid ""
 "A dragonfly can calculate its prey’s trajectory without a calculator. You might need one."
 msgstr ""
@@ -355,8 +399,8 @@ msgstr ""
 "Pridrži tipko [I] za številčnico: velike številke za hiter vnos telefonskih številk in zneskov. Kalkulator računa kar v vrstici predlogov in rezultat vstavi v besedilo. Obvlada odstotke (200 + 10 % = 220) in oklepaje, znanstveni način pa doda funkcije, potence, stopinje in radiane – brez preklapljanja med aplikacijami."
 
 #: index
-msgid "Emoji from a word"
-msgstr "Emodži iz besede"
+msgid "Emoji panel"
+msgstr ""
 
 #: index
 msgid "Catch your emotion mid-air."
@@ -369,12 +413,12 @@ msgstr ""
 "S potegom ali tapkanjem napiši besedo – na primer „srce“, „pivo“ ali „žalosten“ – in Anax ti v vrstici predlogov ponudi emodži. Deluje tudi okrajšava :), lahko pa ga preprosto izbereš s seznama."
 
 #: index
-msgid "Two languages at once"
-msgstr "Dva jezika hkrati"
+msgid "Typing language"
+msgstr ""
 
 #: index
-msgid "A new word for the dictionary"
-msgstr "Nova beseda v slovar"
+msgid "Two languages at once"
+msgstr "Dva jezika hkrati"
 
 #: index
 msgid "Hindi"
@@ -401,14 +445,32 @@ msgid "Dictation"
 msgstr "Narekovanje"
 
 #: index
-msgid "Hears you. Tells no one."
-msgstr "Sliši te. Nikomur ne pove."
+msgid "Dragonflies are deaf – this one hears you even offline."
+msgstr ""
 
 #: index
 msgid ""
 "Hold the Anax key and pick the microphone – the text appears as you speak. Speech is turned into text right on your phone (Parakeet and Omnilingual models), with no internet. If you like, you can use Google recognition instead. Recognised words are checked against the dictionary."
 msgstr ""
 "Pridrži tipko Anax in izberi mikrofon – besedilo se izpisuje, medtem ko govoriš. Govor se v besedilo pretvori kar v telefonu (modela Parakeet in Omnilingual), brez interneta. Če želiš, lahko namesto tega uporabiš prepoznavanje govora Google. Prepoznane besede se preverijo s slovarjem."
+
+#: index
+msgid "Give your eyes a rest. It reads even long texts to you."
+msgstr ""
+
+#: index
+msgid ""
+"Hold the Anax key and pick the speaker – Anax reads the text in the field aloud with your phone’s own voice and highlights the word being read. Tap any word to start from there, skip back and forth, and set the speed from 0.75× to 2×. Handy for reading articles and long messages in a conversation, or for checking a message before you send it."
+msgstr ""
+
+#: index
+msgid "Nothing escapes its 30,000 lenses. Not even the text you need to copy."
+msgstr ""
+
+#: index
+msgid ""
+"Hold the Anax key and pick the camera: photograph a document, a sign or a screen, or choose a picture. The text is recognised right on your phone, with no internet. Fix what you need, then insert it into the field or copy all of it or just a selection. Another photo adds its text below."
+msgstr ""
 
 #: index
 msgid "Remembers your copies. Forgets your secrets."
@@ -447,14 +509,115 @@ msgid "Privacy policy →"
 msgstr "Pravilnik o zasebnosti →"
 
 #: index
+msgid "There are many kinds of dragonflies. Only one is the emperor."
+msgstr ""
+
+#: index
+msgid ""
+"Anax is free at its core. You can try the professional features free for 14 days. If you like them and get used to them, you can buy Anax Pro."
+msgstr ""
+
+#: index
+msgid "Free forever"
+msgstr ""
+
+#: index
+msgid "Swipe and tap typing"
+msgstr ""
+
+#: index
+msgid "Word suggestions"
+msgstr ""
+
+#: index
+msgid "Automatic learning of your typing style"
+msgstr ""
+
+#: index
+msgid "Managing added words and export"
+msgstr ""
+
+#: index
+msgid "Changing the letter case of a selected word"
+msgstr ""
+
+#: index
+msgid "Moving the cursor sideways with the space bar"
+msgstr ""
+
+#: index
+msgid "Deleting by words with a swipe from ⌫"
+msgstr ""
+
+#: index
+msgid "The emoji list (hold Enter)"
+msgstr ""
+
+#: index
+msgid "Number pad and symbols"
+msgstr ""
+
+#: index
+msgid "Keyboard size (tablet, left/right, floating)"
+msgstr ""
+
+#: index
+msgid "Everything in Anax Free, plus"
+msgstr ""
+
+#: index
+msgid "Anax gestures (select, copy, formatting, letter case, undo and redo)"
+msgstr ""
+
+#: index
+msgid "Advanced text editing (the [I] key)"
+msgstr ""
+
+#: index
+msgid "Selecting a line and paragraph with the Anax key"
+msgstr ""
+
+#: index
+msgid "Moving the cursor up and down"
+msgstr ""
+
+#: index
+msgid "Deleting and selecting by lines"
+msgstr ""
+
+#: index
+msgid "Quick insertion of corner characters by swiping to the space bar"
+msgstr ""
+
+#: index
+msgid "Emoji in the bar based on the text and emoji swipe gestures"
+msgstr ""
+
+#: index
+msgid "A second language and switching languages with the space bar"
+msgstr ""
+
+#: index
+msgid "Dictation (Google and offline models)"
+msgstr ""
+
+#: index
+msgid "Reading text aloud"
+msgstr ""
+
+#: index
+msgid "Read text from a photo"
+msgstr ""
+
+#: index
+msgid "Themes and custom colours"
+msgstr ""
+
+#: index
 msgid ""
 "<span class=\"o1\">They say when a dragonfly lands on you, change is coming into your life.</span>Let this one land on your fingertips."
 msgstr ""
 "<span class=\"o1\">Pravijo, da ko nate sede kačji pastir, v tvoje življenje prihaja sprememba.</span>Naj ta sede na konice tvojih prstov."
-
-#: index (lišta klávesnice – slova oddělená mezerou / keyboard suggestion words, space-separated)
-msgid "is fast smart private and yours"
-msgstr "je hiter pameten zaseben in tvoj"
 
 #: languages
 msgid "Anax Keyboard – language packs"
@@ -608,7 +771,8 @@ msgid "Anax Keyboard – Privacy Policy"
 msgstr "Anax Keyboard – Pravilnik o zasebnosti"
 
 #: privacy
-msgid "Effective 21 November 2026"
+#, fuzzy
+msgid "Effective 8 December 2026"
 msgstr "Velja od 21. novembra 2026"
 
 #: privacy
@@ -678,6 +842,25 @@ msgid ""
 "You download voice models yourself in your browser; the app does not need the internet for that."
 msgstr ""
 "Glasovne modele preneseš sam v brskalniku; aplikacija za to ne potrebuje interneta."
+
+#: privacy
+msgid ""
+"The camera is used only when you choose “Text from a photo”. The photo is taken by your phone’s camera app or picked by you from your pictures. The text is recognised on the phone (Google ML Kit, offline) – the picture is not uploaded anywhere. The last photo stays only in the app’s private storage and is replaced by the next one."
+msgstr ""
+
+#: privacy
+msgid ""
+"Text is read by the speech engine installed on your phone (Android text-to-speech). Anax itself sends nothing; the speech engine follows its own policy."
+msgstr ""
+
+#: privacy
+msgid "Purchases (Anax Pro)"
+msgstr ""
+
+#: privacy
+msgid ""
+"Anax Pro is bought through Google Play. Payment is handled entirely by Google under its own policy; Anax never sees your payment details. The app only asks Google Play whether Anax Pro has been purchased. The 14-day trial is counted on the phone."
+msgstr ""
 
 #: privacy
 msgid "Export and import"

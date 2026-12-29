@@ -183,6 +183,10 @@ msgstr "Bez internetu, bez reklam a sledování."
 msgid "Typing free forever, Anax Pro 14 days free."
 msgstr "Psaní zdarma navždy, Anax Pro 14 dní zdarma."
 
+#: index
+msgid "Screenshots"
+msgstr "Snímky obrazovky"
+
 #: index (atribut / attribute)
 msgid "Previous"
 msgstr "Předchozí"

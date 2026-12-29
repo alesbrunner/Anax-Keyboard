@@ -254,3 +254,7 @@ a.chip:hover{background:var(--panel2);border-color:var(--g);color:var(--g);text-
 .hdots{display:flex;justify-content:center;gap:9px;margin-top:16px}
 .hdots button{width:9px;height:9px;padding:0;border:0;border-radius:50%;background:var(--mut);opacity:.45;cursor:pointer;transition:opacity .3s,background .3s,width .3s}
 .hdots button.on{background:var(--g);opacity:1;width:22px;border-radius:5px}
+
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;margin-bottom:8px;scrollbar-width:thin}
+.shots img{flex:none;height:460px;width:auto;border-radius:16px;scroll-snap-align:start;background:#141517}
+@media(max-width:600px){.shots img{height:380px}}
